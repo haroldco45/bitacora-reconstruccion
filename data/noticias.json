@@ -1,7 +1,144 @@
 {
-  "actualizado": "2026-12-01T09:34:55-05:00",
+  "actualizado": "2026-12-02T07:54:00-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "¿Hasta cuándo hay plazo para solicitar el subsidio de vivienda para damnificados por el sismo?",
+      "medio": "Colombia.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTk8zdHpxMHdOOWs2MGFQODhQRWNQb25aYnNYUWxXc1NaRTBSczh6djRTYzJtYjVfX3lBTjltMGMxVEplNFF5U19jZm44QWdEUUR5aGhhMWNIYlBZNkp2bjNPOVB5VlowUFRKX0NkdzVjVVZqTUxoektIMnVtQ3ZBV3M5dFBoc0hWeDU2bUp0YXRMTlRhZFotVGtYbnNzTzlqZ09kQnFUNm16aW1WLS1LY1lEMjRGaWdkQTFrSjdYLWt6NG9JN2xyWE5n?oc=5",
+      "fecha": "2026-12-02T05:22:14.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Pereira removi&#243; 475 mil toneladas de escombros tras el terremoto",
+      "medio": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/02/pereira-removio-475-mil-toneladas-de-escombros-tras-el-terremoto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.ZzbcSMc3ZMsClkG_cudJAQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-01T23:41:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Fundación Bolívar Davivienda destinará $442 millones a la reconstrucción de la Institución Educativa Unión Charco Largo, en el municipio de Sipí (Chocó)",
+      "medio": "Chocó 7 días",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObnNGQm54UmpNR0VrQzlnNGZsVW41SHZ0M3cxbzA3LTFZbERNTzdyWjFHekxsYkxwZzlLTUU3b2hzRS1acW9jc1RUWm1mX0hfVVd6ZUhnYnBxSk1URURKb2paSWduUTZzX21GZ2tJZWg5TGFuMFpVQWYxSlphaE5xellwR1JRUGFHc2p4MGozcFY2cURHN0o5Ql9mY0VxOGR6TW5TN1dOTmozV0tzQlNEd2xETjlEUHF6UFFDNHdHVHpyT21kQzAteFRQb0FGZngyOEI5c2Y2bWtnOFdLbkxmcmItNFpfMlh4TkFLMTlxQzJhYldFZEhBSkQ5dFFETkRCS2c?oc=5",
+      "fecha": "2026-12-01T22:38:13.000Z",
+      "depto": "Chocó",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "Minvivienda abre convocatoria a constructores con proyectos para damnificados por el terremoto",
+      "medio": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/02/minvivienda-abre-convocatoria-a-constructores-con-proyectos-para-damnificados-por-el-terremoto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.CZuQBguYalsg0UGvuU4AwQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-01T22:34:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Ministro de Vivienda anunció que damnificados por el terremoto podrán acceder a subsidios de 90 salarios mínimos",
+      "medio": "El País",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTzlpNHM4cXhJN1AzTVIyeUY5WlY2U2t1amZIS0FDX3pGNXh1cE9GUmx0TGhLbXFGQ1VmanZKcy1xVk1PcGhEWnlUdEVNVm9ERnI4Sno1dG42cGlma1BhUnBIOEpweDNlQUFQLVlEZEpLbjBQVlJmZzJPQThfR2Y2NFE3QVFUWUJvNXJMZEJucVZweWpiOTVNbFFZb0czZG9UeFRGbWtiT3pDUE1jb09Qd05SbDljZmFOLW1lTW12aHRmU09LX1dhbjVXV0RidmZFcDZjZkJSU0xyS2YzbU1DUUNxOXJRQ084X3RwUzRR0gHzAUFVX3lxTFBLbmdkbWpMaWZQd1FlNTJlbnF3S1EzdWpKb01CejVzcXJkaFVBT0tmR0VMX1lhemRfTGdVeDZkNTMyaENZQ2x5b1BhX3o2cHdfU0hoN0FKQk5ZQVhvcWdlNlZweDl5b01Td0ZMLThNY0t6YWRLZ3NkcWFvNW4zRU9yeml2MEYzZmp1ZW81amNYY0wyWGVYWFlFcl9uUzFzRk9OcXRVMEdwZ0ZVbmxhcHYxNXBJWkdtNU15a05fS094UUNoYUtVa0JyNEdxQ2JfUnJzN0lhbFRYc1BvYlVZelBQNHREeHh6WWlrMnZrdDUtSzlqdw?oc=5",
+      "fecha": "2026-12-01T18:49:38.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Reconstrucción tras terremoto: casas para damnificados y empresas",
+      "medio": "Estrella Digital Colombia",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55bDhsSkpZTk1Vb1IwU1VnSmNhQ1lUX2RyM05FVE9JcmZlNFhsbklRWlItdGZpUEFXUHYwcWlZcXhBOVpUNlNWMEY2Tl8wVXQ2eGI4MmpNbi1pelBCQ2FxUVZvcHdEUUZVTjQ5SWdXY2t0Qm1xdy1PekNST1NVck0?oc=5",
+      "fecha": "2026-12-01T17:50:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Reconstrucción de la Institución Eustaquio Palacios en Cali: inversión y plan integral tras el terremoto del 10 de agosto",
+      "medio": "Pulzo",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNai0xR29BWEFxaDJmbXhoWDdybFFyQkZwT0k5WVVKVHRpRVVFNUNRNjk1b0tYSW02dTA2Z3FtLXhyV2R0SEg3ZmlRblpXX1p3VTMwcGJvN3RYaGc0T3JfUUEtRFczYnowNVp1X1EyM0dESy1SOTRBdEk4dmRGT1Y3dmdGYV96Y2ttSXQyb1lrNUVkU0NHU1B1RXhGUGRvQzRpcTYtbzNBSW1WMkEzR2FsQTVwVzdnc3VocDBuR09KeWwtdUtfdGRXWm81RU1FbWdQZEZ1dVpEdUTSAd4BQVVfeXFMUGw3UkFubndaZlBjUlQxZjNjSGN2b3FyUE05MjRnQVpubGtnLUNENW9oOFFvcUJ3d0VjME94RW4yeVdsQUdIelFMX1VjbVZoYlhBeEl0ZGV6aDB4cGs5UXpqQ2M0MWY5UGZtZ3VLOFhLczl0RmJVYkxVcm5LOHdvbHBYQ2YzenRoRnloOGQyZzdjOEc3Q3pDU2VJSEFLTnpYWTJKa1U3Mm9jZE1CY1pHbExWQWJ5QmtmQW4yNmk5RHlBbXBRQ1FNOHBxU2VyWXpiaEY3eTdTUmYxSkpMSzFn?oc=5",
+      "fecha": "2026-12-01T17:41:38.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Terremoto: Minvivienda abre convocatoria a damnificados para que accedan a vivienda nueva",
+      "medio": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/02/terremoto-minvivienda-abre-convocatoria-a-damnificados-para-que-accedan-a-vivienda-nueva/",
+      "imagen": "http://www.bing.com/th?id=ONUT.0_aqrmm5QGkPKnTLwGXsdw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-01T16:45:00.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Fundación Bolívar Davivienda destinará $1.142 millones a obras de reconstrucción en Chocó, Valle y Eje Cafetero",
+      "medio": "Portafolio.co",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU3Q0d25naDBwWWhOQXJ6M0pBcUJZcGFaUTBLakZKVkY5ZFViazNZa0JfclhTSjJNdHFmdXdHRk1CVGZESGRtOENyek1rcEppUV9oaHFQMFc3ZDY0VlowNUowX3BwVmpjREQ1SlJYNnFZa004Qk92OHZvWXZWODVYRGdQVkVMUWNVX3dvR2tSTVNMODhENzhtQkVSaV9KdWN0blVQY0pxR1I5aHkzZWw4N0IzTTFmUENGSHZCekNKSy1IdUJvOHBDVDFycksxMm00OTJlcERMMGFOLTZTRnUwZUViczJZMTc2eUxpR21TQ1Zzd2loR0V30gH8AUFVX3lxTE05SFJuVUg0amRaSV9pTDZyZlR0WEVLWHRzaGt2SmI5c2txQ2V4TEZldmQyVzZPSnJZU2dVWGVnTE5uaG1UUTBhZnRwaGZKM0pNWnJOUXhEVjNfUkFUQWI4V2NUTUcwWTBFbnpjNVNyNlY3OE0zaml5X3ZrZjNoY2laNVF4ZTdKYkpwaUFHVm42ZnVBM0ZHZ3FPck93dWIyWE5GX3FROEpnakU2eFhkcGIxamUyS2JFWGVpZl9Qb0xHd1h2bnFWMFZwZXRzUFg3TGZRZnBaYnJZNldMRzlXb2tWdVMwVnpPNFp6NGduVHBPRXhvZGtrWGZhaVpoQw?oc=5",
+      "fecha": "2026-12-01T16:15:00.000Z",
+      "depto": "Chocó",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Fundación Bolívar Davivienda invertirá $1.142 millones en reconstrucción tras terremoto",
+      "medio": "LaRepublica.co",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaUVUVUlPN0ktV1JWSUZ3cGp5ZzNaeUIwMHp0ejJfYlpBYk9BQlg5cWNlLTA5QWJiSjFyNC14UnBtUkxIQXBjVnRwTFM2eGU1V1BUNG1nbjJhSlkyUnRtdnYwZ1N0UDI2cEJQdzRZOVNmVERYTEFnMjFkR3plTGZ1MG16aFZUeXJwbExyeTg4YmR3eDJlcmNHbVpaYVV5UTMxZjZidTZlbW5UQi1NLTRxUkI3MDhoRUpxUGQ0WmhUaDZ6OHc3MnFHV1Fn0gHKAUFVX3lxTE5pRVRVSU83SS1XUlZJRndwanlnM1p5QjAwenR6Ml9iWkFiT0FCWDlxY2UtMDlBYmJKMXI0LXhScG1STEhBcGNWdHBMUzZ4ZTVXUFQ0bWduMmFKWTJSdG12djBnU3RQMjZwQlB3NFk5U2ZURFhMQWcyMWRHemVMZnUwbXpoVlR5cnBsTHJ5ODhiZHd4MmVyY0dtWlphVXlRMzFmNmJ1NmVtblRCLU0tNHFSQjcwOGhFSnFQZDRaaFRoNno4dzcycUdXUWc?oc=5",
+      "fecha": "2026-12-01T15:59:54.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "Empresarios unidos por la reconstrucci&#243;n de Cali: m&#225;s de $220.000 millones garantizados para los pr&#243;ximos cuatro a&#241;os",
+      "medio": "Semana",
+      "url": "https://www.semana.com/mejor-colombia/articulo/empresarios-unidos-por-la-reconstruccion-de-cali-mas-de-220000-millones-garantizados-para-los-proximos-cuatro-anos/202643/",
+      "imagen": "http://www.bing.com/th?id=ONUT.WIarOxr7-0sMNRHTWYrALA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-01T14:42:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Cali: Edificios Implosionados Tras Terremoto del 10 de Agosto",
+      "medio": "estrelladigital.com.co",
+      "url": "https://estrelladigital.com.co/nacional/cali-edificios-implosionados-terremoto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.LaTBWD1CutbfRlTJ0BCRDw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-01T14:18:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "«Hay que reconstruir el alma»: el desafío que deja el terremoto en Colombia",
+      "medio": "tubarco.news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOG5ocVJ3dllCSXVKTDhMdzhGeUk2NzFxSGxHbnpjYnF5M0I0dkpReGVQV1RHRzh6Q1BQbUx6S3ZoZy0zUk15WmpQNlhydGFVZmk4eXRKQjFRbF84bjdOUFMweXd0ZUVOTkNYTElaMEpqYWRzNTUxMmlLc0tDTk1rd1dXdTJPRHY2bGc?oc=5",
+      "fecha": "2026-12-01T12:27:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Terremoto en Cali: Impacto devastador en mujeres y negocios",
+      "medio": "estrelladigital.com.co",
+      "url": "https://estrelladigital.com.co/nacional/terremoto-cali-mujeres-negocios/",
+      "imagen": "http://www.bing.com/th?id=ONUT.8DPXR5HCsOWVbg36634p2Q&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-01T11:33:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Ministro de Vivienda anunci&#243; que damnificados por el terremoto podr&#225;n acceder a subsidios de 90 salarios m&#237;nimos",
+      "medio": "Diario El Pa&#237;s",
+      "url": "https://www.elpais.com.co/colombia/ministro-de-vivienda-anuncio-que-damnificados-por-el-terremoto-podran-acceder-a-subsidios-de-90-salarios-minimos-0138.html",
+      "imagen": "http://www.bing.com/th?id=ONUT.-bTwdWiDYfpj9G1wpvKTbA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-01T10:49:00.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Fundaci&#243;n Bol&#237;var Davivienda invertir&#225; $1.142 millones en reconstrucci&#243;n tras terremoto",
+      "medio": "La Rep&#250;blica on MSN",
+      "url": "https://www.msn.com/es-co/noticias/otras/fundaci%C3%B3n-bol%C3%ADvar-davivienda-invertir%C3%A1-1142-millones-en-reconstrucci%C3%B3n-tras-terremoto/ar-AA2iDeg1",
+      "imagen": "",
+      "fecha": "2026-12-01T10:32:05.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción",
+      "sinFoto": true
+    },
     {
       "titulo": "Colombia: faltan COP$46 billones para la reconstrucción",
       "medio": "El Ecosistema Startup",
@@ -27,12 +164,30 @@
       "consulta": "reconstrucción terremoto Colombia"
     },
     {
+      "titulo": "Reconstrucci&#243;n de la Instituci&#243;n Eustaquio Palacios en Cali: inversi&#243;n y plan integral tras el terremoto del 10 de agosto",
+      "medio": "Pulzo",
+      "url": "https://www.pulzo.com/nacion/recuperacion-de-la-institucion-educativa-eustaquio-palacios-en-cali-tras-terremoto-inversion-y-avance-PP5369269A",
+      "imagen": "http://www.bing.com/th?id=ONUT.qEkMEm5E2Wq-rl-8ljNsJg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-01T09:40:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
       "titulo": "113 DÍAS DESPUÉS DEL TERREMOTO: COLOMBIA SIGUE EN PIE",
       "medio": "Diario del Cauca",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSm14VjZSakhKZkRXMTdOLUtTUTBHMTNEOTg1RS1TdFJsUk1IaTdsOTh5enlmeENmRExlU0djQlBnd1ZOWlQwWHpFaDVJZl9xYWM5VGx0bUhwYTdSYXh5aER3ZndjMVBENk13V2FzRUcyZXhaaG0tN0psUlQ0M1k0NTNfVFl3N1F2bmExYUZvVjFkc05JRUE?oc=5",
       "fecha": "2026-12-01T06:15:53.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Sin vivienda, sin ingresos y a&#250;n sin ayudas: el drama de los damnificados en Pereira a casi cuatro meses del terremoto",
+      "medio": "La FM",
+      "url": "https://www.lafm.com.co/actualidad/terremoto-pereira-damnificados-sin-ayudas-sin-ingresos-418918",
+      "imagen": "http://www.bing.com/th?id=ONUT.4Ts04KHPgz-qBW_qUUdYWw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-01T05:57:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
     },
     {
       "titulo": "Valle del Cauca suma $633 mil millones en pagos de seguros por terremoto: Cali tendr&#225; jornada presencial el 4 y 5 de diciembre",
@@ -44,6 +199,15 @@
       "consulta": "terremoto Cali reconstrucción"
     },
     {
+      "titulo": "El devastador terremoto de agosto en Cali: las mujeres representaron el 63 % de las v&#237;ctimas fatales y el 68 % de sus negocios se frenaron",
+      "medio": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/el-devastador-terremoto-de-agosto-en-cali-las-mujeres-representaron-el-63-de-las-victimas-fatales-y-el-68-de-sus-negocios-se-frenaron-3605981",
+      "imagen": "http://www.bing.com/th?id=ONUT.fAeJu2FpWw413r5lHZRBDA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-01T05:30:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
       "titulo": "El 90 % de damnificados en Pereira sigue sin recibir ayudas tras el terremoto",
       "medio": "EL IRREVERENTE",
       "url": "https://elirreverenteibague.com/el-90-de-damnificados-en-pereira-sigue-sin-recibir-ayudas-tras-el-terremoto/",
@@ -51,6 +215,15 @@
       "fecha": "2026-12-01T05:18:00.000Z",
       "depto": "Risaralda",
       "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Para buscar f&#243;rmulas de recuperaci&#243;n tras el terremoto har&#225;n el Cali, Valle del Cauca Fintech Forum",
+      "medio": "Portafolio",
+      "url": "https://www.portafolio.co/tecnologia/para-buscar-formulas-de-recuperacion-tras-el-terremoto-haran-el-cali-valle-del-cauca-fintech-forum-507502",
+      "imagen": "http://www.bing.com/th?id=ONUT.ykcd7hOksqwhJnXBLEe8zg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-01T01:38:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "Veeduría denuncia en Fiscalía a Gerentes del Fondo Milagro en Quindío y Risaralda",
@@ -121,11 +294,27 @@
       "consulta": "reconstrucción terremoto Colombia"
     },
     {
+      "titulo": "Con más inversión social, foco en reconstrucción y sin aumentar la burocracia, el Concejo de Cali aprobó un presupuesto de $ 8,12 billones para 2027",
+      "medio": "El Tiempo",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQY05wVXFkeEZlQWZwTmdYekpMalZRTk5KZzctSU0tR1YtMHZpczRndF84eEl6eXdaYnQwU2tob2lvR1JTdXhsZXB6UnpOMGwyN2NOd20ydTdsNE4zdS1YTHRxZnE3MmhoeE96ZmxpUzF5SWNySVVLOHFRamVYakstZDVDU2V4cVJEWmFRZmpvRTRRa2VkSTZKTUhjUmVTbTNCMVdra2JmNWFXempFcmhKWWp0OThhblI0R0hxNE1PQ08ySUxpVm5OLTdlbFNSaTJiQmstQkJNVVRuckkxWDRSaHZiXzhBYnlMM216M2JvbFZLbklwQlFrcUo0dU4zTzh4MU1hdmNXbVItNWFYaUxrZGxRZGR6UW5qNDdB0gGgAkFVX3lxTFAwM244WlpWdjVzNV9UNWF5RVZGLUtLVmlvcnlSXzN6NHh4YW1PQUhmajJPamt2VUFNQXRLd2JZdWNXQmhpc1c2UTdpdVJ4XzlXV1k1N0hVZGdXSUpYOTlYNm5fQmVWQ0E0eDZWWDhNWWcyckc0Ql9TNk9TbnMtWFVYckNvTjBlVm0zdmdBcGVma2pSdjRtTUN4MjhCSnhhQVp0RmVPR2RSbXdhbWE4RWcxLUtncEplZHotOXZTSU9oeER0bXFlMGttNERQT0V4TEhxazlRNzdqdjdzU1pubUNfQUl5bm9oWF9Yc3g4bWI0TXdNLVdfaDR2RTl1MGlEVnNWdThlZ2R6ZS01ZGNxT25Nc2tMOVJ4YlRVd0FtR1NLRg?oc=5",
+      "fecha": "2026-11-30T18:18:55.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
       "titulo": "Fondo Milagro reúne $15 billones para la reconstrucción y busca llegar a $58 billones en inversiones",
       "medio": "Valora Analitik",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVVlRemhkMVdnYkk5RjFBelg1c0x4cGZRZXo3aUp0ZXhFUXZkR2gzdzZHY19KbmNmSWtibHkyRjRpN2pfVEtmTm5IT2dGQVd0eDFmbl9NNk83dmZJVGY3bmRIa2JlclFZSnZLNHVsaWhHbC1YcDFVcFhrOWE3VndWYUhpVlFkYl9GdVdvZG9kUGJVWHl1cnZiSm1LV3NCTEZQQUFTczRzUG92QnM0MUJSQkdnNF9CemFFd1ZhM2xiNF84VWU2aEFsY3Jn0gHPAUFVX3lxTE9oOTlleVVuVDk1ZHI3XzIyVG1wX3JjdTJlbkxELXVqVkdueWpIVUlmSlJIUk1EX2FqdGdsNzNXMTZHekxoQ3ZFWWNkLUE0TTRNZFNUV2lkMmdvWXlmaWpDdkdXeG1yTG1uVFBCNUhqM2g0MjNpaGwzM2VtbElRRG9ZSHRZQ2psMDIwNkE2UHd4T2lRU0Y5Q0R1dDJFT2N2SjBnTDF5RnIxSkhtMWtYVWw3WUFmMUR0dF9ZSklpb3J5cFVyMUU0NTVNZHUtSi1Haw?oc=5",
       "fecha": "2026-11-30T16:40:00.000Z",
       "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Fondo Milagro abrirá postulaciones para 120 viviendas nuevas en el Quindío",
+      "medio": "Crónica del Quindio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU2tHUWZOWXkzaUY1cVMteWVkc2xkd2VmVE44ck5FOFc2TlBpSWxKemxrdjlMMFdMU2paSFBPd2U5N0tta3F5eXpxeUtzdFd0Z1lmdDNKbUtkNzJVSDFGMDVvallraUc2eW1aaTBHbmZSTlA5RTJ3UmhMWUNBZXFNTktMN0RhUC1PXzJmNTVnOC12WWtnWDh5b3hLTFFQLVNGR2w4UEd4SEVkeGNCMnVJZjNlQQ?oc=5",
+      "fecha": "2026-11-30T16:00:32.000Z",
+      "depto": "Quindío",
       "consulta": "\"Fondo Milagro\""
     },
     {
@@ -178,6 +367,22 @@
       "fecha": "2026-11-30T14:23:00.000Z",
       "depto": "Nacional",
       "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "Fondo Milagro: Henao señala al Pacto Histórico de promover una campaña de desprestigio",
+      "medio": "La FM",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOUkzRmQxbGkyNVdlQVhsRXhOelFKbFJ6eWJpQXcyci0xRXFRY1I4TWdLYXh5dkVVRWVBa3RGSmNvb2xZMi1EWE1zT0VXZ1RSR012a1hxbk55NXZIZ1pwOHVIOUNlYVN2Z0pHMkpWWUtadnd3UlB4V2pvSjV3RnpZc0NZMGN4WGZtYnJiaDlEdVpXNS04YUtiOFBRQ3Q3clUyWGt0clFyeU5GZmlUb2fSAa4BQVVfeXFMUDZTYW53MVVzcHF5Um1GVGV6VFVXQ2tvUHFXWEdrZUxVTzIwUHJGZURKVlE4SUMyUU1QZTMxOUg0ajNkZWhGUTBYX3Aza29OY0I1REV3dUQ3d0J1NS1zcnVnOTVSRDdpLUhvZm5Ia093NXZiNUVIR3MtR2Y2cGo3VUxvRktiWHNNRVlTLTdQcVhuVnNpd2FDeThFbjg3Q1RfUVdsTmloMlZYQ05Ec1h3?oc=5",
+      "fecha": "2026-11-30T14:06:04.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Luis Felipe Henao, gerente del Fondo Milagro, le reclamó al senador Luis Carlos Rúa Sánchez por desinformación y politización",
+      "medio": "Revista Semana",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPM0p3RHg0LTNsUmtwbGM0VGllQVdBY05HTHZELWM1MU5jX0p0bHpQSC1QMzR4TnViTUw0b1VKWEdBaGswbWRJTkJjVUdTcEdVSmhSOHdLUlRxcGtudXQ2T01Rem5ZZGxuSndIajdLdnNxNVhhY2xHOGNrQ2xBRmtGbUd2U1lZYUNWMGc2c2ZUVlM4clNFaWlhRlRDRW1fWkFyeHptT05ObzdwQkYwd0FLdGtDemxZQlVNRldJNnB3WU42UmlEWVEtdUtEaUlvbFF5ZFE5cU1TbHRQYXFkOEVMeGRwRmFhOGNTSzRBaU5VeXcwQTBHZTZ0OVBtNFTSAYICQVVfeXFMTzczY1gzdVNWSHBxYXl6X2N0M1lnY0tMVjhsZU9mY1ZCM0NxbWJsQWhhd05JdDZLQ090QVJOSldJa0xLM3drLXNyR2syNVZfVlhyS2c3RUV6elYzU0N1a2thekNPc3luY0RidXVSekZXQXBIYUZmU3VHQzJaR1RQUEpEdTFLbThvQy1SVWwybElkSW1zeTdMWUtfWjVxOGF4RWdJR19mVXdLczNLcFM4cjdqa2ZTZFd0dGZDREtjYkJtaThuSHY3TkZIdXVQRloyaDljcXhpMFdBV1lvWExUbll3M2x5d21hM2JHNHJ6aWRrelBMc2VHd3FWbmRKbEt6TGxB?oc=5",
+      "fecha": "2026-11-30T13:35:29.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
     },
     {
       "titulo": "Terremoto en Colombia: Contralor&#237;a pidi&#243; informe al Gobierno sobre la reconstrucci&#243;n",
@@ -1377,6 +1582,14 @@
       "consulta": "reconstrucción terremoto Colombia"
     },
     {
+      "titulo": "Aprobaron millonaria adición presupuestal para el Fondo Milagro",
+      "medio": "Risaraldahoy.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc3lNbWtZbzVKYlFyWDFmN25VeUZLVjRwYlIyYTBUeG1qQU9BSzJZS3A5aFl5RnBKeDN5ZjVkcW5TUUlUNWRGNFcxckFOYlJ2cXV4cmpJaF9aeFIzR0loVXE5NkV4SlBod1h3aHNIcU5TQ2dHYmwycHRUZkIwanV4b3BDUFdCSHYzZHh1aW5yWWxtUDA?oc=5",
+      "fecha": "2026-11-26T12:48:00.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
       "titulo": "Congreso entrega $2,7 billones al Fondo Milagro y genera polémica: “no hay ninguna garantía”",
       "medio": "Caracol Radio",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFdtQkdLM2Vrcld0UFhmaXlzdS1GejVsem1BY3Y0S0FUUGJ1S016cnU3VDJGVzNYM0d2NDRLTUk2UHh5OHljMS1MbVJqcDlXTzJsU054VVBEZTVzUWY0dnpQMi1obGRnTnRkM2FYV1ZsdnRaNnc0X2ZKMmdteGpKQjRVZEtSSkFuVVBZZVJvcFEwVE02MnN4SU5zTUhNcm05TlViRVp6bU9Jd1otby1IdmlUMUp3LUFZem5KLWtCMNIB0wFBVV95cUxOMVNFTEJhZkRPbHhFamVOd2NIWlprOVR4Q3RWQm5RdnJWRGNLa3hJZHBrTEdZRy1pQmtab2tsYUF1a3hWR3dZV0JGRkVoUTZkNkdtSTkwUUF4NjA1UjRuV3hNSXc4cUxkZmpjOS00NHl2Z3ZaTGZtOG40TnVfV29qSmpjOFM1aHM4ajBhUVdTc0lZc2k5WTNJNy0zRVNPenN2WENHN0llMXBMdjQyVkg5VWlqQnVOU3N1ZXJBTkhXV0gxNFVrbVFMdE5SMkhSVTRtcnlB?oc=5",
@@ -1501,211 +1714,6 @@
       "medio": "LaRepublica.co",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYVhEalltOG9GTElaMFJlV2U1ZVNQV3FkWENIaFRuRzhueWpOUXdZeElTd3NwTWJxZUYxamp1dlVfNVJiYTZjRll3S1RfS1lSclUtVTFPWHhpSlFrZGM0ZFRHWGY0aXBSbHYyTUFnS2FKYkNBSkIxUk1DRWMxZlVWb1RXRWx1Z2Y0SHB2aTNXWVhZZU5VQ2F5LWZCclh1UVNYVnd5blRRdFppLUM0ek5zeNIBsAFBVV95cUxQdVdGQ0ZPeWdiQl83aFZNbjl3dWlUUG10cGVCODE5aEtpdkt6VV9Ca1BQU1prdHBUTUY2bHBMVl8zYjlVaXF5aDNuclE5dncxTGZtdG8wdHBubFVHMzFSWV9oaXdIUGdOY2JTWXNQZDNwNVVIRmE1VFRtVjdYOVRGdzctN2JEMkhuTEZYajViUDVEMzktRUtZenpTN0FwN1VrZndja3Q1TUNHQThBc3gyNQ?oc=5",
       "fecha": "2026-11-26T05:01:06.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Antioquia destinar&#225;, a trav&#233;s de Hidroituango, $20.000 millones para reconstruir viviendas tras el terremoto: gobernador Rend&#243;n",
-      "medio": "El Colombiano on MSN",
-      "url": "https://www.msn.com/es-co/noticias/otras/antioquia-destinar%C3%A1-a-trav%C3%A9s-de-hidroituango-20000-millones-para-reconstruir-viviendas-tras-el-terremoto-gobernador-rend%C3%B3n/ar-AA2ihuxb",
-      "imagen": "http://www.bing.com/th?id=ONUT.32EymPC9cAo-r-A_sLVMxQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-26T04:43:09.000Z",
-      "depto": "Antioquia",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Tras tensos debates, Gobierno consigui&#243; $2,7 billones para damnificados del terremoto",
-      "medio": "EL IRREVERENTE",
-      "url": "https://elirreverenteibague.com/tras-tensos-debates-gobierno-consiguio-27-billones-para-damnificados-del-terremoto/",
-      "imagen": "http://www.bing.com/th?id=ONUT.zvvAw46YyqyoHMcmRtv0tQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-26T04:40:00.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "Congreso aprueba adición presupuestal de $3,8 billones para la reconstrucción de las zonas afectadas por el terremoto y Colombia Mayor",
-      "medio": "El Quindiano",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMGdaVjFSZllKNGJyT01iMmtETE03RmRudVFaek5wSFE4RFB5THJJWmVhczBXVndxakZ2TFRvcFM5cFlDRFNhemg5Z2RYMDVVV2JNVlM1VDlwbXlTVGtxN21NUWk1WUVDOVRSVm9FeHFUTkZ0TDVtLU5TdG1lUXAzeS0tcFBaMklFZWFhTjNPZ3JGVTdSSmwyVlBPZVBxZ0VZcHR5NFYybmhROUp6VnhCWnIxZ2xBQWFzUjZWNEo0XzdEb1ZoZE53dkhwLXk2OTVXX0JZcy1vdVBXQWdEM2FwSnNRM245LVJLX2ZMampVQkltYTRERVdwMEd6S2IxM2hYYXc?oc=5",
-      "fecha": "2026-11-26T03:15:34.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Damnificados por el terremoto del pasado 10 de agosto",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV08xdnQwYzhFUzZ3bUw5bkpyRy1jUlRjTk1rV0EwM3REM2hSTDl1SG1WY3hZYWpIUWxHRnVsaDRwUVpDSXlXTExob3ptVWdWTTM0SU1LSlJOemVNeXFaVjZLcDh4MDZHMTJSa1F0eUlFSlZkUXRhRkZoOEhTOHM3aS15N004cUxxNlN2NW1DeDlESVdKSFBUbW5ZY0g5eF9Z0gGrAUFVX3lxTE5OWmpObTM2aXI5UFRmd19HQXRvUDlDcUtnS2NxS25ScFFDTy1KM00xdEFuWUVqUHhOZEEtTVJQSEpQS2JDMmJibThsaFFpbUZDcy0tbTlsU3NxUTVOT0U1Ymk5elQydWdXOFRzSm8xRUlkaEwzUy00RGRpODFZaG96NmRrVVo1OWFyQS1YNWpuVHdnYnFWcTRkVE05cHhWSm9KQnIyU1E1T0RTaw?oc=5",
-      "fecha": "2026-11-26T03:14:49.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "SAE adjudicó 24 inmuebles a la Alcaldía de Cali para familias damnificadas por el terremoto",
-      "medio": "Agencia de Periodismo Investigativo",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSzBiT0xLcVBrcmFWS3B0b2I5YXRmRTZ3RmVXWHF4cTN0M1VXUE84MmljeFc3TG5uV0pfYmU5YUFfR2dBc2Z5TlBBcVRHSHVzR1Vuak5OMTE1eUI5dGx5S1lnaWhHeXlVWkVMSmpSanNxXy1YZTJ2MnNMc3VIelNWakM1cHd1MUFEXzdfWnRSZ0JpZnJXbE5ZR1pYTmpDOGtSQ1RfLXBRRXp6WTNxcmtDRTljWnJOZ2FpdERYNFdWVWd5ZVhUUFdmU0ktYw?oc=5",
-      "fecha": "2026-11-26T03:00:17.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Reina de Dinamarca escuchó peticiones de estudiantes de colegio afectado por el terremoto en Cali",
-      "medio": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY3ZvTUtidHJqNUJabDF3cWlwcndVclA2SDQwTXFCbGRQRm9QMkdFVFRSYkROYzRNLXcwMXRVejFEYWtwVFRYX3lfNmdRb0RmekhZSC1YY3FzU1g5SVNVcFRQcnR6YjFCanNUZk9wWXRRQS1OM2wzMW4wQVR0NHh4ajRzaXd1OGVnLTdmdUpFOVpDc1dENGZiUFI2WlZVQXRReDNtZnEtaDFiOV9Ha1ZEWDAtOGtEVkJhV0pUc3RQNGEzcnJUbkxEQi1XUW3SAeABQVVfeXFMTkZyMV8tREdPcm5PR3NYbldHOWNnUV9GRkxlQllZaXdsZjBLOVVGOU13UHVqWEkySFNMc1IxS3JmM29lbzF1aUt6MFp1RmNWYUtsUzVoZTNaZlBhNHlsUG9URG9PZ19SSHViZENOODBfV3ZfNUdsVTVVN0JCRWhmdm1rVDk3MDMtX1NYNG11RkdEdF9RdURXWVgyYWU2OGc5cEdnOWFleGNKdzZZMlFOMXhkTk1qbDBzUUtCVjQ3N0VBUmh4V0pXang0QXpuajkzbVdIX21zNXBwenh0NDVVQ1o?oc=5",
-      "fecha": "2026-11-26T02:42:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Denuncian campaña de ataques contra el Fondo Milagro en medio de la reconstrucción tras el sismo",
-      "medio": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVzZfbDNvYW5RQklwTGRic0t3OGVZRXpyYnFtUW9EdTdnRXdib2gtSWxfSG5US2lxLXFBNmdQSlpmLXRMZUZjV2tRQmRxdGlxS01pd1VRcnhrVmpUa2NRVENnQVl0WVpBazNRR1dBY0NZN1d6T21ubGF0UTZsYVZwNXc3QXg4bHhadURKNTdGWlJraVpyS0N4Y0VjeFJ3Q3FMTlhTOHA1Q3dVNzBza2VtMllzc1ZqWU5MT3VSVzV6QXh4UTBQbE5JcDB2NNIB3wFBVV95cUxPQ0Y1aGMxQ2RpRVBsYS02eF9VMzFsTkloeFRIZDVzUUJRQ25hQ2lidklraV85Y2JETl9fdDlJR3dkUUdSYURELXNzVzRacGtYU1ZxOEFscTF4T2tESTBSWlpYdlJOZWd2bFJ3MzlkU3FuZ2h6YmJWRjE1MnlmeUZabENqTEJteldsbFhnUENqS3BYbHFXbnVDS2duTUxydkpnbFBjd1pwVzc3NzJBbGNOTFRCU0tCb0VvNHVkbHZ0OFRHYVdjclZZbmdIek92WndQb0w0NzhGUm80eWViZ2lV?oc=5",
-      "fecha": "2026-11-26T01:34:27.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "España dona 600.000 euros para reconstruir la infraestructura dañada por el terremoto en Colombia",
-      "medio": "De Último Minuto",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HWDNNWG9vWk5xRkdJLW10cnFFelNINXpvVGQxMURQUUg4NV9LekNscE9yT0hKZFRMVThUTWhRczRmT0I5UGZKdEJBZjJ5VlZfeGI4ZE1fYUtiaHRWWVRFWDR4czFuSjZ0SnRMOG1pVElQRzZRVlpj?oc=5",
-      "fecha": "2026-11-26T01:12:17.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Fondo Milagro tiene $15,3 billones para la reconstrucción, pero necesita hasta $50 billones: Luis Felipe Henao",
-      "medio": "La FM",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaVE2eDJzSzVJOTFqLXJqakpOemxrUldnc0VRRU9EakE0SUEweE5hTlVjVGppandYcGhzaVNyVEx6RWhfb3NtNWRsbFJzMGtVRDRfSzlVS01KaHgyd2liRzNYT0lLdmM4RDhtenNSZUI2UWhYamFKNFhPdE1uZS1tcW5kT3o2NkF5NDZzOTRmYkswQld4Z0tpQVdQcTFKTDgtd2VSSjZpTEpMM0FZRXZCb056b2wwSDJFenfSAboBQVVfeXFMTjZSZ2xBVHRIcHNkS0ZnclBVdm9qY2x3Ti1IdDcxWW55V2pjUVpONV9jMm03QTllemsyLVRDRmFkWXVzRzFtVU1sYXdUVzRqMHBqUVdBd1VqTjBZVW1Qbzg1VkdpS3hsbjc1eEowdkdmbjh3cnVWUDRraUtjMHRfbDJ2WXVUTzNPQl8yU2tqNmVBSVhDVzBGSUU3YmhOU1lKYjA2S3c4V01VX1VqdlRzSFcyRkZYZ19Qa3NR?oc=5",
-      "fecha": "2026-11-26T00:27:56.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Fondo Milagro necesita triplicar sus recursos para financiar la reconstrucción.",
-      "medio": "CAMBIO Colombia",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSUZjdDZsOE0tV1ZLX2ZyZkUxU0s0dHk5X0R6a0FWckFhdGw2WUdsTTd6TEpyRnB4cW51eDFDSW9lR0NSQnFZY0FOWnE5d2RQVUw5QlJWb2tISjdTM1lTclMxaGhaYWg2SlZIUXhraGVtUXN5N0tLWmRjV1NLRGZiUGxXRUxpcWZtYS1n?oc=5",
-      "fecha": "2026-11-26T00:20:50.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Fondo Milagro: con $15,3 billones disponibles, cada peso de reconstrucci&#243;n deja tres por financiar",
-      "medio": "ABC Econom&#237;a",
-      "url": "https://abceconomia.co/2026/11/26/fondo-milagro-reconstruccion-15-3-billones-faltante-tres-pesos/",
-      "imagen": "http://www.bing.com/th?id=ONUT.wcF2xEyLKaGEfPOe60n4Eg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-25T23:56:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Cámara aprueba adición de $3,8 billones al presupuesto de 2026: $2,7 billones irán al Fondo Milagro",
-      "medio": "Noticias Caracol",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejh5SUJOdnMxek5QRzdFUlcyNml4OGF3a2R6WXB6dnFHV25JTS1qSGpLbjd0a0cxN2tSbmY3M2l1UHE1QWlWd1dBY3hrZmExeTVONmNrcUFGSTVGdnZlYTNDNGsya3czcXlmRXAyTE9JWEg5N2l6Z2M0Sm9XWDVFdW5OVkg0SVVFa3VLT3pCVnZCOEVzN25PNDZmdHpQNzdQaV9aUk9Wb0dmSy1fb0VWMkFReG1wemh1T3Vka05qYU9PcFhrdXpVYi12cEFmUEVfX3lnUzRPQi1pUdIB5wFBVV95cUxPRGFmanZDR3pmdy1adlQzZkswODFrekZLSzZuOWFHZFlUaU9sdkpHNE9kWFFzTjdpandyOVJtZ3dKQmYzTG1VNU5YQ3d2U0hnSnVLNWdaMm5pUUdkT3VlQ0dxQTN4RnlhZlpNMGZkNGFyR0QtWk9UcHdIazNDNUtacnhrcGd3bDRpNmxEeVJtZEZJd0FBNnJXTXFBQXZUZ0YydndLb1hkUUNxV0ZIM3h6UlV0d0pMNy1JNnVhV251LTNwSkV6ZGJDS01OMFFMS200VFFmTkRLSjlJMHJuelF1cGJEUFkwMGc?oc=5",
-      "fecha": "2026-11-25T23:49:27.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "España destina 600 mil euros para apoyar reconstrucción tras terremoto en Colombia",
-      "medio": "Tabasco HOY",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTVIQlNZWGFwcUZTZmFvOE5lS0ltQ1loUjY0ZGFmb1F5dTZMQnBvUDNnYmh0QTRfVkdnWm05S1QzZ3RZTDB5MDdHdmM5bWlpR3hMVHBqd2dFckZZT2szWWNtMTRBcnhTVV90X1dGNGlTYkRYcXJySWg3dGFDQ0IxYVdVeW5wUmttUUF2TFdmSmJYMzlIZmRrM2hrSWhwaFluM29tOFZnSVIyWXJnS05Z?oc=5",
-      "fecha": "2026-11-25T23:48:45.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Denuncia del gerente del “Fondo Milagro”",
-      "medio": "El Frente",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tel95d1Q2cWczS2pDWHg2Y0J6WmFDY28tTndId2lZVUdwUmNYSW11N3h2Z3JTNEJwbkRQRFFTVEpiUlctZzFBX29vd3k4SF9WWTMzSVRLTXFPZUtvZjYwbUY4cWJIOG91MGpVa0hwNU4?oc=5",
-      "fecha": "2026-11-25T23:46:10.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Habrá más plata para Colombia Mayor, servicios públicos y Fondo Milagro: el Congreso de la República aprobó adición presupuestal al Gobierno",
-      "medio": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPTVdyeC1LWjVyX0NKdjljSlZPUC1iNllfM1BobVZ2Z2lxT2J2eEVXM1QzaGp4ZXpJbzlLZTRoNW1nWnp3QXVEX292dEtyQWtVMWRlVWI0c0huQlo2dG5BSkpqVTBMZmNabEg4UVRiR3RoZzRGOUJuNlc5LUlvaHVRZEtPMDI0dU9EWWpXNnl4RjBuUk4yWnhIa0tPcy0yLXdyN0dfUlpTUDUtelZiMVloNGE2OGpQeFByRTVfU1AwUFI3WDR6ak1OQ0Fac01vQVVnUGNKY242VXpNZ2R2aGExUmNGNms0SHBxdDNhTVB5R3p2aTNqVERMOUxydkc4c001c0V6Y1JVVnRmeEhHWmJGYdIBqwJBVV95cUxNSEpNODhKdHdzaWJuRVJlS04yNVJTY2piek1HakZtbXpuUkVLaHloUW12dE04S0JOUTZSaWp0M2VhWmVqRzRTQm9mX3J6dmVVQ2JURjFBY0c0b3lBY0J2TUtlX1Q3VS1zLTF4c1JPa3VVSldUdzJUX2tRWnF5LWo0Y3lfUmJfTjU5QktjMU9SWTdzclNrbHhROXJTUjd0NWFLQVlEeVR3T3VqMXQxLWJkU2hYWFUzemYyOThWd3RGX0IwQmFkQkMzYU0wSWVqTU1vMk9OM3FaNEtodjJKaUlwckoyVzNRemk3N2g1RGlCN2ZwMllOUUtXaFdsZWVNNks0RUE0MmkyUU9QN1dRbWp6NEREc3NDRlotV3BpdEtZdHh4NE5MTTRUUzBxaw?oc=5",
-      "fecha": "2026-11-25T23:23:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Congreso aprueba adición presupuestal de $3,8 billones para reconstrucción por el sismo y Colombia Mayor",
-      "medio": "Portafolio.co",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQWdYUU1qd0dKa05lbldRUlFzZmdaRUZSSXdJV0FuZjI1Ukt6bUo0dHpUeDBGeTlOU0FmUEk3VDVNQnNXNEZySmtGbnk5QUxWY1hyd2ZpR0FBTnEwRndXb0x5azNXVG9ydFh2R1BITkVSRUNORnd5bzdmY1lRWk1zNGo1Rmh5RktfamdOdEZjS3VLdERhaWdYbDdSMzVFLXFxeTlpeUh3WTZ6QlFhM1J0bE92djIyYXd6NGVTSmV3VGRPOWhwWVpmZnVUOWxxLXN2SUtfUEowRV9oUlBGZXfSAeMBQVVfeXFMTl9tdkc2S3JhaG5iWEluNERUN3dacTVCZDc3S0hsTmx2dThISk1PTnBLWTFFeFdXclExcURORC1JUnlvelBjUGpoYm1HTkJTV25hQVc1Rk82aTJyQURKSGlQb05VYXhBR09qYzBnM0JSMFVzdGUxbU42SDdRMEtJajlObG9Jc0JmR0M5dTdURFptRlZqMjJPQWRwMFgyTXM0WGR1b1dLUkJTS0xfVmZDblNYZEFRWDA2RHhPTDQxZlJoLTFEMHBmT0RLZWNaRW1IVXlVbVhMbnNRQUFfTkV2ZVFYTnc?oc=5",
-      "fecha": "2026-11-25T23:19:15.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Gobierno consigue recursos para tapar huecos presupuestales y financiar la reconstrucción tras el terremoto",
-      "medio": "Revista Semana",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUFFVWEVSenNQdDE0clVtaWpWRDRaN2FQNG9lZzdqc25ackVVWFF2UVV3a3lVVUFOVmdHdmhnejJCdTFtQU9JOHpUU1F6Q3FaeVJ3MGpEbDhySFlnV3VZOERabmsxc0RQcWdKRlRNUkY3b0ZhX2NCeDZCcFlzNVdwR3pkSTVZZE85c2J3dlZRNVNSNTNpdEVkOU9pbExsNURkMVBHcXpsUkN4MFY4VjEyMDBTYVFMdmFCYmctTGdKZXBxdTlyYUE0M0gtVmgyZk1zeEVDVkprSlFGZy1WWHYwTlE3dWlDT1NXSXE5QVNHYWdmdjc0MGRFaXRHRnpkLXPSAYQCQVVfeXFMT25PeTk5bDdFYWh0NlhBZnV5akNIRWhkdHlZcUpDMkVRaHE3UjNQT0JaaDBHbjZ1ZXhFekJ4Q1g1UUR4cHU5S3ZpbUVuY2s1TmJZNXBsTlVza24wVkNYaks5dzc5Vjg0dFpVWWVydXVjdG1qTGZrbFB5eTZEcDFxSTZmd1BoakpkLWFILWNNVE5rV05PWlVOcGFoQlpZcTNoUXpmSTRoY2FtSEVmTWZUaURlZGsxSEtFNS14OW5vNkR3OGkzNFpIeDFETnEwSzN2cE9MMjN1WmpLN1FpbHpYaVZKNzF4aGtKazU3X0psdHdzRF9vRm5YOTJ2X2p4RlBiWmhtM0E?oc=5",
-      "fecha": "2026-11-25T23:18:36.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Así se gastará la plata del Fondo Milagro: cuatro sectores recibirán el 77% de los recursos | El Colombiano",
-      "medio": "El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNDhqandZR1ZDRUJTUzNIdk5LOXJHZTBqb284UW91LUdGWU5WX2JBcEFJSEZYT0pqN0FYSTZmbEI1ZXN0WU9nZnlTNGNDTU1TRHRCQkFVcDliTy1FUE1ZT2JqellLeWh1YnZraWlVdUQ1eDVCcjdDRmJHaHdlQnVhSWotTDk1c3F1U3lKYkU0Y0d5Sm1LVG5FQ2lVNlpXOFJHYnE3NExUN0p0UVYtNEJ1SzhGZG5uNlZfdTVnQXdTQ3dXb0xCR3gyRkpWMnNvTHZUTHfSAdcBQVVfeXFMTUZ0WUFkODJFVXRfZzJVT3QtTmZ5Mkd3NzFtQkZYTHVGcW1oZ1duWURqNjVsaGh3Z3pQTS1sd3JWNHBJS083VEtzZGtJb0RqUmxHNHg4RHUtMG1xODczdi1wUzFPQ1hodTBvLU9rT3VCTldtUUd5RzVOS3NUUFdIWlB1STR6ZU1YQkw3djdyak1TcS1ySmdkNzdBblpPY2Q2OHRFVHBYT3pPOEtGV0xNeExmTkl0TDhSdmpxZmc2c09yeWZpNTR6QkM2aVc2cW9oRjVyX3pPWEk?oc=5",
-      "fecha": "2026-11-25T23:17:19.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Comisi&#243;n del Congreso llega a Risaralda para evaluar la reconstrucci&#243;n tras el terremoto",
-      "medio": "Caracol Radio",
-      "url": "https://caracol.com.co/2026/11/26/comision-del-congreso-llega-a-risaralda-para-evaluar-la-reconstruccion-tras-el-terremoto/",
-      "imagen": "http://www.bing.com/th?id=ONUT.c2bdFBZE-FIfImxXfgBFvA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-25T23:12:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Así se gastará la plata del Fondo Milagro: cuatro sectores recibirán el 77% de los recursos",
-      "medio": "El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNDhqandZR1ZDRUJTUzNIdk5LOXJHZTBqb284UW91LUdGWU5WX2JBcEFJSEZYT0pqN0FYSTZmbEI1ZXN0WU9nZnlTNGNDTU1TRHRCQkFVcDliTy1FUE1ZT2JqellLeWh1YnZraWlVdUQ1eDVCcjdDRmJHaHdlQnVhSWotTDk1c3F1U3lKYkU0Y0d5Sm1LVG5FQ2lVNlpXOFJHYnE3NExUN0p0UVYtNEJ1SzhGZG5uNlZfdTVnQXdTQ3dXb0xCR3gyRkpWMnNvTHZUTHc?oc=5",
-      "fecha": "2026-11-25T22:48:18.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Gerente del Fondo Milagro denuncia campaña de desprestigio con influencers: “Gastan $3.000 millones para atacarnos” | El Colombiano",
-      "medio": "El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGRJTWNyWS13d1pZN3U0eGJwQVdFLXJuaW1YS285Q3RMUTdYNU0xM0M1RXd5NGpITDQ2ck9aY1ZHWFEtaUIzVGtQMWZXWWVjejBFY3FWUTdmLWYybkxBQzk3OEV1N2Qwb0hUX3lZbHF3bzBxSTlBWVRKMVVzNlRNVlE1aEI4YUJhTXBLcUwtU3ZmZUlDLWl6OGZjZUhvOURTWjU0YUZCOUdDWDU5RWfSAbMBQVVfeXFMUEJQZzE2T01CbVJESHlub3lnc3V6VE5rV1dHYW9rRmJuRnRScWVFRFVodVRSSy0tWnVQNjd3ZDRCUFgyVkNmRmtQdDdfYWtGdDBhSjZOTnozS21rSE9UbXRBb2hZQ1RGOTRwVVM3UjR4blRyZzMyOFZLYTBOSm9Xa1dHZGViODhHb1BmbGRPR2dhVlJBNEx4Y1o1SE93Zl9mX0NESlhRM1hKTDh2dkZ5cWlyWmM?oc=5",
-      "fecha": "2026-11-25T22:34:06.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Luis Felipe Henao denunció millonaria campaña de desprestigio en redes sociales contra el Fondo Milagro: “Tenemos identificadas más de 3.000 cuentas”",
-      "medio": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOeGllUloxc3VPaTJkaTdDdkRaSDR2VW9fOE45M1pBUnlXTGtFRXVYV1VNeHhaaWh0YWVQOVY2RzBaQ0tUYl9QZlFhR1Z3YXMxcDk3ZjdHYXpnSG5jNFkzVmpDcm9GOUNwUUQ5RWV6ZkU1RHRQTDFKZWE4S0hPLXQ3TkdzYVNldFE2cWF3djQzanl6SnNrc0tKUTZpdkNUVXZRb0xxMXVkSS1BN2VlM01fc1VFQnNsV0I2TTE5ZmtNSFNiVjB3MmtoRkhJaFY5cGR0ekZhQ0xmaC1PdzhkTHRGUF9DN0w2NnhpODQxOEhZQ1FFdTBVcTJEMFFITGpIMElOUzh2amVCU0tVMDVvN3QwcDNmcDEyRk1jOFHSAbQCQVVfeXFMT1g4a0R6WVRNUnZjdUkxTXp5YmY1a1ZQOWdscjZLSk9neVhuRGlfRWhiN3RueTRBTGRGZVZ2Y3F4eVBKcXEyREt1WlNuOExScDlUbktWd2lUcXRRaksxM2o0cWY3bElpbjctLUtfSnJ1bmVoUndobV9HZVdnS2tPbWd0RVhDWGR3OWNpUzdUMm9WRTY1Qzg2aE9BRkJYeFBuZDBXVjhwb1hBOGFrQzlXMUJBSFlfZkY0aHpMQTV4WGZOWTd1NHkxcmNVVzFkdmMtUWxoSGMwZDFKMFhGRFYtdUF2M29qS3dqSUVxN2ppWmxfUTRnbHNsMm5LOXNVbUw3X2RSTmQwOEp1dmV3VEpJdm9QTHhCRGRJQU00TzF4clZhbGMzLVNBOGFZZnJRSHFKbkNHeWE?oc=5",
-      "fecha": "2026-11-25T22:34:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Fondo Milagro no tiene dinero suficiente para reconstruir las ciudades afectadas por el terremoto: “De cada cuatro pesos que necesito, solamente tengo uno”",
-      "medio": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOamNGbVJOX1ZfQjB6V3d3TDF4Zi1mWnRHRno3a2UyZ0JsdkRhcFF6dy1aN1hiUHJtaFE0TGxjU0VYTmV0VHFycXhtWDkzSFI1Rm5GbndseGJERmo0MFhaT0ttZ1lZZzFwcDA1b0l6ZDloVlo2endXZElNckQwMExra2UzOUtxQjNOR2p0Z0JnVjRLSEtRLWlPd3FsVWpEZFdVRmtnellodmhHYjcteTIwdWtfWlQwUnpmbk5PNTFfb1FCWjZhYmRFbkJ6SXhmeUc2QjRXYUQ1SFpVaUZQcGRMVmRrYlJ2NVR1d2pGdlJ2TGpubTYxOGNsV2lkRXRXS3VabzhyeGVJLUFEUkQyeGxWQllNX3BPa3E1UjlIVG9teEsyd9IBvAJBVV95cUxOMkxpaExUZUdQRDZiSmhqdHhMajY5Y0NDRmJyRXhrdUlOcmlXbWl6MFJzNkozS0NDRVhDa0Y0alQ1NTIzVjVqbWxXTUdtTklIXzlrMmxsU1VBb05tU1lmd0N2cWhvNlhaa1dVTndPOWtYc0EyaVJSbGRQSDFVV20wdzQ3SFlyZUNiOXd5bWJtTXJLb0ZmSkNQX09mdEZ6X2daWEdvYzI0SXh3aktvZWJ2NWlkQ2NYU1Q3X1hQbWltU3Z1UDZEQWdtT2cxeXU2MWF3amhSUTJ4Rk1TakYzTUhRLVNWQjdrUjBwVnFFY3NsS2lUQ1JjOTE2dzBXc3FBdUk5cTZiblQxRjRuNzFzN2loVmxoMk5RU29aS25OV3R6d1A4WkMtdFRBVFRLdFFORUdmckZoMU1TT1hvMDlj?oc=5",
-      "fecha": "2026-11-25T21:38:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Reconstrucci&#243;n tras terremoto costar&#237;a $58 billones: Congreso debatir&#225; las ayudas en las regiones",
-      "medio": "La FM",
-      "url": "https://www.lafm.com.co/politica/terremoto-colombia-10-de-agosto-congreso-debatira-ayudas-en-las-regiones-418358",
-      "imagen": "http://www.bing.com/th?id=ONUT.w7smB58vIqFWSScrx5v0WQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-25T21:33:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "“De cada cuatro pesos que necesito solamente tengo uno”: gerente del Fondo Milagro",
-      "medio": "Forbes Colombia",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTWtvZmJNOXpsNDlBUjREcG1mY2Zmc3RwdDFmX0RsVHNBOU0wSVdXcVZDS3g1UkM3ZEc2Z1JNb3ZqRWtlUUl4ZWNFX0VoUEpLYm9VVk1PLUZPUld1b1pHbGI0S3NTLWFITUNNVkR4VHFENzY3RThvd2tDVDhraG9qb1dqTFNyVVdEUmY5Y3Jnd1hqMzJxX3BSNmlKY1JzQS11azB5dk9xdHNCVmJnUzFqbHZqNXU0VFM0QmpRZThmZ1UzVGR6Q0JpQQ?oc=5",
-      "fecha": "2026-11-25T21:31:46.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
     }
