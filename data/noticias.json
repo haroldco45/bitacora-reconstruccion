@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-05T18:52:25-05:00",
+  "actualizado": "2026-12-06T01:02:06-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Terremoto en Colombia: una red de mujeres reconstruye 50 casas en Chocó tras el sismo de magnitud 7,4",
+      "medio": "Radio Mitre",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOelp4cnZUNUpXNVFOb2tldTgyQlZXQWNpYjNIcFRtUnNGSXNfQnpCd3hyTks5cWkzT09iSTd5TEwyY1NaWEFjcGhUZTc2ZEMyM3MwdE5CcjBMQXNrSW9mNC0ydm5TMURDWURKNk51cjh1OUd5b1A3Z3BlLWRmLWR5OGQtSU93TGdyWDBUMDhVT05ZYmE2REwzMUQtUXA5SEVsUHdWRVRkaWxrMUZ5NlpSZWdDMUc3ODZKYTRIQVE2bHMxSWllTVV3c3dNUFJCNW9FaEZMdFpyd3JRSzhnc3FUVUxQVXE?oc=5",
+      "fecha": "2026-12-06T02:24:44.000Z",
+      "depto": "Chocó",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
     {
       "titulo": "Damnificados por el terremoto en Cali podrán reclamar el tercer subsidio desde este miércoles",
       "medio": "Caracol Radio",
@@ -17,6 +25,15 @@
       "fecha": "2026-12-05T18:00:00.000Z",
       "depto": "Chocó",
       "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "Terremoto en Colombia: una red de mujeres reconstruye 50 casas en Choc&#243; tras el sismo de magnitud 7,4",
+      "medio": "Radio Mitre",
+      "url": "https://radiomitre.cienradios.com/internacionales/terremoto-en-colombia-una-red-de-mujeres-reconstruye-50-casas-en-choco-tras-el-sismo-de-magnitud-74/",
+      "imagen": "http://www.bing.com/th?id=ONUT.TrM74B9csozv51veur7YJg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-05T16:01:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "Familias afectadas por el sismo en Cali recibirán nuevo desembolso: así podrán reclamar el tercer pago",
@@ -344,6 +361,15 @@
       "fecha": "2026-12-04T04:43:00.000Z",
       "depto": "Caldas",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Tiendas afectadas por el terremoto reabren sus puertas con el apoyo de Bavaria",
+      "medio": "forbes",
+      "url": "https://forbes.co/sostenibilidad/tiendas-afectadas-por-el-terremoto-reabren-sus-puertas-con-el-apoyo-de-bavaria",
+      "imagen": "https://cdn.forbes.co/2026/12/Bavaria01.png",
+      "fecha": "2026-12-04T04:26:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
     },
     {
       "titulo": "Fondo Milagro anuncia subsidios de hasta $110 millones",
@@ -1060,6 +1086,14 @@
       "consulta": "terremoto Cali reconstrucción"
     },
     {
+      "titulo": "Cali alista la implosión de dos edificios afectados por el terremoto",
+      "medio": "Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeFdReUtvUlNDWXhTX1A4SHl4ZWJfdXRRTC1CWGVIV0JyenVqOFR2S3lxRXBPSFJVQkRIT1ZDX0FTNnJGWWRNUW1xVjF0cThpVGt1ZFVvS29HMXBMOVdsWEI5VW5OTWtYbThsOUhQTTlzWmp2RzNsb3Q4bkptb3VhYVNKdlhURWNSTWZDUjBuZTltVndWRlRhbEc0blFvcDJTZlR4MXlR0gG6AUFVX3lxTE1uaTZrcm14dC1Fd2tRX3QtSk1ibWxIdUZyT0VLTGI2OXNBemNZbk5vZ0JYZ3hIbVMwQXBNUGNkZGdpYXBhWU1fdVQza1VLRi1uT0cxSktzb09RbWxnNEJhRjJadTVKME1FWkl1NE5KbzIxdDFjZjZlamZyUXhuOGdWa0FfUk02WG1uYUt2NThaRlU4V2lSRXA3T0dRMTNxMTlWOVJYSVlqaEprRTA3RnZtWlQtVWN1NDZsUQ?oc=5",
+      "fecha": "2026-12-01T12:54:49.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
       "titulo": "«Hay que reconstruir el alma»: el desafío que deja el terremoto en Colombia",
       "medio": "tubarco.news",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOG5ocVJ3dllCSXVKTDhMdzhGeUk2NzFxSGxHbnpjYnF5M0I0dkpReGVQV1RHRzh6Q1BQbUx6S3ZoZy0zUk15WmpQNlhydGFVZmk4eXRKQjFRbF84bjdOUFMweXd0ZUVOTkNYTElaMEpqYWRzNTUxMmlLc0tDTk1rd1dXdTJPRHY2bGc?oc=5",
@@ -1672,42 +1706,6 @@
       "fecha": "2026-11-29T10:15:00.000Z",
       "depto": "Risaralda",
       "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Valle busca reactivar apoyo del Fondo Milagro para las demoliciones tras el terremoto",
-      "medio": "Caracol Radio",
-      "url": "https://caracol.com.co/2026/11/29/valle-busca-reactivar-apoyo-del-fondo-milagro-para-las-demoliciones-tras-el-terremoto/",
-      "imagen": "http://www.bing.com/th?id=ONUT.0hxXyjAyuAyA6rgpczG0GA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-29T09:48:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "As&#237; fue la implosi&#243;n del edificio Invico en Pereira tras terremoto",
-      "medio": "estrelladigital.com.co",
-      "url": "https://estrelladigital.com.co/nacional/edificio-invico-pereira-implosion-terremoto/",
-      "imagen": "http://www.bing.com/th?id=ONUT.-JvpOY63MA2BCC2sCFi0qw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-29T08:28:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "As&#237; cay&#243; el edificio Invico de Pereira, primer gran infraestructura implosionada tras el terremoto del 10 de agosto",
-      "medio": "El Tiempo on MSN",
-      "url": "https://www.msn.com/es-co/noticias/other/as%C3%AD-cay%C3%B3-el-edificio-invico-de-pereira-primer-gran-infraestructura-implosionada-tras-el-terremoto-del-10-de-agosto/ar-AA2iubmm",
-      "imagen": "http://www.bing.com/th?id=ONUT.fagS9sKVRODGE-JODfwagQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-29T08:27:55.000Z",
-      "depto": "Risaralda",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Damnificados del terremoto en Cali recibir&#225;n el tercer pago a partir de esta fecha",
-      "medio": "Portafolio",
-      "url": "https://www.portafolio.co/economia/regiones/damnificados-del-terremoto-en-cali-recibiran-el-tercer-pago-a-partir-de-esta-fecha-507344",
-      "imagen": "http://www.bing.com/th?id=ONUT.5BKy7HEj3x5rJnhykCOYRg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-29T01:40:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
     }
   ]
 }
