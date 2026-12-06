@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-06T01:02:06-05:00",
+  "actualizado": "2026-12-06T10:52:56-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Ana Luc&#237;a Pineda no ser&#225; investigada por manejo de donaciones tras el terremoto: Fiscal&#237;a archiv&#243; el caso",
+      "medio": "El Colombiano on MSN",
+      "url": "https://www.msn.com/es-co/noticias/other/ana-luc%C3%ADa-pineda-no-ser%C3%A1-investigada-por-manejo-de-donaciones-tras-el-terremoto-fiscal%C3%ADa-archiv%C3%B3-el-caso/ar-AA2iY4FX",
+      "imagen": "http://www.bing.com/th?id=ONUT.G20hfenKlDgOFxq4dq6Jrg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-06T06:11:35.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "De vender repuestos a demoler los edificios que dej&#243; el terremoto",
+      "medio": "Diario El Pa&#237;s",
+      "url": "https://www.elpais.com.co/cali/de-vender-repuestos-a-demoler-los-edificios-que-dejo-el-terremoto-0617.html",
+      "imagen": "http://www.bing.com/th?id=ONUT.o20Cyx301CiPdoPrv0IWSQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-06T03:16:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Cali reconstrucción"
+    },
     {
       "titulo": "Terremoto en Colombia: una red de mujeres reconstruye 50 casas en Chocó tras el sismo de magnitud 7,4",
       "medio": "Radio Mitre",
@@ -50,6 +68,14 @@
       "fecha": "2026-12-05T13:58:34.000Z",
       "depto": "Quindío",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Congresistas citarán a ministros por demoras en ayudas a damnificados del terremoto en el Quindío",
+      "medio": "CiudadRegion",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUTBER21KNUM5b0pESTJ6Szc1dEpfSG1VWU5Cd0ZHMGI4a3k5SXlrdzVxMmV4QUQ1MHpRM2ctTEswWVZCTHRzazdfUEhtSUVIaFV6QnFjQmNTS044T3JSZjRlcUpBNkpmNnAzSzRYSXUzVzZway1MZ2dKVWpza181U1o1TEFlaGcwc0hlOGhWaWZZcndRVmlKbEZxOV84ZWJlVXlRSw?oc=5",
+      "fecha": "2026-12-05T13:28:24.000Z",
+      "depto": "Quindío",
+      "consulta": "damnificados terremoto UNGRD"
     },
     {
       "titulo": "Terremoto en Choc&#243;: el rebusque sostiene a las familias casi cuatro meses despu&#233;s",
@@ -970,6 +996,14 @@
       "consulta": "terremoto Pereira reconstrucción"
     },
     {
+      "titulo": "El devastador terremoto de agosto en Cali: las mujeres representaron el 63 % de las víctimas fatales y el 68 % de sus negocios se frenaron",
+      "medio": "El Tiempo",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWWlZbHp0OC0wUFE0dmFHY245LTIwUEh4Ynk0cUhEYXJ2YzZacWpBXzdfWTBZdlpQUlF1YlU0Q01WTTJ6Qk1IbjF6VV9tNXR2aTZod3lhcm9CM1J1RWs2M2RPZFJSX1d6cXhYc3JoRWNseHAxSDlfazJ1QkhqVHZHS200dkZyLVNYWnlwSl9yQ1BXNVFpSlRlaUYtWWhTRjdkXzl1OFV5c2VwUVVpelptSFRVWXBKZi1LS2RoZjk2clNfdlNwM0xfNmhUQUVnb2luczJsSWhHU0FBVE5JUVY4MWl3WkNUSmdLemVtSktIQVQ4NkQtb2RFUWRQZk10Vm9mWjZ3NnQxcTFQei050gGSAkFVX3lxTFByYmp1Tk02MlF6eW9aa3VkcVB2dkwtelhDZ2pCWW15NkkwaVVQV2tIWnY3dkNtVEppcFFYNXFHSEN2ZjdXRmJjWk1EMDQxNFdHajJPN1c0X01STmdoYjByR0M0UTFUMV9yMUF4cE5ndTdFQmRLMFZkbTFPc1QySEZ5Z09CMGxCTEh6eTdLcVNmSlB3LUtYYUN3YVFCeG5lNkFNemtOSEZiSVA4a3BkOGE4aG90S05rdmFqY0dENzZJajRkOXdIY1RxWEs2Z3p2amF5d1YydXAzS1FxWGo4TlZKQVRNdmtaZGtBa192Mk1MZHp0bjE4akNWODEyVU5YR08zZGNIa1gwSWJJQXlzZDg1OFE?oc=5",
+      "fecha": "2026-12-01T19:33:02.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
       "titulo": "Ministro de Vivienda anunció que damnificados por el terremoto podrán acceder a subsidios de 90 salarios mínimos",
       "medio": "El País",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTzlpNHM4cXhJN1AzTVIyeUY5WlY2U2t1amZIS0FDX3pGNXh1cE9GUmx0TGhLbXFGQ1VmanZKcy1xVk1PcGhEWnlUdEVNVm9ERnI4Sno1dG42cGlma1BhUnBIOEpweDNlQUFQLVlEZEpLbjBQVlJmZzJPQThfR2Y2NFE3QVFUWUJvNXJMZEJucVZweWpiOTVNbFFZb0czZG9UeFRGbWtiT3pDUE1jb09Qd05SbDljZmFOLW1lTW12aHRmU09LX1dhbjVXV0RidmZFcDZjZkJSU0xyS2YzbU1DUUNxOXJRQ084X3RwUzRR0gHzAUFVX3lxTFBLbmdkbWpMaWZQd1FlNTJlbnF3S1EzdWpKb01CejVzcXJkaFVBT0tmR0VMX1lhemRfTGdVeDZkNTMyaENZQ2x5b1BhX3o2cHdfU0hoN0FKQk5ZQVhvcWdlNlZweDl5b01Td0ZMLThNY0t6YWRLZ3NkcWFvNW4zRU9yeml2MEYzZmp1ZW81amNYY0wyWGVYWFlFcl9uUzFzRk9OcXRVMEdwZ0ZVbmxhcHYxNXBJWkdtNU15a05fS094UUNoYUtVa0JyNEdxQ2JfUnJzN0lhbFRYc1BvYlVZelBQNHREeHh6WWlrMnZrdDUtSzlqdw?oc=5",
@@ -1587,6 +1621,14 @@
       "consulta": "viviendas damnificados terremoto Colombia"
     },
     {
+      "titulo": "Valle busca reactivar apoyo del Fondo Milagro para las demoliciones tras el terremoto",
+      "medio": "Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjJOZEJjWG50UC12d1RWOWQxNlpFY2dlSFY4NWFjY2djYmU4SVk4d1VIbTZYcjdrWHNQZm8zQXhZQUZaUDdrQkI3RjR1NnIxY3dHZ1VXSjNtRXk4SnFPWnNJTWNLNTBaVExsS2JLd1A2OFBlWjlKVHF3d3M1d2VPSXdRZDI2Y3Z2c1A5eXR6NUpaNE5fS3JVdVlXc2FERDVnakJzcGtwOE4wVW9NeDVGZTR1RWJUUi13a0FFQtIB0AFBVV95cUxPaU9QbnhZSVNvaG4wV3pMbm5MLU5XOGJEVHdQcVMtUzZJcWJZRVAyek1LNXAyY1pJSnlrRkNiTlFtTlpMRnFLRTZCZXZoQU0xTDg3WmR5ZE5NUFJRN1ZoUFF2ak13WVhTV1JJMmctQXluZEpybUJ2dXgwaHltUzVRWlprVEhUYjNZZFpORkI0VkhNeXBRTHNvTFI2S19ES1VHSWUtQzljbVFzWWhRMmoxSTlJQzRDU1BWQWNsWUU2d1lwRUR2eVE3VmxwblNWTlMt?oc=5",
+      "fecha": "2026-11-29T16:30:00.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
       "titulo": "Así fue la implosión del edificio Invico en Pereira tras terremoto",
       "medio": "Estrella Digital Colombia",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNREhxLU5leG1GbjYtbGVfcE5rUjdES1I0eEctR3ZMbHJoTmlZYTRfZVVRX1ZVLTFTNTBuLUZHWkhCbGJwZmpOdkFyb3FZSGJ6YkRtQmxweUw1aGtQUVVyWkRFdHJyaHBLZFMwNHNsNjc1SFBmd3VsY1lRdXVtM1B2OHJQOE1HSXE3dldYTQ?oc=5",
@@ -1663,49 +1705,6 @@
       "fecha": "2026-11-29T12:11:17.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "As&#237; fue la demolici&#243;n del edificio Invico en Pereira tras el terremoto: era una construcci&#243;n emblem&#225;tica de 15 pisos",
-      "medio": "El Heraldo",
-      "url": "https://www.elheraldo.co/colombia/2026/11/29/asi-fue-la-demolicion-del-edificio-invico-en-pereira-tras-el-terremoto-era-una-construccion-emblematica-de-15-pisos/",
-      "imagen": "http://www.bing.com/th?id=ONUT.k9hGgP_kUSFCH7uXupBR8Q&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-29T11:33:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Fondo Milagro anuncia oferta de 1.600 viviendas terminadas",
-      "medio": "El Diario - Bolivia",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUERSWHVtZVhMU2hKRTQwZlJXLWJqVXVjOUFub3IycHF6d09DY2NqcEE4c2pBZFh5T2psNmtIVXQ4VmQ3d0ZneWdfaG5MLWNqTzFHQ3lRaDBkV2xCbHZaS1ZYQVp1dWE3TVlmTTVTd2NqS3FWNXlwTmhIckR3M3pGTGdnZmliTFFXTFo4QUw0eXgyMjVLdnlVT3VUZllyM2RBSHlfOQ?oc=5",
-      "fecha": "2026-11-29T10:58:56.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Un concierto solidario para reconstruir Colombia y Venezuela tras los terremotos",
-      "medio": "MUNDIARIO",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObkdSTDV5ejYtMEhGMFBHSjFpOWoxSWpJb21qRUdEZnFnanROS0JTMHRoZjdEVUVVWnZUVEFlSTA5VW9MZDRhblpmcUxXeU1XU2pXdmx6MXhSRnBqcmEyVWFZU043aTRDdFpCaUh4T1J4RDVxMlhmY2pLaUI5aWpLWFpnbnRPdzV2bm56LWM1RFFMZTFiMVZsQ1JzSVhoMlNHMGs4RlB6ZTR0VTVSUmNJUnR0Ml8wNjhiZ1RoZVNn0gHDAUFVX3lxTFBDdjdIZ1pXUUx1bVVnYlFPRnA3YU8xM25yV2JIVHBXcV9zOE9xajc1MzRGRXRCUFJud3RDRjRMZWlmN01tbmU4V1UyM3cwOFFlWGI3MzJiSFVCQ1JDUjRPckdKOHBRYkptNFJ1WG53LXNyV0h1bFVRbVpaRzJ5LTdFdzFRNEltX0REd09BQ003QjdkOW9fTzFlWXVxUmotNUpEMFl3QkdlUl92emxuV3ZzME9peVRZWlZwSVZiUU1Md3ptNA?oc=5",
-      "fecha": "2026-11-29T10:40:40.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Implosionan un emblem&#225;tico edificio en ciudad colombiana debido a da&#241;os por terremoto",
-      "medio": "El Nuevo D&#237;a",
-      "url": "https://www.elnuevodia.com/noticias/mundo/notas/implosionan-un-emblematico-edificio-en-ciudad-colombiana-debido-a-danos-por-terremoto/",
-      "imagen": "http://www.bing.com/th?id=ONUT.-ROSzx4I2wtMsMs18Jtrww&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-29T10:32:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Edificio Invico en Pereira ya fue demolido: as&#237; fue la implosi&#243;n que pone fin al dolor del terremoto del 10 agosto",
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/colombia/2026/11/29/edificio-invico-en-pereira-ya-fue-demolido-asi-fue-la-implosion-que-pone-fin-al-dolor-del-terremoto-del-10-agosto/",
-      "imagen": "http://www.bing.com/th?id=ONUT.50JlvOkobuw558kvEwVXjA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-29T10:15:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "reconstrucción terremoto Colombia"
     }
   ]
 }
