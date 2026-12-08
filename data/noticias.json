@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T23:55:34-05:00",
+  "actualizado": "2026-12-08T11:16:32-05:00",
   "total": 200,
   "noticias": [
     {
@@ -58,6 +58,14 @@
       "fecha": "2026-12-07T11:05:44.000Z",
       "depto": "Chocó",
       "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "Demandan facultades del Gobierno para trasladar recursos al Fondo Milagro",
+      "medio": "elcronista.co",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUp0WUlxWDhwdGZKSERScTBGSW96ak1TVzctSHZCNHNOMzRrT2RrMElUTU1rdm56dDJyZW5UM2I1MFNRT1JhRktuN3R4WFZLSTVIOEJrYzA4bV9qN2w1YmgxV3k2SXB4alBoOExCdkFTeTFwc3JlX0hSWG9ULWgxeHRPelY2Vk9lTm1ON2tJQWhhUTJIdUxPbFpSTG5kZWlPZVl5eXRLVHJGdw?oc=5",
+      "fecha": "2026-12-07T08:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
     },
     {
       "titulo": "Colombia. Tras cuatro meses durmiendo en carpas, damnificados por el terremoto protestan en Cali",
@@ -1690,15 +1698,6 @@
       "fecha": "2026-11-30T11:57:47.000Z",
       "depto": "Chocó",
       "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "El presupuesto m&#225;s alto en la historia de Cali llega a plenaria con nuevas reglas fiscales y $35.852 millones para la emergencia por el terremoto",
-      "medio": "El Tiempo on MSN",
-      "url": "https://www.msn.com/es-co/noticias/other/el-presupuesto-m%C3%A1s-alto-en-la-historia-de-cali-llega-a-plenaria-con-nuevas-reglas-fiscales-y-35-852-millones-para-la-emergencia-por-el-terremoto/ar-AA2iz8Ei",
-      "imagen": "http://www.bing.com/th?id=ONUT.E8IRqAv4El09Sj7lS3-4ww&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-11-30T10:18:55.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
     }
   ]
 }
