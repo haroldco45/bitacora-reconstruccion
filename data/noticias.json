@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T21:00:02-05:00",
+  "actualizado": "2026-12-09T09:40:17-05:00",
   "total": 200,
   "noticias": [
     {
@@ -22,6 +22,14 @@
       "titulo": "Cali necesita un plan de reconstrucción",
       "medio": "Diario Occidente",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSkNzLXo4SThocDBTMGxTVi1QOE5pbFhvZEREaXg0WHZKRnZMRzhqem1haGpqTVdTcWRnZ3BZSjQwNi1jVDRVX2VMZDRQTEJJMllBUGJZZjBjMzdxX1pnQUFYak5vWjRIM3BQUXp1WTcyU0o2eXMwbzRpOUFCU3lyejA4NGFEWlNn0gGTAUFVX3lxTE45b3Fady1id1hDRkd2WkhTN000eFU4dGhia3RXV0hMbDU1ZTRyeTRLeWwwX2drSXl6NkFKMzFUUG5ZT3MwaUx6bnVUZXNGUEhDTEtqNjVMNGdsbnVHRk03MnZacHo3aXRpeG83YndFNmFWLVZzbS1Cb2g2ZExldHEzOHlacVpycHBpbFJkWU5FOWVfNA?oc=5",
+      "fecha": "2026-12-07T21:30:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Reconstrucción de Cali inicia con el Fondo Milagro y auxilios",
+      "medio": "Diario Occidente",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk55U3JUYmxhbG5kTTRxcExkU0ZHR2I4RHlSamFqdHBFNjBic2RzbFRvVFRidVUzQ2FkU0JqSG9KUXhRV2x2WGRwT0UwclVaRDJPX2VBbGgzTVhHeGEwVko5ZmFYUU4tN2x4UkxnTHpsS3VjTmNKSG5KeW5ya1k3aHNZM2t1V0dCd0ZNVnhUNnBDeVI0RFHSAaABQVVfeXFMUGJwd1NxWWdaWHk4SXM3SnFFckt3RXBNaUF1YmtQdGw3UFNyQVo0ckRXM09fOUhJQUwxc0wwVXE4eEhGWnA4OFZRWmpNUncyTFpTQm5rZF9DaHZaWkgyOGlWc2RIeFEzcF9VdlQ4TnJDVzZ2TldQTTJpX1d6YUwzMDVKZi1ndVZPUFRjTFVNVG1QdW9raEdsZDVCWDFFekQ2eA?oc=5",
       "fecha": "2026-12-07T21:30:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
@@ -176,6 +184,14 @@
       "fecha": "2026-12-06T13:53:00.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Alcaldía de Cali asumirá la reconstrucción de las torres de Chiminangos afectadas por el terremoto",
+      "medio": "Diario Occidente",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xTlg3MExOUDZNU014QVdmeWVkSWpBMVItTTFGV0t2dFIxOG5tOFdNNXloZVB6dVRXd1pnbjNuUUZEeER2eWJjWkE3dEFLa1k0QzBQTEpfRTE1V2Ywc0FXMzljRE1XeGJzdFdYQjJ5dV9jaHAwNDBaZzhrWV9mWmfSAYoBQVVfeXFMT2x4VXpEQ05qazZYeWFsSUVnWjZCVjFnRXE5UUFVckVmSjBvZHdDR1AwcjV1bVlzT2l6TzJ1QTd1azU2OXZNYVdxY0Jab2l4dnVKa1JFeVpDYlI5ejRrLUpIRVFrNlBuYklKUmlSRm1qRk4xQ0UxWS1QWWVsaDBqX3NJdjJaWU1FY2hn?oc=5",
+      "fecha": "2026-12-06T13:30:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
     },
     {
       "titulo": "Cali: 113 edificaciones en riesgo de colapso tras el terremoto, la cifra podr&#237;a llegar a 150",
@@ -1680,23 +1696,6 @@
       "fecha": "2026-11-30T15:13:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Esta es la plata que tiene el gobierno para la reconstrucción por el terremoto: habla Luis Felipe Henao",
-      "medio": "La FM",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZU9tR0R4bTA0eDFZeC01eEdJZjdocVlzQXkzaUpvcDc3SmhHOE5aUUhlNlhyVzlybVIxYUFmbUxjMUprMmZrQmJncHdtdmZEYTdKU3NVRkgzVi15VU5HaXFFSHZQbXhLNG05LUx6c19UZWRSd3Y0c01UdHRYc2xPODhfSkpqMXZSbnc1RkxId2hhUVloc2dGaTZNMmpMYjNQMWgtdWdmakw4c2U2eWxEX3hER0tNZldpRkhtVDdBc1RPYmFpdDhHd0Rn0gHKAUFVX3lxTE1OeDd6TVZtYmxvMGlLTHN6UDFCV09lbVl5MjY5NE92ZmpVLUNIaHpJQ2ZiSm8xbVg4WDV1dVRvUGJPbDRVNXRGVGtTN0ZvaFpiSkdyaHBrX3FHSVVGdk5zWXE3dG5kMnM0X1J3bHpYUVNlbUwxTzVfZHhqR2FuOTFjejUtSmZIVDZDaW90OC1QNy1zVVZGeXZsanZPTld4ZUlIOHBObUJCUUxoeVJ2WEpLX0UwNmNvWi01R2tEWGZmS1dyTGRWek1GbUE?oc=5",
-      "fecha": "2026-11-30T14:31:16.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Terremoto en Colombia: proyecto avanza con 12 viviendas para damnificados en Choc&#243;",
-      "medio": "Diario del Sur",
-      "url": "https://www.diariodelsur.com.co/noticias/terremoto-en-colombia-proyecto-avanza-con-12-viviendas-para-damnificados-en-choco",
-      "imagen": "https://gec.hsbnoticias.com/uploads/articles/d06bff14-84cc-4b9e-9932-0c4bbb1e066a.webp",
-      "fecha": "2026-11-30T14:23:00.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Chocó reconstrucción"
     }
   ]
 }
