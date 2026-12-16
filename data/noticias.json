@@ -1,7 +1,63 @@
 {
-  "actualizado": "2026-12-16T11:45:16-05:00",
+  "actualizado": "2026-12-16T18:20:41-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Denuncian posibles vínculos de funcionarios con compra de lotes a damnificados en Pereira",
+      "medio": "Alerta",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXc1Z1ZPclQyVDVsamMwQTYzN01PTTVvemt1VlpLcEdCeDdCYUZEb1NnZThzVnBoR1otRlU4cEY5dmNCUUJyXzMxVFlVOVJiZ0VTVEd2QnBjekh4dTRKRE5vbkxBdGN4Nlg3REtJeWl1c3k0OUNha0JlS2M3UUdQSlVCNVZhaGRQNHhGLWJrOWRmcWowZU1RUzBHTdIBmwFBVV95cUxPNWRQVWZUbGVJUWN4WVpEZzVnamFfQ0IxTkU0c0VoRDZTNFB1cVprSDVRSGR2ZDZyU3dFWEVCanZCYkJrSWV4MVA5bFJBeWdXTllUTDVPdG9yemp4a3dKeER2ZWdrdkpkUGJ2SVlrZW9ETVNCX0NRUW1ScU5UaThoUGJVOHdGZGtPdGJJVlZTYVJRWjJJRmNjRE9zTQ?oc=5",
+      "fecha": "2026-12-16T21:57:53.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Primicia | Henao no quiere aceptar renuncia de gerente del Fondo Milagro en Risaralda: “Quiero que ella siga” | El Colombiano",
+      "medio": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGNnOXdjYmZsUnAtcGVISmhWWmFBUmwyUlRaYm1neFJLcWl6R2ZXNnl4LS1YXzBzU1p2cWkzQWwtajh3eGRKalNIR0wyQWZvZXBqY1Z4TVRULXdsTm5MVHRtVVJNSUZFZzFCYzlvOS1DajdkMnI4NjlNRWZhUUp6Mi1vckEtdG54TUNuQ3NISUJRSElLUkxreHBmUm9vSlZZNnUwZlVlbUYtUW5qQkVrNG5JWW1RYnRIVVlfdEtZRFRKNkY1aGx6Rllpd29DYzM00gHWAUFVX3lxTE9OMmlUcXhVVTQ4MzlWdDFYUGkyRV9RR09UTDJuWlVoTGdsdzNEc21ERFJLYXlsNkw2MWpoM1pSaTRBZ0JuMm1FeHp2alZDUi1WM1BYVDlKLTRfQlJidkhtZXlVNVg2WU1rc2lleE5TT1ZRSGI3RzBiSjZHRWJDX0ItZW1FVEZPQWJRdm42eUkyUXZIWFU5RzEzQlpReEZRcElIOVdIanFjRjZrVGlfcFNQcnVhRmNmSUxzaUdUYzdfdnZzNmtNc2xyakQxVzNfU3hGcmZRWXc?oc=5",
+      "fecha": "2026-12-16T20:51:49.000Z",
+      "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "La gerente designada para Risaralda por el Fondo Milagro, Ana María Cuartas, dio un paso al costado y salió del cargo. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "medio": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRHhiNkVLOE5tRm1VU2ZXOEY2SEZOUnhxcUtYVExUM1laMXAxZDh4RnZ5Y3hhVFBDTUpQZFpxODk3UkJGcTBqZlhtQVZNRE02ZEFsbGR4UFNHQWtPUC1VeWVOMC1PMS1UX1ZuQmJ2LU9XN2Z3TUI5UktLSUhlb1FNOHVwWVlwZ3BPRTdJdk43NEJLTVVod29sRndIcjFTWUN0TDZ3SE5OdTNDcV9QdkQ3UE5iRjVpNDljRlhhZzVnYTJmRjhfdWF0ZVhaSkZJMlZURnFCczlwYjl5cHVYTUh3SV9wYnJOam1uVWc?oc=5",
+      "fecha": "2026-12-16T20:02:36.000Z",
+      "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Ana María Cuartas, representante del Fondo Milagro en Risaralda, habría renunciado a su cargo: Luis Felipe Henao habría rechazado su solicitud",
+      "medio": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNGw2NXdEbHJiQk9ZaW5aSEtIdkNLbDB5M1M3SFdubUZZVHM3aDh2Q0xmMlVQMHNJb1UyeGJXaHg0dVJRZzBWU0EyZHpDVUVjQ2lwS3ZWaC01cXVXNHkxQkh6SFBSY2xlZzFMamczTkU5Rk9LWVVmc1c1TTJyTVdfTEljRTIweWdlZlFkUDhUQzdGN1JRZm9rdVl3V0lMQWsxSVZ1M0N1RE5lYWJNTEh5dUVCQjF1RHNrdldWb1A4X3JncTJfTHgtU2FENXQzTnU3dkYzbDZtY19MaXVQZlNZRVdUQjg4RjVFM0czbkp0eU1BUGctYV9HSVkycVFZM1NUcWtFbEFaS0lZX2V6RDBiV3R30gGsAkFVX3lxTE1CcGF3YU14dENISXk2RExJZmlzS0xEQ0RkY0d5MzNfSXBhdmp5b0puOURjWlUwMVdLTlJfLWhqSHRtV0RST0RiQkJPb19oTmV0NjJrTTlsbXRyaFlvZXkzc0V4Q3JNdksxdGMzM0hubm5GQVVFRnpmTXg1NFBGY2VzWmZIVWVYOGxzSDhqQk5JTmxOdml3U0RkRjdLMXowY3VMak1lRG5rSWt4UTdDSjlFc0NZTUNtaFFxdFZpd05MbDdBVHBjeS1vTnZ2S1JWTUtibjBZaHhhU2JTN0pscnhuZXIydGJiRHhMNnpQcWZHY3ZvRDRvZlh2TUI2eExxYjlTYk1XMkNTYnVpYmJiNEZyQTdfVlJVdG1sMVpDRjJDcHhLQkJtcTdEOVZpUQ?oc=5",
+      "fecha": "2026-12-16T19:09:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Cuatro meses después del terremoto, Cali avanza en la reconstrucción y la atención a las familias afectadas",
+      "medio": "CAMBIO Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWHZQTko4aExBWjUxSGdTN0gzaHEyZEtGX3RaVjdRbmw3TXJzbG9JX2lSMVlLTG5hd3ZjaUJqNEV0bVhEa0hQcXpHaTZpQ0ZPZ2FUYTBwcThPbnhXY0NOUTMyWnFXbURKcnNrMVZ6UzdnRjgxOENfa0ZhLUNId3YyNXItdlFLSUpXODlMcXJZYkg3Qm1PcnhvUXJDNXdzdE5NVFNJQmw1UGVqdW94akZrQl9STUNuMGk4RTlFb1MzR2hWWW1SUlFBTEZhSGZfRTc0aF9pc1ZpQjJKYW15TW56NjRwWjRsdjg4UzlOOWhUNFhhV2JOcGUwNmd1cG5vUQ?oc=5",
+      "fecha": "2026-12-16T19:00:15.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Una familia afectada por el terremoto recibe apartamento en Cali",
+      "medio": "CW+ Noticias",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUEY5eF9BaVFrd3JQbTFScGRMRVY0aXh2T01kX3NnYnZYUHdsTnBEVjdsaHptMHpINUdCb1h1cWpBZ2c0THNQOXJBRnpVbGo0VHZ3SE04dENZd2VJREd2b1EweVczWXpobU94TWk0clhxZ1FqeGYzbW9XYV9LUkVPYm5zSHJWb3BZdHpVRnFiVlJFU2lwekU5VHRIb3VsSVlsTVE?oc=5",
+      "fecha": "2026-12-16T17:45:13.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Renunció Ana María Cuartas, gerente del Fondo Milagro en Risaralda",
+      "medio": "La Silla Vacía",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLXpkVWxuazctUHVHWGZQaG1GRUNHM3BxcV9iUzRUS3NhNkNHaUk4YVA4V3hsODN3TGRNanBCYTBoRnlVQkJmc0dIQXBvdXlyWk5xTjhEMTdOYk55MU4tdmNvRWNpenB3dUItSG5BRWhzMVlKeXY1cHRRMW1DaEl4UGE4TzJYQkFVRkFDbHhDVEE4ano2aWlwOVV4VmxnT3hDeWtHNS1n?oc=5",
+      "fecha": "2026-12-16T17:39:52.000Z",
+      "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
+    },
     {
       "titulo": "Risaralda se queda sin la gerente regional del Fondo Milagro: Ana María Cuartas se separó de su cargo",
       "medio": "La Patria",
@@ -17,6 +73,31 @@
       "fecha": "2026-12-16T15:30:50.000Z",
       "depto": "Risaralda",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Una carrera de esperanza: Skechers y la Cruz Roja recorrieron 224 kil&#243;metros por los damnificados del terremoto",
+      "medio": "Publimetro",
+      "url": "https://www.publimetro.co/noticias/2026/12/16/una-carrera-de-esperanza-skechers-y-la-cruz-roja-recorrieron-224-kilometros-por-los-damnificados-del-terremoto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.FX0CNBOJ1VfZqh_xLJl_GA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-16T15:01:00.000Z",
+      "depto": "Nacional",
+      "consulta": "damnificados terremoto UNGRD"
+    },
+    {
+      "titulo": "Nueva renuncia en el Gobierno de De La Espriella: salió ficha del Fondo Milagro en Pereira",
+      "medio": "Pulzo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVnBEd2thWGJfNGZESUUzT1RLOFFYV1plQUlRVEY4ZWZfel8zQWoxUEowVEdHZDBxS2VGU0ZHNFM4ZzZucWlTV1ctS1Y2MWtVMktGc2RoZVpNVzZqT2xmbFNvN2V6blVySGRTeXhPTkROeWptMUVRcUtRSFMwYWszSlhuQndsX1QtdlhBdlRvZlFQbF9sVndTWEdiSdIBoAFBVV95cUxPdndoWGxsZV9WMjIyTklfbkZzWVZGRmR0OTRzeUhBOXBtM2VBdHc0YVRWTE1tTTNhMWsycWc2SWs2M2Z5RlFmRUJYZDczZW95MUtGTlQ0N0hPOVZ4Y2FhNzVSRU05Nl9iVE8yLVpCakdMMUZrSUxtSEVqamRDeE9seEN6VkItSXdKbjJFM3ZrM2tCVmdERTE0RjNGX3Z5Y0Ju?oc=5",
+      "fecha": "2026-12-16T14:11:37.000Z",
+      "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Renunció Ana María Cuartas, gerente designada del Fondo Milagro en Pereira",
+      "medio": "Chica Noticias",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSTFoVFo4Y2R1SkppMmZackpBR1I0aGV0NmZ6NDdwbk9HcUdBMGdzbnY5ZHNaRHF1MExhVTBWYUo5MWZvM21McXV2MGE3Y0hLdWRsRDdUQV84S05mQ2tFeWJsYUJMU3VTMnk4S1MtemY?oc=5",
+      "fecha": "2026-12-16T14:11:35.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
     },
     {
       "titulo": "Renunció la designada para el Fondo Milagro en Pereira Ana María Cuartas ​",
@@ -39,6 +120,42 @@
       "medio": "Caracol Radio",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTU1YnlVTW02c1FteC13UmxBMEczd1FWY1NYOTFCaG1ON1VxSEJCUlY2anpjZjc0U0dyTWQtR2lxakJPbmJEU0k5SVhCQTNCbExhbDdEYkhuM05mSGl6VkFaSXRGSDMxdm9sMHlLelBRODBqLWVoOVR6blJXNkRhQlJGN1ZsUkJqV3cwUEtnWFN4SWNIb0xPNmlSdFBYRmRpZW9DeEZpUXpuTzTSAb8BQVVfeXFMTnpBX3I4b3NmMk9UTExlWkV1ajZoSGc0UHcwZ3pkd0s3aVZDSGZXNWt0bFUxd1VuX0hBREt0SWVqSVBKeVgtcVNaUlhkQmJvSlhMRS1talhlRHVZNVU5Qnd1Q1dOM2s3d2FpSU5OSGxWTmNtWDFtSHhhVXRjUXE4eW9ldkJEUmg5Yzd2M0ZGSmJiWHBwX0otTVpBX2E2LVNtVmhXSDF3OElGUWNUYVE4bmhsNUJsVHQ3bmV1Um5YM3c?oc=5",
       "fecha": "2026-12-16T11:39:14.000Z",
+      "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Ana Mar&#237;a Cuartas, representante del Fondo Milagro en Risaralda, habr&#237;a renunciado a su cargo: Luis Felipe Henao habr&#237;a rechazado su solicitud",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/12/16/ana-maria-cuartas-representante-del-fondo-milagro-en-risaralda-habria-renunciado-a-su-cargo-luis-felipe-henao-habria-rechazado-su-solicitud/",
+      "imagen": "http://www.bing.com/th?id=ONUT.PpFN8zLSoz54pPhUhlLXsA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-16T11:09:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Cuatro meses despu&#233;s del terremoto, Cali avanza en la reconstrucci&#243;n y la atenci&#243;n a las familias afectadas",
+      "medio": "Cambio Colombia",
+      "url": "https://cambiocolombia.com/contenido-especial/articulo/2026/12/cuatro-meses-despues-del-terremoto-cali-avanza-en-la-reconstruccion-y-la-atencion-a-las-familias-afectadas",
+      "imagen": "http://www.bing.com/th?id=ONUT.INVq8Y9P_oF6pvrd5wIqNQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-16T11:00:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "En Cali han entregado 30 viviendas nuevas a damnificados por el terremoto",
+      "medio": "Blu Radio",
+      "url": "https://www.bluradio.com/regiones/pacifico/en-cali-han-entregado-30-viviendas-nuevas-a-damnificados-por-el-terremoto-rg10",
+      "imagen": "http://www.bing.com/th?id=ONUT.1X5AOeytxmWtGCxq8_R4gw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-16T10:58:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Primicia | Henao no acepta renuncia de gerente del Fondo Milagro en Risaralda: \"Ella es fundamental\"",
+      "medio": "El Colombiano on MSN",
+      "url": "https://www.msn.com/es-co/noticias/other/primicia-henao-no-acepta-renuncia-de-gerente-del-fondo-milagro-en-risaralda-ella-es-fundamental/ar-AA2jHmcP",
+      "imagen": "http://www.bing.com/th?id=ONUT.2lX7-RdsltR8ycBnj7T7LQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-16T08:54:35.000Z",
       "depto": "Risaralda",
       "consulta": "\"Fondo Milagro\""
     },
@@ -70,6 +187,15 @@
       "consulta": "\"Fondo Milagro\""
     },
     {
+      "titulo": "Firman convenios por $43.817 millones para recuperar escuelas afectadas por el terremoto de agosto",
+      "medio": "Minuto30",
+      "url": "https://www.minuto30.com/firman-convenios-por-43-817-millones-para-recuperar-escuelas-afectadas-por-el-terremoto-de-agosto/464699/",
+      "imagen": "http://www.bing.com/th?id=ONUT.SyZxFngkrflsdVNSCYrLiw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-16T06:35:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
       "titulo": "Nueva renuncia en el Gobierno de De La Espriella: renunci&#243; ficha del Fondo Milagro en Pereira",
       "medio": "Pulzo",
       "url": "https://www.pulzo.com/nacion/por-que-renuncio-ana-maria-cuartas-fondo-milagro-pereira-PP5381402",
@@ -86,6 +212,15 @@
       "fecha": "2026-12-16T05:24:00.000Z",
       "depto": "Risaralda",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Plaza Renacer: comerciantes afectados por el terremoto en Pereira recuperan sus negocios con apoyo de Postob&#243;n",
+      "medio": "La FM",
+      "url": "https://www.lafm.com.co/sociedad/plaza-renacer-comerciantes-pereira-postobon-negocios-420464",
+      "imagen": "http://www.bing.com/th?id=ONUT.l1jug2EBAnAFuEv6fwTliw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-16T05:23:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
     },
     {
       "titulo": "A cuatro meses del terremoto, Valle y Cali reafirman transparencia en la reconstrucción",
@@ -1554,149 +1689,6 @@
       "fecha": "2026-12-10T11:20:52.000Z",
       "depto": "Caldas",
       "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Anuncian m&#225;s soluciones de vivienda para familias damnificadas por el terremoto en el Valle",
-      "medio": "Blu Radio",
-      "url": "https://www.bluradio.com/regiones/pacifico/anuncian-mas-soluciones-de-vivienda-para-familias-damnificadas-por-el-terremoto-en-el-valle-rg10",
-      "imagen": "http://www.bing.com/th?id=ONUT.OBaqHPPa_awRm_Wrx1b7Lg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T11:10:00.000Z",
-      "depto": "Nacional",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Terremoto en Cali: 13 familias reciben vivienda nueva, mientras persisten los reclamos por las ayudas",
-      "medio": "Diario Occidente",
-      "url": "https://occidente.co/cali/terremoto-en-cali-13-familias-reciben-vivienda-nueva-mientras-persisten-los-reclamos-por-las-ayudas/",
-      "imagen": "http://www.bing.com/th?id=ONUT._usHZ3Sh45kdqEVozYrPug&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T10:32:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Reconstrucci&#243;n en Cali: avances, apoyos y desaf&#237;os a cuatro meses del sismo del 10 de agosto",
-      "medio": "Pulzo",
-      "url": "https://www.pulzo.com/nacion/terremoto-en-cali-avances-en-ayudas-reconstruccion-y-bonos-para-familias-afectadas-PP5376743A",
-      "imagen": "http://www.bing.com/th?id=ONUT.Sp1ayFw88fNPVy0glVeHCQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T10:11:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Reconstrucci&#243;n y ayudas contin&#250;an en el Valle del Cauca tras el terremoto: avances en viviendas y reactivaci&#243;n econ&#243;mica",
-      "medio": "Pulzo",
-      "url": "https://www.pulzo.com/economia/vivienda/reconstruccion-tras-el-terremoto-en-valle-del-cauca-avances-y-apoyo-a-damnificados-PP5376739A",
-      "imagen": "http://www.bing.com/th?id=ONUT.8inQPut5ZK-KX057BSpBVw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T10:01:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "As&#237; avanza la reconstrucci&#243;n de Cali cuatro meses despu&#233;s del terremoto",
-      "medio": "Noticiero 90 Minutos",
-      "url": "https://90minutos.co/cali/avanza-reconstruccion-cali-cuatro-meses-terremoto-10-12-2026/",
-      "imagen": "https://90minutos.co/wp-content/uploads/2026/11/Demoliciones-terremoto-Cali.jpg",
-      "fecha": "2026-12-10T09:48:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Avanza la reconstrucci&#243;n de la Catedral de Manizales: as&#237; va la recuperaci&#243;n tras el terremoto",
-      "medio": "Blu Radio",
-      "url": "https://www.bluradio.com/nacion/avanza-la-reconstruccion-de-la-catedral-de-manizales-asi-va-la-recuperacion-tras-el-terremoto-rg10",
-      "imagen": "http://www.bing.com/th?id=ONUT.b3iwJu5jSqlu6lO7ArEqPg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T08:44:00.000Z",
-      "depto": "Caldas",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Fondo Milagro, bajo la lupa: advierten vac&#237;os de informaci&#243;n y control sobre los recursos de la reconstrucci&#243;n",
-      "medio": "Portafolio on MSN",
-      "url": "https://www.msn.com/es-co/noticias/other/fondo-milagro-bajo-la-lupa-advierten-vac%C3%ADos-de-informaci%C3%B3n-y-control-sobre-los-recursos-de-la-reconstrucci%C3%B3n/ar-AA2jhHLx",
-      "imagen": "http://www.bing.com/th?id=ONUT.7M5fyhB_q_XvSNES00EuCg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T08:35:59.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Universidad del Valle y Alcaldía de Cali impulsan estrategia para el cuidado emocional tras el terremoto",
-      "medio": "Pulzo",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcjdLZk45XzRTeFl5U3pTM3FXa3FLM3VuQkVVbWhLYkJpbTh3M1N6YkFnbnFvLWFIMWtEZENrMlpVNGdSQlFkSGdaQWlyLTBSRjhTR19MZVEzaUtUTDdQa3lncW9ZSG9BNTVJVGxDWDNsMS1nSTR4ekMybkxUSU9GWGczZ3F5WVZGZmpOSGt2VHpmY0YzMUlrY29fa3kwZktadkUybUpHSm94dnBqRTZpbzZOWG1rV2l3ZGM1VkpmYlNzYll2V3FSTHJR0gHKAUFVX3lxTFByN0tmTjlfNFN4WXlTelMzcVdrcUszdW5CRVVtaEtiQmltOHczU3piQWducW8tYUgxa0RkQ2syWlU0Z1JCUWRIZ1pBaXItMFJGOFNHX0xlUTNpS1RMN1BreWdxb1lIb0E1NUlUbENYM2wxLWdJNHh6QzJuTFRJT0ZYZzNncXlZVkZmak5Ia3ZUemZjRjMxSWtjb19reTBmS1p2RTJtSkdKb3h2cGpFNmlvNk5YbWtXaXdkYzVWSmZiU3NiWXZXcVJMclE?oc=5",
-      "fecha": "2026-12-10T08:00:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Subsidio de arriendo tras el terremoto en Colombia: requisitos y cómo acceder a la ayuda.",
-      "medio": "Metrocuadrado",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFFCektSMzZ6MXJ0cXJBck5feVRMc3l1Z1E5dVZhQUpzYnZPZXV5dzJfYmtlYTU0Yng4N2NBcTEyMnN2eU9Hek1JeVdWN0J1UVkyb0RubHhZWXpIODlIcFRCNGRQalVTeGx4R2RkUlA3aG9UN3RaQWJuUl9MMTNSdFRqaVRsMk1uWUFocWVCSE9keHNNVDBvc3luUnVrOU9OTzh0bUZFZTFUZTUtdzl4b3ZVMGFXbzNsX25QU2RZN2sxcTNiM0tsZ1h2VXJOOUFfVFRnM296QQ?oc=5",
-      "fecha": "2026-12-10T08:00:00.000Z",
-      "depto": "Nacional",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "A cuatro meses del terremoto, se han firmado 1871 contratos por m&#225;s de $400.000 millones para la reconstrucci&#243;n",
-      "medio": "Diario El Pa&#237;s",
-      "url": "https://www.elpais.com.co/colombia/a-cuatro-meses-del-terremoto-se-han-firmado-1871-contratos-por-mas-de-400000-millones-para-la-reconstruccion-1050.html",
-      "imagen": "https://www.elpais.com.co/resizer/v2/3R7K6QWE7JA7FA5U72JD3YYPIM.JPG?auth=7657c3654aa23866838cb994aebbdb0aba1005109b06758d9ef39b515daeaedb&smart=true&quality=75&width=1280&height=720",
-      "fecha": "2026-12-10T07:32:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Gobernaci&#243;n del Valle avanza en reconstrucci&#243;n de viviendas y apoyo a damnificados tras terremoto en Guacar&#237; y la regi&#243;n",
-      "medio": "Pulzo",
-      "url": "https://www.pulzo.com/nacion/reconstruccion-en-guacari-valle-del-cauca-avances-ayudas-y-subasta-solidaria-tras-terremoto-PP5376560A",
-      "imagen": "http://www.bing.com/th?id=ONUT._2j3sGwmaly5HD9Syb18hw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T06:51:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Cuatro meses del terremoto en Cali | Entregan ayudas, pero hay damnificados que dicen no estar en el RUD: 'A&#250;n vivo con las grietas y riesgos'",
-      "medio": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/cuatro-meses-del-terremoto-en-cali-entregan-ayudas-pero-hay-damnificados-que-dicen-no-estar-en-el-rud-aun-vivo-con-las-grietas-y-riesgos-3608426",
-      "imagen": "http://www.bing.com/th?id=ONUT.6CDn5iyBJ0qvSmcX5WDAPA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T06:30:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "Reconstrucci&#243;n de Cali tras el terremoto: Alcald&#237;a reporta avances en demoliciones, colegios y ayudas econ&#243;micas",
-      "medio": "Diario El Pa&#237;s",
-      "url": "https://www.elpais.com.co/cali/reconstruccion-de-cali-tras-el-terremoto-alcaldia-reporta-avances-en-demoliciones-colegios-y-ayudas-economicas-1012.html",
-      "imagen": "http://www.bing.com/th?id=ONUT.WL4JpJYXs2wIaSsGrj747w&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T06:28:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Gobierno anuncia 30.000 mejoramientos de vivienda y 4.000 casas nuevas para damnificados del sismo",
-      "medio": "Diario El Pa&#237;s",
-      "url": "https://www.elpais.com.co/colombia/gobierno-anuncia-30000-mejoramientos-de-vivienda-y-4000-casas-nuevas-para-damnificados-del-sismo-1017.html",
-      "imagen": "http://www.bing.com/th?id=ONUT.7_GFmY5jC471Cn95Cmm0dw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T05:19:00.000Z",
-      "depto": "Nacional",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Reconstrucci&#243;n de Cali: Alcald&#237;a reporta 31 edificios demolidos y 111 colegios en recuperaci&#243;n",
-      "medio": "Minuto30",
-      "url": "https://www.minuto30.com/reconstruccion-de-cali-cuatro-meses/1739701/",
-      "imagen": "http://www.bing.com/th?id=ONUT.Fq063_gQ4kZnv9qyGv0-wQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T03:48:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "A cuatro meses del terremoto",
-      "medio": "El País",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVDRUQTk1bEdLbkI5TndfNnJmdk9oMGxzQS1jTXE5SndBQUJGa0xCa0JneWhjZktMTFMzOUU0Mmx4UlMzdWtCUFktZVV1ZzJPSmFfSmU1cUh3b2MwUlVfUmE4bEhYdmJ6ZUU3UXp2dWNLMmprMHFucTNMRUxrbXM1bW1RNnVFT0tSWVHSAY8BQVVfeXFMUFZBeDN0WHBrSG1GMGZvUnp1S1JKeGNVQmZvRWJ5OUFUU01VUlhUMjVLT1Nzam1vcGZmbl9oMmp5aTByYUhrNUlXWS1kTFljQXFuT1ZSbEpxQ2VoM2hxX2ZQaEtyY2R1MVJrb3BLTF9hZzdmMHdpWmhueUlyVkRpazlNTDNrNFZKeUVCd09lX2M?oc=5",
-      "fecha": "2026-12-10T02:37:06.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Cali reconstrucción",
-      "imagen": "http://www.bing.com/th?id=ONUT.kTjaiPwzzTkmF323yEwabw&pid=News&w=640&h=360&c=7",
-      "urlDirecta": "https://www.elpais.com.co/opinion/editorial/a-cuatro-meses-del-terremoto-0906.html"
     }
   ]
 }
