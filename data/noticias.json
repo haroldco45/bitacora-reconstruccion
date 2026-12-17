@@ -1,12 +1,46 @@
 {
-  "actualizado": "2026-12-17T11:48:36-05:00",
+  "actualizado": "2026-12-17T15:58:07-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Presidente De la Espriella acuerda alianza con alcaldes y ONG para reconstrucción de colegios afectados por terremoto en Colombia",
+      "medio": "Pulzo",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMzFfQnZJRTg0Zk5mcDZRTkMtSFZrWHY1SEI5RUx2ZGdLZmsycGp3emdTSGQ1QUstMFdoWEpBY2FObzAtQkVQZTZPQUNEQ0pkWjJTcmZxUmp6aTBxR2xIblktTHZKRGxQUUtNejllOEplR21rNFZDQzVKWi1lQTN0em40LXFfN3RnZlJEeFM5bV9mcjBMQXM4UldMZVpWc3lUdnRpNXJucDNDemtQNVByWndIaEtkb0ZtVnU2cE9YbXVTSXN1REI3b3BR0gHPAUFVX3lxTE8tYlZvamY0LXplQUN6ek1SNWdORHdzSHhIcmlQZ3YxaVpBRUsxNUNka0xDUmoyXzJfcnNYRVFOQWhVX1ByZ0tySnh0dVAwcEU0OTFlZGhpUExzV2NQQy15N1BubkdFeE5OU0JaVFlXUEExUUhVaUw2d3JvMlR5V0xIalgzSzQ3VjJrNE1ibFE2ZHVlUE5MUm41WXZLNGtFN1NpcVg5akZMc19XdFhJTnJKZkpaOEstaGpiLS1KNkNRdGJPVE11eGNOYzRub2lsZw?oc=5",
+      "fecha": "2026-12-17T19:45:48.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Fondo Milagro recortaría el 75 % de su planta: pasaría de 260 a 64 funcionarios y ahorraría $57.000 millones",
+      "medio": "Portafolio.co",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbTVXSUVQSy1LdDRycWdqZnNQbmxkb3Myb2ptd0FqZEw4VEZxY0ZYMURFUURPdVA0Y2puVEk2XzFYNFN0N0czQUNEVHUyLWFWVVZud1liR3FheE5fTlJjbmFyNTAyM2Nld0FBSEN6clR3LUdXY1FfQXRtZTBxa3RubXZYcWN0Q2JadDM5SGZFUGVjZUJ1LTJBLUxfUEVwbTg3YnEzd2sxOVFJcGtzdG1PU181ZTVIRUZwd0xiMTF2X2c3dTN5SW1OMXNJenVQdGxzQ2ZfRFVnUkxKVG8tczBfSUFHcmpSV2J3ZUlR0gHwAUFVX3lxTE9IdEQxZy1jZUx3UDB1eFZpTl90VXJLNEhlbC1pUTgxMVpuOHVlc3o2OFpYdDZRLTlTbW9PVUFiMXc3U09jbF9ZemYwZnM5RHBiRzQ4X3Q5eE5uODJxODlwYng5dkJEV2ZNdGFzbG1Mb1NPVHJSUmVxR2RtLUI0b05hMk1nTW01cGc3aFl0bmZGckhrN21tU18taElTU0FXYTNtLVZQS184LTdNTFp4LUFVYmFEaFRDUkRDNmE2VHkxUjNWT3BuVVdycEl2MkV0T3V2aHRKYUNMOUVHVGJqa3doWUtVZGlNXzdvV1hRN3ZsUA?oc=5",
+      "fecha": "2026-12-17T17:14:04.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Presidente De la Espriella acuerda alianza con alcaldes y ONG para reconstrucci&#243;n de colegios afectados por terremoto en Colombia",
+      "medio": "Pulzo",
+      "url": "https://www.pulzo.com/nacion/reconstruccion-de-colegios-tras-el-terremoto-en-colombia-alianza-entre-asocapitales-y-ger3-PP5382980A",
+      "imagen": "http://www.bing.com/th?id=ONUT.8Z5xdF10Hv_HnvVFykgASQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-17T11:44:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
     {
       "titulo": "¿Por qué renunció gerente del Fondo Milagro en Risaralda? Henao dice que “ella es fundamental” | El Colombiano",
       "medio": "El Colombiano",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVllVMmZFVFhTTWxoNWxkMElKd0xNZWZkSEpRYzRSUUFZZFlXR1pER2R5T1FnR0g4X3RCanBJNjl6RTVkR1JmcWtUZTU4TktXU1R4bFhHTXRfX185WWp6dzBPdm9GZzJQaVp1NG9UTmR5SWtXWTZQYm1UTlJrNE1GTXVTUGZCVHVnamFxb0UzbGRiNVZTRjd1RXFaUEZZSk0taWlFWndR0gGrAUFVX3lxTE95MnRHM0pQQno2RmxxVjJsLU9RLTNscS1oendwRUNVMFBUSE01bV84dHdjNURlLTE4VEotUTBRa1lIYmhiOTNhTEg0djBXZ3VkNXNuSFZsdllfaGZXQkNLX2pheFJRVUxGZjg4M0k3REVKY1ZtQ2w3QmhrN1pvckNKckUwUVNMTkhsYzZqemxnRTNydUJQQ1k4Ym41RzFRME9LM3lha2ZCbWY3cw?oc=5",
       "fecha": "2026-12-17T11:35:41.000Z",
+      "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Fondo Milagro, en vilo en Risaralda: su gerente regional present&#243; la renuncia y Luis Felipe Henao se niega a aceptarla",
+      "medio": "ifmnoticias",
+      "url": "https://ifmnoticias.com/gobierno/fondo-milagro-en-vilo-en-risaralda-su-gerente-regional-presento-la-renuncia-y-lu/",
+      "imagen": "http://www.bing.com/th?id=ONUT.IrEw7kSYNq-w_BB_cQgBsw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-17T11:13:00.000Z",
       "depto": "Risaralda",
       "consulta": "\"Fondo Milagro\""
     },
@@ -17,6 +51,15 @@
       "fecha": "2026-12-17T10:49:28.000Z",
       "depto": "Chocó",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Fondo Milagro recortar&#237;a el 75 % de su planta: pasar&#237;a de 260 a 64 funcionarios y ahorrar&#237;a $57.000 millones",
+      "medio": "Portafolio on MSN",
+      "url": "https://www.msn.com/es-co/noticias/otras/fondo-milagro-recortar%C3%ADa-el-75-de-su-planta-pasar%C3%ADa-de-260-a-64-funcionarios-y-ahorrar%C3%ADa-57000-millones/ar-AA2jNUZw",
+      "imagen": "http://www.bing.com/th?id=ONUT.LtvexUtnVwXghJy1lQeV-Q&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-17T09:14:04.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
     },
     {
       "titulo": "Un latido por la reconstrucción de Colombia y Venezuela",
@@ -1646,49 +1689,6 @@
       "fecha": "2026-12-10T16:35:59.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Colaboradores del Sector Justicia y otras entidades gubernamentales, Fundación Santo Domingo y Fundación Grupo Argos firman alianza para la reconstrucción de viviendas en Chocó",
-      "medio": "Corte Suprema de Justicia de Colombia",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPemNWeHJUX0thQXBGOXFpYjBOLW50d1c0VzJKN24ydHByeUVhaE5wM09IdHhvNXRXbmhrdVVnNXJDc3I5Rmx4TGI4c1JRVnVOcXZHZk1TZnlLOWFoM09PMW41M09XV3I1Nlh6ckVUdGVpUXk2WVlxQmY5cUNxZ1hnNkRiZHZacGdCMXQ3dGVvN2FEaHNrVEJOTFRzczVCVHEyVl9mUE5lY0RzdlZUNV9MOHVkZFFKYnZuWVJiRTJGcWg5REJuRFhYTkhqRmNjMDl3b0dOYmN2M0pGcVFsRXFiZ3VfeW5pYjJiODVqdzF3ZFBzbVNzX19FODdLVnNZaEozbG1VZGR5SW1pUHNhY29BSVNpZ1U4cWpSSTU3MHp4V0tmTU9Wc3JnZ3NhOXU?oc=5",
-      "fecha": "2026-12-10T16:12:55.000Z",
-      "depto": "Chocó",
-      "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "Cuatro meses después del terremoto: así va la reconstrucción de Cali, cifra por cifra",
-      "medio": "CW+",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVVmaWRKVUw5b2FJaXN2VmdLMEtJTm1BeXpESV9QamwxaUFORHkwWFV3UnJaVHRPS2xFeTZFVllmaTZQdHRhUU5uUWNIMWxVNlVpWmJFSk1vR05Jek5zc1h1M2EyTkFfSUp0UG8xRE9IRHRfRlFMbGxzdlJqeVdWQXItZWp2ZXo2eGd6ODNFcjJDVkU?oc=5",
-      "fecha": "2026-12-10T16:00:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "El Ministerio de Vivienda, Fondo Milagro y entidades territoriales mejorar&#225;n 50 mil viviendas afectadas por el terremoto: estos ser&#225;n los hogares beneficiados",
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/colombia/2026/12/11/el-ministerio-de-vivienda-fondo-milagro-y-entidades-territoriales-mejoraran-50-mil-viviendas-afectadas-por-el-terremoto-estos-seran-los-hogares-beneficiados/",
-      "imagen": "https://www.infobae.com/resizer/v2/6GN7XXWVJRHFLGCPAEDJ6ZGLW4.jpg?auth=734b3c38f8e219e9fdf98e646b5d56fb142a28bbbc3e1a678f23632976ae1db5&smart=true&width=1200&height=630&quality=85",
-      "fecha": "2026-12-10T16:00:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Avianca destina recursos para construir 15 viviendas y entregar m&#225;s de 160 mercados a damnificados por el terremoto en alianza con TECHO y ABACO",
-      "medio": "areacucuta.com",
-      "url": "https://www.areacucuta.com/avianca-destina-recursos-para-construir-15-viviendas-y-entregar-mas-de-160-mercados-a-damnificados-por-el-terremoto-en-alianza-con-techo-y-abaco/",
-      "imagen": "http://www.bing.com/th?id=ONUT.6PFnmv0NcdomuxXGPQgQDA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T16:00:00.000Z",
-      "depto": "Nacional",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Cuatro meses del terremoto en el Valle: ampl&#237;an a 4.000 las viviendas nuevas y a 30.000 los mejoramientos",
-      "medio": "El Tiempo on MSN",
-      "url": "https://www.msn.com/es-co/noticias/otras/cuatro-meses-del-terremoto-en-el-valle-ampl%C3%ADan-a-4000-las-viviendas-nuevas-y-a-30000-los-mejoramientos/ar-AA2jjfh2",
-      "imagen": "http://www.bing.com/th?id=ONUT.YTDYAfxuGsCchLKB8EB5BQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T15:57:19.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Cali reconstrucción"
     }
   ]
 }
