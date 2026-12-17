@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-16T18:20:41-05:00",
+  "actualizado": "2026-12-16T22:25:34-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "El sector privado apadrina la recuperación de más de 40 colegios afectados por el terremoto en Risaralda",
+      "medio": "Alerta",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdWF3WlBsdHI3Y0dMam91ZVJ6YmpPbklNdGF3c0lPSzd3WGtpMW40aEp4Y3YtN2h1d0lSTVQzNHFZejc3MG1MYXFvbEVWSGN0Z2YzUzVzNkVRbU1scEFRWFpmdDdHT0dSSE5MeVZjb0wzVjZUc0Y5M0tIVWxaWXNXQjJ1NWh4Yi1YYzJHLUdyeUVUUEpfRmpGOXppOU82Nk51MjU0RNIBpAFBVV95cUxPbmttQTlkZGZ5cHJWdWVHVzZpMWl3SmVwWEVPQUV2TlEzV0tuNVlWa2RjVWtyQlNtdl9EUkJjZkxfdXRDYXFtblpIZXJQTVhzZWZQQTlVcVl5UXN5WWx3bERlekFOQVI1WTVHNDBGUktvTzlPMy15eERuM0JXWGlLaEx3MmlOOWtOcmdXV1ZRNmN5V1ZTbGo3ZDlOc1Z5Wm9ibkNLVw?oc=5",
+      "fecha": "2026-12-17T02:01:02.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Las apuestas de Cali y el Valle del Cauca, después de los desafíos que produjo el terremoto. “El dinamismo se mantiene activo”",
+      "medio": "Revista Semana",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUDc4TFVoV3I1UmRhb2ZaXzV4UDBjbzVuT3NfbTNRb0l4Q0NWN3M0Q0FkZHVHT29MZ1JOVmdlQmhNcUlpdW9HWEdtNE5QWjJsdng4TVVZN1hfUXpINkROcWFOTnR1OUZiX3c0Q0NOenR0MzVXZDUxaWZ5NnpiakJoRmV2OUZVYmw4Q1pVejQ0MGRsOHU3S0tENUpGdGgtUGpkcUZzY1VJdUFHMEFVTlJmajhINWdCOUZxQ00tWjFPUlMwYlZJRHQyX0RBdU91RFNJeThCaHprTWdmYXc5QW5qQTNFVlh4UWx3MF9VRm9EaDhNeHB5SUtpT25kSGsyck1K0gGGAkFVX3lxTE42WHUtUTQzOXlwYlhMc0I2eVdlQTdRcTFBTm5oY0JQbEFoR0p6TEpZV19uRWtYaVZXczNaU1NGc0V5cndnMUlJcXNiRmNMdDZnV3I1azVtbTBKTDRkMDVNVmxRRUdsR1A5SERFZUt6V21NYngzNmVwaDFQU0JMLUNJLVl6b0NBNzh2b1RYTF8ya2FMbzRLd2hGMmNXUzRFenV0MHNiUS1aeFV5OFYwOTJSS3B2SVlSbUphcTllak9fOGdSaVhOX3BmQ1N2ZnlrMEsxQV9zbzQ5RTRtN0NGRlNnWDdwZjZleC1wTk93R2pmVkdWejlSSDcyWUJYQ0g5aDMwcXlGdGc?oc=5",
+      "fecha": "2026-12-17T01:45:09.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
     {
       "titulo": "Denuncian posibles vínculos de funcionarios con compra de lotes a damnificados en Pereira",
       "medio": "Alerta",
@@ -57,6 +73,15 @@
       "fecha": "2026-12-16T17:39:52.000Z",
       "depto": "Risaralda",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Las apuestas de Cali y el Valle del Cauca, despu&#233;s de los desaf&#237;os que produjo el terremoto. El dinamismo se mantiene activo",
+      "medio": "Semana on MSN",
+      "url": "https://www.msn.com/es-co/noticias/other/las-apuestas-de-cali-y-el-valle-del-cauca-despu%C3%A9s-de-los-desaf%C3%ADos-que-produjo-el-terremoto-el-dinamismo-se-mantiene-activo/ar-AA2jJqed",
+      "imagen": "http://www.bing.com/th?id=ONUT.zBviqKFdy6-bnBDlzdl-CQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-16T17:34:18.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "Risaralda se queda sin la gerente regional del Fondo Milagro: Ana María Cuartas se separó de su cargo",
@@ -122,6 +147,15 @@
       "fecha": "2026-12-16T11:39:14.000Z",
       "depto": "Risaralda",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Cali busca atraer inversionistas para su reconstrucci&#243;n: estos son los proyectos y beneficios",
+      "medio": "Portafolio",
+      "url": "https://www.portafolio.co/economia/regiones/cali-busca-atraer-inversionistas-para-su-reconstruccion-estos-son-los-proyectos-y-beneficios-508488",
+      "imagen": "http://www.bing.com/th?id=ONUT.Qky6KSEfffy-SLwYcWtjJQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-16T11:20:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
     },
     {
       "titulo": "Ana Mar&#237;a Cuartas, representante del Fondo Milagro en Risaralda, habr&#237;a renunciado a su cargo: Luis Felipe Henao habr&#237;a rechazado su solicitud",
@@ -1209,6 +1243,15 @@
       "consulta": "viviendas damnificados terremoto Colombia"
     },
     {
+      "titulo": "Reconstrucci&#243;n de Cali tras el terremoto: Alcald&#237;a reporta avances en demoliciones, colegios y ayudas econ&#243;micas",
+      "medio": "Diario El Pa&#237;s",
+      "url": "https://www.elpais.com.co/cali/reconstruccion-de-cali-tras-el-terremoto-alcaldia-reporta-avances-en-demoliciones-colegios-y-ayudas-economicas-1012.html",
+      "imagen": "http://www.bing.com/th?id=ONUT.WL4JpJYXs2wIaSsGrj747w&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-11T03:10:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
       "titulo": "De 2.000 a 4.000 casas nuevas: así se multiplicará la entrega de vivienda para damnificados en el Valle del Cauca",
       "medio": "Revista Semana",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMXpzeURmZERIZ0FHd2xlMXZ2QlBET0lLOFBhRm81azNobjY3VVlnbEF6LWpONUJWV2xrTG9tMl9ZQ1pzVFBmcTA3czI4bmp6VmJRckF1SmkyRHBveF9ZUXZjWFJ3U1U2Nm5ZQnBwTGJSel9US0kzTnVkU1ExblN1QnNXTEtDbVE5ZWxuNHR4a0syWTVCNWtpNkNwVzc1cnc3c0VlSi1aSXhMR0pZN3h1TGFhMEx0VXFic2pDXy1yZndWbnNremFydkhfcjRtUjhyREFjWjVvYmh3SjBtc25ra1BVWDAwakFuTFU0Sjln?oc=5",
@@ -1646,49 +1689,6 @@
       "fecha": "2026-12-10T12:03:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Gobernador del Quindío y alcalde de Armenia esperan recursos para la reconstrucción post terremoto",
-      "medio": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSlhadEpmLWNjVGtEYzJDYklwaHlpT0szMTdaTWNqWW5qWHB1RlFvWjZiVUZtWUFhWUZiWGNqdWhOX05UZjN0bnplckVRZ1ZGT25Xc3haMFlVOVljQXpGZTRBS19MQjAzdUg0em1UcnFoMDJmd1F1ZWxWRDJsUlhUZVo0MkItNFFPaFJONTdGLVRxVjA4TmlHOFA1dF9JNW04MTd6TU9HYUFvUzBMaUFIaTUzdWhuWWdNamlvQnFlWVZkX01ldmg3TmE2d2ViZ9IB4gFBVV95cUxPUkFqeFVGNElJbU9aeXNRTXZTUUducUJ4ZFhpMElCUjE0M0NGRDRlX1pKSDE1QVNNcVFpRU10eGhmRVl3aUQ0RlA0ODJmZzVZYnA2TVJuMjVwN1ZlSTRrWE5hZjFsQ0plMGpEbDFYTzBHTUhGTDl6N2RNVGlOX1JrOVRKNEZ6SW1qM1p4ZnNMTFRSd3RVSnlSM3dvemVBRGJqWW5SOERVbkJ6Ml9YaTFmN3AyRG56ckhuVlBiMEFlYnNvSDBELWhEbFF3M05SSFlyTHdHZzVtTzllOV9OdmRKZkxB?oc=5",
-      "fecha": "2026-12-10T12:02:35.000Z",
-      "depto": "Quindío",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Terremoto en Cali: damnificados denuncian fallas en el RUD",
-      "medio": "estrelladigital.com.co",
-      "url": "https://estrelladigital.com.co/nacional/terremoto-cali-damnificados-rud/",
-      "imagen": "http://www.bing.com/th?id=ONUT.zYlumL5hiRmnOJqs2aoKnQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T11:30:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Rama Judicial, Gobierno y fundaciones entregar&#225;n $9.000 millones para reconstruir viviendas del terremoto en Choc&#243;",
-      "medio": "El Tiempo on MSN",
-      "url": "https://www.msn.com/es-co/noticias/other/rama-judicial-gobierno-y-fundaciones-entregar%C3%A1n-9-000-millones-para-reconstruir-viviendas-del-terremoto-en-choc%C3%B3/ar-AA2ji2Z1",
-      "imagen": "",
-      "fecha": "2026-12-10T11:29:32.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Chocó reconstrucción",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Reconstrucción de Cali tras el terremoto: Alcaldía reporta avances en demoliciones, colegios y ayudas económicas",
-      "medio": "El País",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRFhybFIxdy1uQTM5SkM1WWphLUMwTjBoZFUxQWR2aW5aQnJrM1pzMDZIOVBrYk9tVXZKNVhvd3NPSzlobFo1bXpxUEJOUUF2RXUyNHJuYzN6alRBbUJ4Zk1NaWFoN25BQVI0dGxOQVRza2V2aHRwLTF1cGl5SS1xOGpHajFUc05yQWlEMUU2eXFQZXJwb2ZzYlNxMHE2aEd2RWxaZFlGT21jZVpOb0pTZDREcnVQX21NeDVtNnNrdWRVdXRCUWZHRnQzdmd5N0gtMExEbktCY2Nob2tqZjJ6STN2aWlEZ9IB6wFBVV95cUxOOE9EUjVKNG4xWFA0Ul9faDdaeUFtQThVeVR5WWdwNkh0LU5EVUNWYXlCcHpPQm1obzdUSDFCa3ZtUVRTc3lrSTlFTXZ2WHlrT0F3amNad0NnckNXcjFPeHp1Mm1jTE9wZXptVlBUNDZhUl9ORTJ2ZWZTQlh3aE0xOHNKbDR0MGppYXlfSDBYMFNvTXA0eHByak1OWmxlSU56R0hLekp1M05jaTZmWmQwZzl1MzY0SWJBX1Z4ZnhxTlQyQVdQNHkxaFFYNHZIUTVMMk5Ra3YyVWI2SDlsT2lzRE9uLWxyYjEyMi0w?oc=5",
-      "fecha": "2026-12-10T11:29:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Municipios afectados por terremoto en Caldas solicitan recursos para demolición y reconstrucción",
-      "medio": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcm1OVHJTeHlRWmwwQlkxOS0zaGpLakVvWDJCMm40M2xqR0E2VDVVY3JYaUNPamZCS2ZXSFFIeG5ILU9UaExOOXZBSGw4OUZSWWhzZ1pOcVhMWXJaZXhjMXZNMFdvZ3ludVNmb3dhMzVvMEVPdkJ1V2FJRUhScGZqSElmQi1UVE56THhKcWJRMXM3YUM3dkxnT3EzcVNjSndrdjNBVndiX2x1aS00cFpkOExlajQ1aTVmZUQ1RC1CdUc5cFBONkNfNHpmTdIB3wFBVV95cUxQbXh5R1FHY0ZqVVJMZXNjdU9EbVhVOHBQSm5TSDc3OTJQeDJlTzItSkNidndsX09nZGxjTkk3NGlFdWpubG5vOWcxUTlYSGJUMGZIZXE5b3JITDh2TzJIaHBaTEtWZXZXQldNcTBSVkljV1kyRHNHa0duS0lHeHExUHJEU084dVdWeG8zaWdSZnRSZnJDWS12a1NrZjlFWEpMTmFLaEJCS29XZ3owLVhIZnlBQ0p5bkJUVWpqNmk1S2g4dnBlN0kyWENuazhJR1A4aGhRSjdfZFZVamF1MTFz?oc=5",
-      "fecha": "2026-12-10T11:20:52.000Z",
-      "depto": "Caldas",
-      "consulta": "reconstrucción terremoto Colombia"
     }
   ]
 }
