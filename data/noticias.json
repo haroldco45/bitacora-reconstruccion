@@ -1,7 +1,69 @@
 {
-  "actualizado": "2026-12-18T07:03:32-05:00",
+  "actualizado": "2026-12-18T12:48:11-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Con Luis Felipe Henao ya se comienza a sentir los cambios en el Fondo Milagro",
+      "medio": "Las2orillas",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmNJcElGSWFHZFZSTVNSOEI4Mi1VYTJVQXVodW00RG9veHE5WXpZanByMXJseXVhXzhrUFpKNXpONkRlUkR1a3psYTVhX1lSZVJQR1JRR0JqNFgyaGVzSVhCaVBLbXU4eWt6VHBMbVNPSFlsRzJ1UWRwSjgyYXF4TllBckpzTENmNlBqcEQwUDRqOGFJajNLVDl5VHVYS3JNUFZPTHh0Q1Q?oc=5",
+      "fecha": "2026-12-18T16:58:29.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\"",
+      "imagen": "http://www.bing.com/th?id=ONUT.Fgh6XIRI3PLJAarQSdS0qg&pid=News&w=640&h=360&c=7",
+      "urlDirecta": "https://www.las2orillas.co/con-luis-felipe-henao-ya-se-comienza-a-sentir-los-cambios-en-el-fondo-milagro/"
+    },
+    {
+      "titulo": "Cali ofrece 21 viviendas transitorias a familias damnificas por el terremoto, ¿cómo acceder?",
+      "medio": "El Espectador",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY3FPN0FDcklaVnF2NFRUaXhFNUg2UGFhRzdsUk8zek5wSDBlSXVjeTFZR1o1Y0Q4OE1qMGJYNFN1aV9IallVYTJYRGR6VjZhQVY5XzRMa1FUeWk0aWZ3bXJhNnIyZ2pPMS1Jd09EeFdoQkV1QTFiUndSZ0pJcU5hdWptSFNNNTZKZ2wxRlFDeW1wSVZBM0pvampFZ0tGZ1k5VzNuMmctck0tM0hPLTNpU3BfUWN6X0pxaXN2NHI4aS1fYmE3WlVsTHhiNG44UdIB4gFBVV95cUxPSnVzcjBtYXlXTU5MVW1JQkxzeUlkWTVfR212UkhkRDBVbWF1OTlTWktQdHpDclpLS09vbUdfb3dLaTZNMG5yMS1iSWtEbHF3MktBeXN3alRiQVByaG5IcDJ4NDFyN1FybVpwTGE1SjNscVR5TkpQbEI3OG13T25LQ0MxX2xrM2FXOFJJdm1KUnFDMXl0MloycVBESzExY3VXeG1pZkVCUXFRb3liM2VRWkRYTTRDbVJUdGppTXhGb3E3WXZ4VGVXQ21qSzhpbkdhMjRVbmJKS1BDX1pHMGFuSmd3?oc=5",
+      "fecha": "2026-12-18T16:44:52.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Acerías PazdelRío le da la mano al Chocó con 200 toneladas de acero para su reconstrucción #Tolditos7Días",
+      "medio": "Boyacá 7 Días",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU19XX3VvaHVhd1lTaldjWGtIb2QtUlpGYlcyQTBBbGY4SVVMcWtFS1UzS2NIOUl3aDlHejJ6MW9Na1pIbXFscG1kYmQwQVVFUjV5V1ZQV2tMTWMtNm5FRHJxbUdMdkpVUlFCTjI0SDlJSmZzMnpKZE0zcG5MR3phdHV3OHdVNWlvWVgySmVXNjNFM1M3eF9Cdlh4MWZwLU1fcmg1ZmFJX0E4N1hjSlRrTGV4Wm1BcXhkTmoxOHAtVU9JLWFfRkVyS3pFVndWTFhGcllXMmNtQnE3R2M?oc=5",
+      "fecha": "2026-12-18T14:38:56.000Z",
+      "depto": "Chocó",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "Hoy viernes 18 de diciembre inicia en Caldas el nuevo ciclo de pagos a damnificados del terremoto",
+      "medio": "Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQnhncGtXWHBBYmk0eExaV0ZDWWZLS0tQRWV3YlRuOTg0TXgzZjdFZzhhQm82VFh2WWVkeFhEX3pwTW11M0FSYmhVdXFvTDU4MWZoVEpxb2FKTTMtR3FkNndHc1FVZ1FORWp5emFjZE9CTWR0Qlh0dmRabWJzRlFUaklRRUpYYXZkRGs0djdKTkVYS0lLOEM1TnUzSkZ1QkIySVZESkp2aF95UEl1X3NzNlhXZUdhWlhLMHgxY3JrTHB0U2F5c01wWGp5amfSAeABQVVfeXFMUEF4YUZWN0JYdE9Cd1F6eGxGbjFPZ2pWc0FfYl9rb1B5NkVmLUkwaS01NHhHSVFJYl9rLXQzYjAxVWVrbHozcGZGYU1NZ25KYUlTUzB6czV0T2h1ZGxqVUV1NDBSUmlCOXRjT01ZeDJPUmptSTlHTDBibFdMaXVHWlFDMGZScEt3MVpJVThZQXpiR2RoZy1helU0SzRRUDAwQzFBTWhLX3B6NGNsekNISmQ1WXJSRDNwRjh1OXlleG1lenpab2dyNC1SeWNqUU0yRHVnX2tGRW15NXFabUptMko?oc=5",
+      "fecha": "2026-12-18T13:51:35.000Z",
+      "depto": "Caldas",
+      "consulta": "damnificados terremoto UNGRD",
+      "imagen": "http://www.bing.com/th?id=ONUT.o1Thqus-NjU4jtk1OuBUJQ&pid=News&w=640&h=360&c=7",
+      "urlDirecta": "https://caracol.com.co/2026/12/18/hoy-viernes-18-de-diciembre-inicia-en-caldas-el-nuevo-ciclo-de-pagos-a-damnificados-del-terremoto/"
+    },
+    {
+      "titulo": "6.508 jefes de hogar damnificados por el sismo podrán cobrar $15.849 millones en puntos de SuperGIROS",
+      "medio": "BC Noticias Manizales",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONlJ5T05Dbjh4X2F3bmt0S0F0MUwzYU16NlVaTjlVVGFMNkRsVVA1X25OZ0ZEamJIdnA0UHhIelNvU1FIcmc3NGx6VzdCZkdic1VLc0wydGsyRU5kN050eDFNOU96MlVXd3FpWGVpZDFtNGNESm9sRmlaNjV5bXNQV2J5YzVKM0RPZXRaVFlOdzRzdEgtWmdSMG9STndoRGVHYWMxQV9FcTRYNDgxamdwcjFJTTlNZjJRM0M3d2dMczJwYUU2U1E3WUc0RQ?oc=5",
+      "fecha": "2026-12-18T12:57:57.000Z",
+      "depto": "Nacional",
+      "consulta": "damnificados terremoto UNGRD"
+    },
+    {
+      "titulo": "Gremio ladrillero advierte que impuesto al carbono encarecer&#237;a reconstrucci&#243;n de zonas del terremoto en Colombia: est&#225; incluido en la ley de Rescate Econ&#243;mico del Gobierno",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/12/18/gremio-ladrillero-advierte-que-impuesto-al-carbono-encareceria-reconstruccion-de-zonas-del-terremoto-en-colombia-esta-incluido-en-la-ley-de-rescate-economico-del-gobierno/",
+      "imagen": "http://www.bing.com/th?id=ONUT.0Ms9my57Awr53Kzd6mMCYw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-18T08:56:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Cali ofrece 21 viviendas transitorias a familias damnificas por el terremoto, &#191;c&#243;mo acceder?",
+      "medio": "El Espectador",
+      "url": "https://www.elespectador.com/colombia/cali/cali-ofrece-21-viviendas-transitorias-a-familias-damnificas-por-el-terremoto-como-acceder/",
+      "imagen": "http://www.bing.com/th?id=ONUT.MUdwvkHWFzF_U96nvFVcng&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-18T08:44:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
     {
       "titulo": "Plaza Renacer abre sus puertas en Pereira: ocho comerciantes afectados por el terremoto vuelven a tener negocio",
       "medio": "risaraldahoy",
@@ -10,6 +72,15 @@
       "fecha": "2026-12-18T03:48:00.000Z",
       "depto": "Risaralda",
       "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Alcalde caldense pide al Presidente de Colombia recursos para atender a 2.550 damnificados por sismo",
+      "medio": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/18/alcalde-caldense-pide-al-presidente-de-colombia-recursos-para-atender-a-2550-damnificados-por-sismo/",
+      "imagen": "http://www.bing.com/th?id=ONUT.8b7IoNVljh-jFYuY-dPm4g&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-17T23:21:00.000Z",
+      "depto": "Nacional",
+      "consulta": "damnificados terremoto UNGRD"
     },
     {
       "titulo": "Renunció Ana María Cuartas a la gerencia del Fondo Milagro en Risaralda",
@@ -1381,6 +1452,14 @@
       "consulta": "terremoto Chocó reconstrucción"
     },
     {
+      "titulo": "Trece familias damnificadas por el terremoto en Cali recibieron, cuatro meses después, las llaves de sus nuevas viviendas",
+      "medio": "El País",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM29lSVNaVWdwRERody1nV2NaeG1nMU94OVBlaDdUMlRDdExnYjVxckdyYlhFM0F5a2JvQVlQLU9yT3loY2I0c3JhS0ZNaFMwcWU5Q2ZST2xDemJnWEdoVEFxdTk0RVVlV0RvZWhSY0hReC1DQ0theWdUN0hrdGtkck40NlUyLXFnS1ZYb3JCNDBZLUxBZWpjdHB6aE9HVmR5NzNfdFdsMDJwUkwtT0thQi0zdTFJNE9abnU4aFNGclVDRmt2aEdDeUtiMTJienU4YnFmekVpREVuVU5oWU9pa1dhNy15MW1JR0xsdUFyaHBNQdIB9wFBVV95cUxNNnIxc1dicElxWTN3T0xiVGlQUlVkRXEwX3pkLU9pWG9qY1Y5Vy12Vm1lOHk5UUNCaFZYdWJMM1c2UVBwOWlPSHUyekFPZl84OWtBWEtFcHpHOXFmVXpfcVhJVnY2Nkt4SGxQTGtaM1RhQ25NSFdrM1R6LVI0VXRtN20ya2NJb2NFRXRjX3pfVE5yMzlfVUNHaG00elV3cGJCb3p2M3V1amk1YkF3V1ZlYjhlaEtLUGJock1QajhBMkQ4V3ZmS3ZYWF94bTlMZGJSZl94a1hURW96bzU0T0p1N2JibHh2VVVwRjk5LV8wQk03UlduSktr?oc=5",
+      "fecha": "2026-12-11T10:10:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
       "titulo": "Dengue en Pereira aumenta despu&#233;s del terremoto de agosto",
       "medio": "elnortehoy",
       "url": "https://elnortehoy.com/noticias/dengue-en-pereira-aumenta-despues-del-terremoto-de-agosto",
@@ -1617,79 +1696,6 @@
       "fecha": "2026-12-10T21:06:49.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Aeropuerto Matecaña de Pereira recupera el 100% de su operacion tras terremoto",
-      "medio": "areacucuta.com",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORE93RE9nMEtLc3FRRWtrTTJkVGl2UUM1OTZJaDlydmtIc0ZpNnh1akp6OUF0aEpWS3pPM1BJRE1DWDhhSUIwZV9IUWtIWWtyYjlLM1JEbVJacDlxUjNHckdJa1N6YVBFZ0FkWnFOLUNPQ1VZWU5ySlFMLVV1TkRTaUJlUWFmXy14TmI2TEJEMkhDT3RnTVd2SFR0eVF4VEhWSzFyd3lsaHhIUFdnUXZWa0xaVmpmY0JmZHVSRXBXdFVFc2hmSVVwZ3dPaUJVTHM5WWNWVkNTanI4RFZYSV9DOU1TLW5TRDloQVpjbWFaZk1qWGM?oc=5",
-      "fecha": "2026-12-10T20:38:42.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Se cumplen 4 meses del terremoto que sacudió a Colombia: ¿Qué ha pasado desde entonces?",
-      "medio": "Revista Semana",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRGZ3N3R1d0ktT3lSeld4Q1A2UXJ4eUlrek1ydnk5TGFCQ0xyMWpXLTFCQndpX0FibEVKOHdOVnZFeFhUN1ZYVVdRamNnWGwtNzdoY1ZaMmlvWk9GSWg5ZWpOTk1DcjhyUm9nM1ZrNW1rQ1dOYzBWZ25Vb3JaOE5STjdDRGFadDBGZTFjU0JVZVc0RTZwRmEzb19CMTVFZGVISFBRTE9uSFY4Qm9Nem9XZlFYempjSHUyYk1iV2kzYms4QkxkSzhsa0NUcw?oc=5",
-      "fecha": "2026-12-10T20:29:20.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Para la reconstrucción, el Valle del Cauca se fija como meta 4.000 viviendas nuevas y 30.000 mejoramientos",
-      "medio": "Gobernación del valle",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcEhldVlqcXI3dmdqMDgta1BObTE3VjZFRExiX2xYOVF5dUhQV1FIN0xreDNwTnJXOFJsY0g5VHJES0lySWJ6NmNQeHhMbVEzSEFJaHlOaGxoNnU5MHdLTEptRnBEbGdMWkJOam9qQWh0b215cVFaX0tSZ0xaZXZENzN0bXhSazFXR1YtU1V3WUsxdGdNM3c4XzZMemwxMldCVU9XWnhVUGN5MFUza1lMRlpjeTFSaTVCYV96MlVCM2Fhc3ZSaHNsV0JrSE9nN2tUeTBNV1lhQk9aQmhkUFZGTlo1blZTdERQYUtrQzlR?oc=5",
-      "fecha": "2026-12-10T20:29:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Escombros del terremoto en ecomateriales: innovador proyecto",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWNHUEtSR3ZZX0FwRVNHTTlmMzdxc1ZsdU5QX1lzY2QwMnRRY2hrSTY4TVV4R1hFaTM5emFDaW1mdWZ3OE81N3NKLW4yd2lDclRPQjN6VTNqWUQtUU1BcTdHUHNwNWV1aUpJY0pqZVNjTmE3Q2pMVHRjSlFMaURneDZqMDFEcTJfQ3QxR2dWcDUxSjA5VDhTStIBowFBVV95cUxQRk1fTmFkZlZ0SXVHYXZDNWctWXQ4b09wVGpkdFhQaUNKbjcwTGtYaWdBZlYwZ3JCMEdmVV9DcC1GYkU3ZWVOTWlRRVFDeXp5WVo2QlZaOHRHMmhvcktiRnpSRkN4WEhMQndBWlRrMk5vLV9IWEVBeHAwRi05aUFJS0xHMmZaUm03WGJLQnUtdy1ESE1PSndPS3BkM0g3NE5rU3Yw?oc=5",
-      "fecha": "2026-12-10T20:26:00.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Alcaldías asumen el 95 % de los contratos para la reconstrucción tras el terremoto, según Transparencia | El Colombiano",
-      "medio": "El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGFBcEVIOENIMU9zMkptcFAyVTZhdG5VYzczOUwzcVZ4d0xLakhDVGF1WG9RWEJ3ZVFUbWJlMFFaRTBPUS0wWnpDOGZZNlB6cTV4WTJGS245YWd2VExzRGc4N0UycE5hQ1QwLWx0LW1BaDBYbF9fQ1dnbHduNmxUcHJCV19aUzBrQUV2VzB2RlA0UUV6Ymt3M0JWVWdJMjBPbTBodFd1MzlxaVAtQm1rSXJYONIBuAFBVV95cUxNT205MEt1dlpRZXE5dEttbEJRck1oQVhnNFdQZXpHMzUxcnRaSTY4Z25ucXdodVBVX0NKQTBBRzlTQU5JWGl1d0JiaWVhZXpXTzJwbG45NGUta2dpbGpVOVpJV2l0UWUtMXZ6YUU4cTM0b0YyajJWclRFMzczX0ZJUXZtRE9UdV95MWhQWWl6SmpkbXBIMV92N2haVzdPX3NPNDhwVzFyeWpRLVFCTHBJbllMbUs1M2hn?oc=5",
-      "fecha": "2026-12-10T20:20:47.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Rama Judicial, Gobierno y fundaciones entregarán $9.000 millones para reconstruir viviendas del terremoto en Chocó",
-      "medio": "El Tiempo",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObFowTUdZYU5QN0dvbmR6T19sUlZDSXNGRjhZVjNXU3R3S29nMlo1b2Q0MHBBd2ZSdHhxLWI3aFdhRmQ3ZlpqX2FKSGVVLWsweFpfRE1GOU0wTUVIZWZ0Z3I3QjJvQjR4ZlNFQUg0ckxVenFYQ0poWUFTVEFLS01xOUE5a3B2SXB2ZVVJNGtBRFZnemFMc0tyV25sSnJBV3g4QVBDV2ZjbmF5RF9DZTlrbXJlemR0Y29jZjRNbzkxcXJrbDJNLTZCUVk2OWlSNGhFQmtXaHR5Tl9lQy00ZEZUeE9xeWlTWVRxa2fSAe8BQVVfeXFMTzgtVG93ODI3TG4tS2FIXzI1UzgzUXJzNzA2YjVzQVdCOTlSU2JfSFA1SjlJTkNRZnRHMnNzZHZNS3FPa2lOZDBETVIxWWFXb2RJWVlJQ09jYm5Md2gyX0ZiY0VjMHFZUTdGbDA2UWJBbm1POUxxUTA2OHpsdkRXLWlSbGNoMU1wakVJX3o3SkNpbU5QNXkxcElDLXJkdWNSd2w2eVZtTG5FWkZJNnBvRmlkNkt5NF9ld0tpUVlyVWxhMFZPdFd2VFdzdi1ESUhRaGNFVDZrdUFVTnFnZElhdERqVTdhOGNvaTFXeVFBWmM?oc=5",
-      "fecha": "2026-12-10T19:29:32.000Z",
-      "depto": "Chocó",
-      "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "Valle del Cauca proyecta 30.000 mejoramientos de vivienda y más de 5.000 casas nuevas tras el terremoto",
-      "medio": "Noticiero 90 Minutos",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGRXdVJDNVUzTzJUcXg5NEE5VnZ6dDBkbTZaYUpTbjUxZGZVNVJqZzlyTXBwX2R4Ylo5YURZSUVmbFEydUVJakF6eHpxdEZBc041cVBtc1hKNFVBSENuamtSMjNTdXozVFVlMm9ZN0p6YVJjMk1DcTc4NEYtLVZzaFRRZThVdzFPVDA0NkowU08tWl81d3JtdW9RT2FuUU3SAaQBQVVfeXFMTnZwenlJMkRIY0ljVW81UzMtMy1mZnBxM1NvOUJkVHJ0SVV4QXZnRTFhbjNhOEhUQzREQVNXWUtUS2c4OWx2U0RHQ2w2VXM2SzJDdnBua2Frc2syOHJ4cXE2VllnalBkcWtzamlzd0NvSDRZb1d1S3VMTDh5dEROU0VzZUkyYkFvN19CRUQwbHJBU3JyNjViaTRLTEdSOXhldHBubEs?oc=5",
-      "fecha": "2026-12-10T18:59:12.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "¿Cómo van los subsidios y viviendas para las víctimas del terremoto en Cali, Chocó y Manizales?",
-      "medio": "Noticias RCN",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTXhacWw3VFoxSFBBSzBuNFRxS3kySWp3MmptMVA1UnNBdVlCajZJa0FDNWg1VkJPa3lLTDNJREZ0Vy0yWm94cG51S2thcENyRzZBMmtoRi1ZZm0ybzREa2JSRDloZDlZZURSVFprdVFvdkRPay16Vk9jX3FTSWJncWxxZjAwMnFQSFNRX2lwY3dxdDJwVG1MRFNVN251Qm5VanBaVGpZWmxaMGJwWU5sYmxzQnUwcjY2U0dzUGEyekcyTmc4b29RWEdKX2hkSVZCSm1rbXlXNWV0X3RI0gHcAUFVX3lxTE9YTnVBaW94VkRkSnR5ZUdybEhnUlRWRWlsa3pMQzlieERJLXQ1VUQwMW1jNS1iU093bGdfMU91alZMSDRiRTBQQ2x2TURmY1RfY1N3M1FzaTZRNnpmbk1pRlV5YWpRbzdpS2lCdkxWT2tCaFFUZzhyVGdmbWZVU0VmMVVVOHhpTzBzaXFOb1NUUWdjVXlXSlFtbG4wdEE2UE5kc05UWU1SSV9WdjU3REJRWTMzZW1ZS3czaTcxZnplWHpycEJ2Q2RJcThHSE5Rd0RtWUNNam9IQ1ZjZGo?oc=5",
-      "fecha": "2026-12-10T18:36:13.000Z",
-      "depto": "Chocó",
-      "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "De 2.000 a 4.000 casas nuevas: as&#237; se multiplicar&#225; la entrega de vivienda para damnificados en el Valle del Cauca",
-      "medio": "Semana",
-      "url": "https://www.semana.com/nacion/articulo/de-2000-a-4000-casas-nuevas-asi-se-multiplicara-la-entrega-de-vivienda-para-damnificados-en-el-valle-del-cauca/202628/",
-      "imagen": "http://www.bing.com/th?id=ONUT.asTbP6OjwdZFM82f17WxXw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T18:33:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "viviendas damnificados terremoto Colombia"
     }
   ]
 }
