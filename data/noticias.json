@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T19:22:31-05:00",
+  "actualizado": "2026-12-18T00:45:16-05:00",
   "total": 200,
   "noticias": [
     {
@@ -8,6 +8,14 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWN0UUE4RU9SRlpVREg1N2I3TDJmanY2cmpJeGV4SkpwMHNOV1lsU2Q4OGlicnc0eXNyNmM2SmdpbnpEVDJhOUhsdXE3ZHpEZlVEUGhoeDB0blBFXzc4MlctSmVpeVg0bDJhTmVJQ3Q3cENzYWZQcl8xS21YYm1zNWxXLU9URzBpcmlhT0tRREdvTnRHZUlTdjlSY1p3anF4blRBM2xxT1V5Qzd6WEIwblB30gG3AUFVX3lxTFBNN3FHOGtYRWZmQXJWRzhzN0hVQ0VvOG14M3FnT2tUNExCanh3NW9haE91TDF1eF9YcXFSQTJ2RHJzYk9CNW9jRkRCRWRTODhUYW5WQ09IVFFNdVNCSHpKU1FRZmtLLTU2WUdoZW8zZWVPZE1Ucmt6VjAxclJzN215V2lfZGl4VFVMWkoyVkg3eDNmaEQ4OHB0NEZERzltZUppQlExMlN0NW4yRGU4YTRGMGJETVZsZw?oc=5",
       "fecha": "2026-12-17T21:32:41.000Z",
       "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Renuncia la gerente regional del Fondo Milagro en medio del caos de la reconstrucción",
+      "medio": "El Quindiano",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTmhyRjZmMF81dW9CU2VJNHpfck5rUEdtYmFJNWNqRU9FcmF2cHgzVDgwR18wMG5VYW9fMm05VmYwQ1dTVzNKV3RTMGdyeWhzWmJMX3phQ01OcjR0bWpFRzlSNDdVZ2MxX0xzc2VyVTE1cXY5MGIxcXdCSnF5aXlFOWhlUFdfeXdhRnNub05RYkpfWU9YZDNWWHptekdwMFRYOU01aDZVOVNzX05lWi03TjhEMnl2SlVjdlZqNThSb0tENEU?oc=5",
+      "fecha": "2026-12-17T20:19:39.000Z",
+      "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
     },
     {
@@ -244,6 +252,15 @@
       "fecha": "2026-12-16T16:00:00.000Z",
       "depto": "Risaralda",
       "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Ni Risaralda ni Quind&#237;o han tenido ni tienen gerente regional del Fondo Milagro",
+      "medio": "El Quindiano",
+      "url": "https://elquindiano.com/noticia/284819/ni-risaralda-ni-quindio-han-tenido-ni-tienen-gerente-regional-del-fondo-milagro/",
+      "imagen": "http://www.bing.com/th?id=ONUT.9UWxIsuS9QBcOw76se0Gmw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-16T16:00:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
     },
     {
       "titulo": "Ana María Cuartas presentó su renuncia como gerente del Fondo Milagro en Risaralda",
@@ -623,6 +640,14 @@
       "fecha": "2026-12-14T21:46:00.000Z",
       "depto": "Nacional",
       "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Reconstruir sin la gente: el terremoto de Cali y otras ciudades y el incumplimiento sistemático del mandato constitucional de participación ciudadana",
+      "medio": "Corporación Latinoamericana Sur",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMFI2YVZ6UGFibDVReVI2TV9uSWo0dUhiMjhCTkJpTWl2WHBlcHZ6RXNGR0I3OGF1M2V0OXViVFFfTE04VDBrX3lHbDhyWlFwbHEwNXRsaEpraTVPVUZNeVZHa1liT0xEcXQzdU9QR05tTnpybmkycERQQXBQbjdOOGpIdEdPQU1ZeC1kQll0RnlkY3k3Mk9YSVBGWkwwQk5ZenJHOHZiV3F3NW14QURNXzNWeU1sLU9neElSRnBhVGVhZkRZYy1KOGt4NTUwT0t4NVVoRy1WM25VeGw2QlcyUzlpdDBDdlZIMkJKdXVVWDJxS0Zxa0hURHljcHB6RldjR3c?oc=5",
+      "fecha": "2026-12-14T21:00:45.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
     },
     {
       "titulo": "Así se mueve esta universidad manizaleña por la reconstrucción en el Eje Cafetero, Chocó y Valle",
@@ -1664,31 +1689,6 @@
       "fecha": "2026-12-10T17:59:50.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Cuatro meses del terremoto en Colombia: ¿y el Fondo Milagro qué?",
-      "medio": "Minuto60",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU2RyUm9EZFNNVE5SejA3Z3ZudmpJa1g2dmRkZGJFQk4ya1RYVnRLVzZLcFI0TlBwbWlSUzNUdlpFUDlnT1lIWVEwOWRJbHJ5RkJTWVRja19uYUp0YW15WjBWeFV3SlBWRUxWdnlPNHFIUjI3UkRHNzVuYTV6enRQdmNxNmR1Z3dJZTQxVFJhN2d3LVc2aVhHVllMRQ?oc=5",
-      "fecha": "2026-12-10T17:46:28.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "ProPacífico revela en qué se ha invertido el dinero aportado por las empresas para la reconstrucción",
-      "medio": "El País",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNUcydS1JajV3N2dTWnBST2luanFOVWVaak5oUFZzdmcxTXJrcVRFWmtQRTNpMlRJZTJ3UUgwTWRlRWtCNWRtX3hqSW4tbDR2WTB3Qm1Bd2R0OHVreFFZUl9BUElfN2xDa1BGVFhGQ2FwRnRwb1lsNXhHVkgzSU1WTjdQR2c1bEVzZmg1Q05UejMyRVRBQ3I1OHJQVmEtYnBaQnlYYkZEeWhCZXpqQXNxTjA5VkJGb2FvZmpkWVF0c2V6NVBrSVd2dXd4N1MzME1tM3BibWJQQVfSAd4BQVVfeXFMTmdVd3pfbFJjeFM4S1lkaDB0bEJrd2lhQXpoREU5dy1mTWZRQUxpNmlsSFFIa20xUEwzVmR1aXJ2ZzRnNklTSGxXUFVUWnBpNnJobkNIdzl5T19LTGV5VzJuQkJ2UW1qd1c4RTNza0V5R2UxU2lvb1lhcXZBWEJYVmhGb0lpeXE5NVprbW1KaUJfMFZ2dzJQTTJ4ZlE1SzRUeF94aXh1eU4xYkQ1NVVBZTNLNmtDc0ZzamZrTmpTeUV5VWF5QlF3aVlaOFl2VlRnWkk5elFlcDJCamhZTTR3?oc=5",
-      "fecha": "2026-12-10T17:03:00.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Fondo Milagro entregar&#225; 1.600 viviendas en diciembre y proyecta construir otras 10.000 en 2027",
-      "medio": "La FM",
-      "url": "https://www.lafm.com.co/sociedad/fondo-milagro-entregara-1600-viviendas-diciembre-proyecta-10000-2027-419863",
-      "imagen": "http://www.bing.com/th?id=ONUT.1PDEPUKQjUsIwEfEGHzH_A&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-10T16:55:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
     }
   ]
 }
