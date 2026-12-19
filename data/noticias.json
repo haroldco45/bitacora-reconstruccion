@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-19T15:28:36-05:00",
+  "actualizado": "2026-12-19T18:22:38-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Desde Boyacá enviaron 200 toneladas de acero para la reconstrucción de Chocó tras el terremoto",
+      "medio": "Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYUdUVFFjMHFQX0pWbjRFaF9FdTRNSkUwd0tycEVrdTJpQlpNUUNoU3p5NnoyN1FlbXdwQUNYblNKS0cxSWdKOXR1eGh1YkNTWEhvTkwzekR6bENaWnp4YUlEYmJBWmo4cTEtaGM5NXYwWWdWdUw4RkUyaWtTY0hJTHRjWl82OWhDMUE2RDFMbF9KOENjSTExclpWMnRPUEx6Y2R2Y1JyRWpMcDZMdVlvTWIwcmRqQmJIdkpGZmxBMXNfR1VoOUVCdNIB3AFBVV95cUxNb2o5aUpldmxqUEFRdzdVNGVpT1RhS3J4a3JPVW0weE53cTVKU21TalVibllYeWZwNF93Rk9ZLXA2dWZpYW1OZ1M5RmpHM0ctb2I2by05QnU1aExXX1JpQmpYZXQxNnc0U1ktZUczRFZqdWhsTEdWV3BkUkw3aXFFMkRGWDJfdW9zaF9MdXJSWjVyTTlDNjJFbmtULS05S0tqR3dobmtkQXRPN2YxczRVeTZIZHY2ZGtlaXBWS0l5ZW9leGxhQ3ctU29qeS13SlE1UkpiRmZGeC03Rm5h?oc=5",
+      "fecha": "2026-12-19T20:45:48.000Z",
+      "depto": "Chocó",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Terremoto en Colombia: el alcalde de Manizales dijo que la ciudad se levantó en tiempo récord",
+      "medio": "Radio Mitre",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdTQ3THZVbzQtQ2prc1F1a25lTFhkRFBXMUJXLThjdjNXOWpka09zUDZnaUpoMVByNUViSUl3NUFULUhmTVROMnFXNHloc2NXRFJTOVNibFNSRy1TV2pKb255eTVvOHQ4VTJsT1ItWjNBSXRBXzJTTzk3TUpDb0lSVFJEUERoRWViSmxHVjl1WnVQRVhoc2QybWIxaVVoRDlCOVMzMnZvOTkyTkM2VDhoTFkwRHo5ak9IUi1BM2JFMVZtMU9zejZXSkthbU9URU5vUjMxWGxtSkhHTE0?oc=5",
+      "fecha": "2026-12-19T17:55:52.000Z",
+      "depto": "Caldas",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
     {
       "titulo": "Inició paquete de 36 demoliciones del Fondo Milagro en articulación con la Alcaldía de Cali",
       "medio": "Alcaldía de Santiago de Cali",
@@ -42,6 +58,15 @@
       "imagen": "http://www.bing.com/th?id=ONUT.JlSj58BFcaxyzArU2wud5g&pid=News&w=640&h=360&c=7",
       "fecha": "2026-12-19T09:55:00.000Z",
       "depto": "Caldas",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Desde Boyac&#225; enviaron 200 toneladas de acero para la reconstrucci&#243;n de Choc&#243; tras el terremoto",
+      "medio": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/19/desde-boyaca-enviaron-200-toneladas-de-acero-para-la-reconstruccion-de-choco-tras-el-terremoto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.wI7ndU6xR6A_p56g8Lli0Q&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-19T07:45:00.000Z",
+      "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
     },
     {
@@ -1668,32 +1693,6 @@
       "fecha": "2026-12-11T12:33:00.000Z",
       "depto": "Nacional",
       "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "Cuatro meses despu&#233;s del terremoto, los negocios siguen reconstruyendo a pulso",
-      "medio": "El Espectador",
-      "url": "https://www.elespectador.com/economia/empresas/cuatro-meses-despues-del-terremoto-los-negocios-siguen-reconstruyendo-a-pulso/",
-      "imagen": "http://www.bing.com/th?id=ONUT.LniF3E9V6MOoge8uk5zJ7Q&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-11T12:28:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Gobierno De La Espriella le cumplió a las víctimas del terremoto: UNGRD completó todos los giros del apoyo económico",
-      "medio": "Revista Semana",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaHZ4SFZXSkRvNWgzTWJkQWl0Y2ppeHd4d19sbmQxUDJlSWVmWWRnY1NrM0RsbUJaYU1HWXRjazVtNWhrMmwxbnhNakd4TFNJbWhRMS1XZnRaQ0UxNFVFM2dHNVY2WHotRmFPVElxOUdsUjhNLXRJc3dwLS15VjlPQ2x6bE1ONUdsSVNfNS1vblFFaFhENl9fMWZONlNjblJpT3Z2M2x2SERfMU5KcEpUSXZsWFQ2RUhDcW9YdU05MXczWFpRbzQ4UDNmWkZJVWNkVHNCX1dQNDRPYXRIMmliQmtnVE1wb2V6MXM1bHJaS3Uwd0JC?oc=5",
-      "fecha": "2026-12-11T12:13:43.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "MinVivienda abre nueva convocatoria para viviendas de damnificados por terremoto",
-      "medio": "La Rep&#250;blica on MSN",
-      "url": "https://www.msn.com/es-co/noticias/otras/minvivienda-abre-nueva-convocatoria-para-viviendas-de-damnificados-por-terremoto/ar-AA2jnoxX",
-      "imagen": "http://www.bing.com/th?id=ONUT.Uh8Tu9in5WVgkSVSwVXPog&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-11T12:01:26.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Chocó reconstrucción"
     }
   ]
 }
