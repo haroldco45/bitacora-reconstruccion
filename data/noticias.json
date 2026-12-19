@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-18T16:38:49-05:00",
+  "actualizado": "2026-12-18T20:02:00-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "¡Ojo, damnificados del terremoto en Cali! Abren convocatoria para 21 viviendas transitorias",
+      "medio": "Minuto30",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNalJsejE0ZFZOb0Y2ZWNNZWlieGM5R2hGc3FIYTM4WkJjcFFtc21VQ0MwMWYwc1VQZmdlUER5M0c0d29qY1RBalNoVUJSWUJadDh3Y0h6Uno1RW1Nb0tncWlPclIwS3RoTTkxX0xTRG1rTTJEZXdRd0VOeG5UdVZ6UFdlZ2RPM2FJbEtFQkdJREpDekVVZklYM0lVLUttNTlWY2d6dlV3SnludER1R0dRSVJDbm9yQXlyVFN0T3VVdw?oc=5",
+      "fecha": "2026-12-19T00:48:07.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
     {
       "titulo": "Shakira anuncia la construcción de 33 escuelas para recuperar la educación en el Chocó tras el terremoto",
       "medio": "El Tiempo",
@@ -43,6 +51,33 @@
       "fecha": "2026-12-18T16:44:52.000Z",
       "depto": "Valle del Cauca",
       "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "&#161;Shakira no se raja con el Choc&#243;! Duplicar&#225; a 20 las escuelas que construir&#225; tras el terremoto",
+      "medio": "Minuto30",
+      "url": "https://www.minuto30.com/shakira-no-se-raja-con-el-choco-duplicara-a-20-las-escuelas-que-construira-tras-el-terremoto/2465210/",
+      "imagen": "http://www.bing.com/th?id=ONUT.GRcy_GOY--MLzRFc5wrW8g&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-18T16:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "&#161;Ojo, damnificados del terremoto en Cali! Abren convocatoria para 21 viviendas transitorias",
+      "medio": "Minuto30",
+      "url": "https://www.minuto30.com/ojo-damnificados-del-terremoto-en-cali-abren-convocatoria-para-21-viviendas-transitorias/2465209/",
+      "imagen": "http://www.bing.com/th?id=ONUT.3N2snEtBEXTQxUusMQHjdw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-18T16:00:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Alcald&#237;a de Cali rindi&#243; cuentas: as&#237; va el panorama de la reconstrucci&#243;n, sem&#225;foros y alumbrado navide&#241;o",
+      "medio": "Diario El Pa&#237;s",
+      "url": "https://www.elpais.com.co/cali/alcaldia-de-cali-rindio-cuentas-asi-va-el-panorama-de-la-reconstruccion-semaforos-y-alumbrado-navideno-1821.html",
+      "imagen": "http://www.bing.com/th?id=ONUT.MLlp0lDC2ph3mtx1PfzS7g&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-18T14:58:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
     },
     {
       "titulo": "Acerías PazdelRío le da la mano al Chocó con 200 toneladas de acero para su reconstrucción #Tolditos7Días",
@@ -87,6 +122,15 @@
       "fecha": "2026-12-18T11:00:41.000Z",
       "depto": "Nacional",
       "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "Cali avanza en su recuperaci&#243;n tras el terremoto del 10 de agosto",
+      "medio": "Diario Occidente",
+      "url": "https://occidente.co/cali/terremoto-en-cali-deja-12898-predios-evaluados/",
+      "imagen": "http://www.bing.com/th?id=ONUT.6GuAsRLCfBp7h0fFlINz9g&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-18T09:28:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "damnificados terremoto UNGRD"
     },
     {
       "titulo": "Gremio ladrillero advierte que impuesto al carbono encarecer&#237;a reconstrucci&#243;n de zonas del terremoto en Colombia: est&#225; incluido en la ley de Rescate Econ&#243;mico del Gobierno",
@@ -503,6 +547,14 @@
       "fecha": "2026-12-16T08:10:00.000Z",
       "depto": "Risaralda",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Escombros del terremoto en ecomateriales: innovador proyecto",
+      "medio": "Diario Occidente",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWNHUEtSR3ZZX0FwRVNHTTlmMzdxc1ZsdU5QX1lzY2QwMnRRY2hrSTY4TVV4R1hFaTM5emFDaW1mdWZ3OE81N3NKLW4yd2lDclRPQjN6VTNqWUQtUU1BcTdHUHNwNWV1aUpJY0pqZVNjTmE3Q2pMVHRjSlFMaURneDZqMDFEcTJfQ3QxR2dWcDUxSjA5VDhTStIBowFBVV95cUxQRk1fTmFkZlZ0SXVHYXZDNWctWXQ4b09wVGpkdFhQaUNKbjcwTGtYaWdBZlYwZ3JCMEdmVV9DcC1GYkU3ZWVOTWlRRVFDeXp5WVo2QlZaOHRHMmhvcktiRnpSRkN4WEhMQndBWlRrMk5vLV9IWEVBeHAwRi05aUFJS0xHMmZaUm03WGJLQnUtdy1ESE1PSndPS3BkM0g3NE5rU3Yw?oc=5",
+      "fecha": "2026-12-16T07:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Cali reconstrucción"
     },
     {
       "titulo": "Cierran la primera convocatoria de viviendas para las familias afectadas por terremoto",
@@ -1649,55 +1701,6 @@
       "fecha": "2026-12-11T02:38:08.000Z",
       "depto": "Valle del Cauca",
       "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "(EN CONTEXTO) Balance a cuatro meses del sismo: Desafíos en la reconstrucción y el panorama político en el Valle del Cauca",
-      "medio": "IFM Noticias",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObW9DSUpqbHN3MndxNnFLNzBYYUdleE5PNGRsemlIWGlZelJLSGd5WllKN0p3am1pbGw3MV93VlEwWnRvNmNGTC1Mamp2VWlTWXQtcXdEUW5VaGFFUm1LaVV3UlpzS1RHRTZ3NXQ2N2NtMnlaU1NIN2JfdF9yRzlJaHZEb1ZBYTIxU2lwRG1MSWtxRm5NOXQwZ1FRTHBkSG1zcnlUYWpTTzJxdU1ELV9DVHlFUDN6VWhPU21XVktqcXJnOUZLYVlqZ2d6d25tdTRYeWVlUVJtMUJkbWZQTGNXRkhQN2FLT1RhTV9hVg?oc=5",
-      "fecha": "2026-12-11T02:02:09.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "El Ministerio de Vivienda, Fondo Milagro y entidades territoriales mejorarán 50 mil viviendas afectadas por el terremoto: estos serán los hogares beneficiados",
-      "medio": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMmtHTWdmcGpoTUVVZUg0TEw4Z2ZpMExqOERNRVBCYXo5dVFkQ1BvdGdicjZwNHNaNnlDczZOR3FBazVFZlFSdlpzS1c3aFcxU0I2U3FqeVVoRXp2Z19mdHJteXdWMXhMRWU4dGJkOUdqY1NZenRXREVRd3ZuMGpIRWRIZkg2WXFqbkt2Q2s2MmxKZU85bmF6TWF1ZmZfWFdjbXVEdHNwSXlpMDVBMXFwWVRHWU9wWkxPZjVzYVpGVWt4R3ZjV0FPd1p6MjItQ2dUTzVMdkN3VUp3N2xPYnFpZ2VQM1BTTkV0cm82WVpRdDdDaXliU2h6eXd4TWtuTk13eEVuVE1GeHFWQU52eUt4NkZWQ0IxRXpMRkhjM2N3VVh1cjJiQUhhMtIBwwJBVV95cUxOYlJ0bXFKbkFaVnVJY1NGLTNRUmdfUG1seHRqMkJEY0xXVlRZSVFScEtGSVdzaHVFaFdIeFo1UWVYSDNaS3ZpR2tJUElXaVlnbnI3dnRmZzhmNTYzWE1aclpWVWNBLUs0eUFhWVM0WjZMLXVLYkFUQkFmNE1wZ0NRSWJmOE9uOVVMZVpXSU9CNzFxblI3UHkwZFRPcWFWYmQ2Smk0MjlsY1IycnhIaXNEdnAtUlFiS0EtekI5WlY5dFpHZkhuRE56TzlQYVphNklVVGNFWm5aSDJ6R1RRNHQzSUFDbE8yUGM2bEx2UUo1V01vZ1hSNVBxVFBlaTVwWjJyQ1R3ZXBwVkR1VVBLbzJodVNUSnRxc1ZFXzhUcmFDMFExeFExNFVHWDBBX01JWkFYd1dUUGFIb3U5ejZ1N01DVWxpcw?oc=5",
-      "fecha": "2026-12-11T01:29:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Se cumplen 4 meses del terremoto que sacudió a Colombia",
-      "medio": "Diario del Cauca",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmRYY0c3YkZhVFB5WUxvMnVCRlAwT3A5U2dsMFRTczBLUTY5RVB0blRmWlp5ZFQyOWRQVXhDdnBzZ2poTUVPUGMyZ3czdk01Uzg3QnlxYnVJajY3Y1FPQWsyWkJWN1UwZFh0R0ItOElpbGVRTkh3NThIdmNfVEJpemZwcWZZRUZfaW9jazhRaFlEMHg1OXdxbzgyOEZLTXc?oc=5",
-      "fecha": "2026-12-11T01:26:43.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Fondo Milagro entregará 1.600 viviendas en diciembre y proyecta construir otras 10.000 en 2027",
-      "medio": "La FM",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT1ZseUFaQXpjUU1nZE43NHR1eGJwUzRMSmUtZXFiNGFETWdNN2RBMUVqOV9fQ2ttQ0RJUXdIdk9LTVdTdVd6d0kzaDZJU2dZQXdZOVZVcktVekNpblU3RFZDZXJqX1ZmemI5M3dTRDhqOF9iN1N2Zk1DZFhYVTFfalJqZWpwNlhEbU5qeWM3RWY1WEFKaVpNeTFpNnluVHg1NG5UWWJmV0h4cjBj0gGsAUFVX3lxTE96XzA1b0JlMnFmdlI1SUFOWWRySDBuWXNCbm9hQWVybXRqU3FaWDBCLW9fTkJiSWhYQXF0SW5faW1yT2N2Q09Pa2VaSkw2Nk1NX29seWYtSjhvVDRWWFVEVzFXZGFCdVRYVTY2QlB5WUhFTmV6YVAtTFFpeEppem5MbGpTc3lCLW5xVVJOYV8wWktTWGdDdkpnYnM4VHFneDdVOVBlNEdUTW1xTEI?oc=5",
-      "fecha": "2026-12-11T01:21:48.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Aeropuerto de Pereira completar&#225; su reconstrucci&#243;n en febrero de 2027",
-      "medio": "forbes",
-      "url": "https://forbes.co/actualidad/aeropuerto-de-pereira-completara-su-reconstruccion-en-febrero-de-2027",
-      "imagen": "https://cdn.forbes.co/2026/12/Aeropuerto-Matecana.jpeg",
-      "fecha": "2026-12-11T01:14:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Gobierno Nacional anuncia recursos para construcción de vivienda nueva, reconstrucción y demoliciones",
-      "medio": "Centro de Información – Alcaldía de Manizales",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXp2eUNTRkxDNW1sS1ExOEtkZjJkcFpocE1GLWFKWEVhWElsY1l5anpja1VzZGsxSGF3bWpJeWw5UUlGU1lKT21iem90RG1ITnBNVDJZdUdaaVhRSHUyb3RRUHVhRl95MEE2aS1KQXJpS2t4YVg3UVFCVVdsckEtT09PQVJvd0p6alJZRlJ3NEdnaC1VRWh6eDBDNTRBVzlxU1U0UnlVdjdwQ0czSVRWbk0yYTdyNXc?oc=5",
-      "fecha": "2026-12-11T01:02:48.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
     }
   ]
 }
