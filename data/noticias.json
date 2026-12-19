@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T12:30:13-05:00",
+  "actualizado": "2026-12-19T15:28:36-05:00",
   "total": 200,
   "noticias": [
     {
@@ -16,6 +16,32 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV1NHY2VnN25pcUlpRlBwbkh0NTZQMU91ekY2UV9fX2doRUk1Y3F3aktGRGpzQkRrZllVUFpxSnQtdXJLcU1YaVR0UTRsNGJVY0Y2dmRUWUZPMHN5R1hLVTJaVGhPTW9IeVpaa05Tb2kyWElFek9FM2tlNkFfR2pfdEwwUHM1aFd6dW5Wb2JtTHBBUQ?oc=5",
       "fecha": "2026-12-19T15:11:32.000Z",
       "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "“La ciudad se levantó en tiempo récord”: alcalde de Manizales entrega balance de la reconstrucción tras el terremoto",
+      "medio": "Revista Semana",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZ1RSMjhncFRpWktibWdIQWhhRGx4Q2FCTHVBZG5haHRfZ3VtQWFvVjBhQ0REVUhRNUlVMHhFbV9namdabXNpN1lmdTJmMENBTnExblQ5bnIyMFVNM0F2Zkc1WXhiWXNCUXNkTXlTYkQyUUs4aGlJM1kxaXlrRnJCX0NaaHdkVDhxRFZUdlhrQ25QVlVDZVRCcjF3RHdUYXNxQzJKem43dXVsaFQ0Y3g0ZUQtTVZzVFpwbTBuQTJTY3dfWEkxck5taEhyMFd0QjZha0JKZllXLTZ4WWFIaHBTUnFTNUlldzg3WGpZcUhZc3BZU3pEVFBUM1E1M1jSAYICQVVfeXFMTjczUlRZanNDNFBKSE54Y3lfck0yaTVjUXVTaThWNkVMaFhRZVBRZTZsb0tJQWRzSk02a2stS0t3RnYzbjRhdW15MlpuVUNjeGJTR1lnYkEzS0FTVUhEU0o0NXVYbWxmOVBJSk1USVk5X2RIZkpCeENfbnktdVZUYXlpS3JmMTVaeW5FdTM0anVVelZsaFRYTFFySHpMNEx6QjdNY2NmVDkwd2xTalJ1anhZR01oX01NZmhiRUFrbGlyLUx5YnhaMm1CdHZnVG56SWdrcnMybW4tZEFvSFFNSkt6STN2ZnBWbnFxLXBfVGpRRU14LTRUYzVlUElCNnpncXJn?oc=5",
+      "fecha": "2026-12-19T11:01:42.000Z",
+      "depto": "Caldas",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Del doble terremoto en Venezuela a la riada de Nepal",
+      "medio": "La Prensa Panam&#225;",
+      "url": "https://www.prensa.com/mundo/del-doble-terremoto-en-venezuela-a-la-riada-de-nepal/",
+      "imagen": "http://www.bing.com/th?id=ONUT.io5IX7-OJshVJ4XDG0skfg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-19T10:22:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "Terremoto en Colombia: el alcalde de Manizales dijo que la ciudad se levant&#243; en tiempo r&#233;cord",
+      "medio": "Radio Mitre",
+      "url": "https://radiomitre.cienradios.com/internacionales/terremoto-en-colombia-el-alcalde-de-manizales-dijo-que-la-ciudad-se-levanto-en-tiempo-record/",
+      "imagen": "http://www.bing.com/th?id=ONUT.JlSj58BFcaxyzArU2wud5g&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-19T09:55:00.000Z",
+      "depto": "Caldas",
       "consulta": "reconstrucción terremoto Colombia"
     },
     {
@@ -138,6 +164,15 @@
       "fecha": "2026-12-18T16:00:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Las tragedias que marcaron este 2026: Del doble terremoto en Venezuela a la riada de Nepal",
+      "medio": "Notitarde",
+      "url": "https://www.notitarde.com.ve/pais/112384/las-tragedias-que-marcaron-este-2026-del-doble-terremoto-en-venezuela-a-la-riada-de-nepal",
+      "imagen": "http://www.bing.com/th?id=ONUT.piB8WQ7DjqPZvWl3Vgr4Lg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-18T16:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
     },
     {
       "titulo": "Alcald&#237;a de Cali rindi&#243; cuentas: as&#237; va el panorama de la reconstrucci&#243;n, sem&#225;foros y alumbrado navide&#241;o",
@@ -1659,42 +1694,6 @@
       "fecha": "2026-12-11T12:01:26.000Z",
       "depto": "Nacional",
       "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "Qu&#233; es el Fondo Milagro?”: voces de las v&#237;ctimas del terremoto tras 4 meses",
-      "medio": "La Silla Vac&#237;a",
-      "url": "https://www.lasillavacia.com/silla-nacional/que-es-el-fondo-milagro-voces-de-las-victimas-del-terremoto-tras-4-meses/",
-      "imagen": "http://www.bing.com/th?id=ONUT.REgrLpNGBgm6eWV48LwObA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-11T11:21:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Reconstrucci&#243;n del aeropuerto Mateca&#241;a de Pereira alcanza 55 % de avance y culminar&#225; en febrero de 2027",
-      "medio": "El Tiempo on MSN",
-      "url": "https://www.msn.com/es-co/noticias/otras/reconstrucci%C3%B3n-del-aeropuerto-mateca%C3%B1a-de-pereira-alcanza-55-de-avance-y-culminar%C3%A1-en-febrero-de-2027/ar-AA2jn6MC",
-      "imagen": "http://www.bing.com/th?id=ONUT.Vli81A1HONGDW0WLPaCTgg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-11T11:12:28.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "La UNGRD complet&#243; los giros del apoyo econ&#243;mico para afectados por sismo",
-      "medio": "HOY DIARIO DEL MAGDALENA",
-      "url": "https://hoydiariodelmagdalena.com.co/archivos/1316711/la-ungrd-completo-los-giros-del-apoyo-economico-para-afectados-por-sismo/",
-      "imagen": "http://www.bing.com/th?id=ONUT.kHfloJf0ZOcxA2jbel_UEg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-11T11:11:00.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "Fondo Milagro prometi&#243; 2.700 viviendas para damnificados, pero solo reporta 33 entregas",
-      "medio": "Diario La Libertad",
-      "url": "https://diariolalibertad.com/2026/12/11/fondo-milagro-prometio-2-700-viviendas-para-damnificados-pero-solo-reporta-33-entregas/",
-      "imagen": "https://diariolalibertad.com/wp-content/uploads/2026/12/0e1d0741-98d7-4647-be4b-9a1fb5494295.webp",
-      "fecha": "2026-12-11T10:42:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
     }
   ]
 }
