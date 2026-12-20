@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-19T21:09:01-05:00",
+  "actualizado": "2026-12-20T03:36:44-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "“Por cada cuatro pesos para la reconstrucción, tengo uno”: Luis Felipe Henao, gerente del Fondo Milagro responde por su gestión | El Colombiano",
+      "medio": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbVlCOGZqTUtVVnk5YUV2YmdlQ053Z1NxUXBGYllRNzRzUlM3YU9FbkF6cFh1WklvQ3hLVWhFSU1wVURmUnBqVUpORXl2dGtjLTRjTVlKMUtYMk1lRUctVGRGU2xlcUZjajNaSmNqMUFfcTZLUE1FRHZLaWc5SXdlXzdVTm9EY0pROGRJWE9LR0VzUnlRWnB2Qmc0UC1wcmN0NkdHNDdoeF9fbEtzV1EzSG0zMlVWejRHdnA3bzlCdU1lelMySjJvWVg5Nl80eWJDVk1oaW5FazFHcGZRcVpGREljWlNiRWFpeVZudk9aVW9CV2lV0gH6AUFVX3lxTFBBRDdMNTFnZHZ1LUYxYk5HSWNObl9XUTFXVkpHMWJkcDdvbjB5emFjZFo4Ulo0MW9fcnI5QVBXclBlbkg3OE9kU2otZEdIRi1Mc3ZYcHFtLURBSWM0bTdxSWNBUWF0WXFYNkN1RGo5Y0RwZzV1SXR1bTM1ZHNuYm5VVVpXNVRjMi1hMXdHVlhnYzJTdDk3bDhkUHpoNEdodHhFWDZvMlVqM05LdkxER0cwSXlmajk0YlBwd2gxaDk4NDg4cGwtZFpHWmhkbFFTSl9VOENUYzY1OFpMNUFaVHdCR0Qxd2NYanpoYmJ6SlBNRTlYV01tQS1TT3c?oc=5",
+      "fecha": "2026-12-20T05:38:04.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
     {
       "titulo": "Desde Boyacá enviaron 200 toneladas de acero para la reconstrucción de Chocó tras el terremoto",
       "medio": "Caracol Radio",
@@ -11,12 +19,39 @@
       "consulta": "reconstrucción terremoto Colombia"
     },
     {
+      "titulo": "El terremoto que fractur&#243; medio pa&#237;s: cuatro meses entre dolor y esperanza",
+      "medio": "El Tiempo on MSN",
+      "url": "https://www.msn.com/es-co/noticias/otras/el-terremoto-que-fractur%C3%B3-medio-pa%C3%ADs-cuatro-meses-entre-dolor-y-esperanza/ar-AA2jXv0s",
+      "imagen": "http://www.bing.com/th?id=ONUT.qKDqz1YoyNltynVUmRQZTw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-19T20:01:00.000Z",
+      "depto": "Nacional",
+      "consulta": "damnificados terremoto UNGRD"
+    },
+    {
       "titulo": "Terremoto en Colombia: el alcalde de Manizales dijo que la ciudad se levantó en tiempo récord",
       "medio": "Radio Mitre",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdTQ3THZVbzQtQ2prc1F1a25lTFhkRFBXMUJXLThjdjNXOWpka09zUDZnaUpoMVByNUViSUl3NUFULUhmTVROMnFXNHloc2NXRFJTOVNibFNSRy1TV2pKb255eTVvOHQ4VTJsT1ItWjNBSXRBXzJTTzk3TUpDb0lSVFJEUERoRWViSmxHVjl1WnVQRVhoc2QybWIxaVVoRDlCOVMzMnZvOTkyTkM2VDhoTFkwRHo5ak9IUi1BM2JFMVZtMU9zejZXSkthbU9URU5vUjMxWGxtSkhHTE0?oc=5",
       "fecha": "2026-12-19T17:55:52.000Z",
       "depto": "Caldas",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Por cada cuatro pesos para la reconstrucci&#243;n, tengo uno: Luis Felipe Henao, gerente del Fondo Milagro responde por su gesti&#243;n",
+      "medio": "El Colombiano on MSN",
+      "url": "https://www.msn.com/es-co/noticias/other/por-cada-cuatro-pesos-para-la-reconstrucci%C3%B3n-tengo-uno-luis-felipe-henao-gerente-del-fondo-milagro-responde-por-su-gesti%C3%B3n/ar-AA2jYelt",
+      "imagen": "http://www.bing.com/th?id=ONUT.r-hwlRGM_BxXKP1RciLepQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-19T17:05:00.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "La Navidad llega cuatro meses despu&#233;s del terremoto: expertos sugieren acompa&#241;ar a quienes a&#250;n viven el duelo",
+      "medio": "La Patria",
+      "url": "https://www.lapatria.com/salud/la-navidad-llega-cuatro-meses-despues-del-terremoto-expertos-sugieren-acompanar-quienes-aun",
+      "imagen": "http://www.bing.com/th?id=ONUT.2RsUQVsR9wfFVw0Xyz4x9A&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-19T16:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Pereira reconstrucción"
     },
     {
       "titulo": "Inició paquete de 36 demoliciones del Fondo Milagro en articulación con la Alcaldía de Cali",
@@ -1188,6 +1223,14 @@
       "consulta": "reconstrucción terremoto Colombia"
     },
     {
+      "titulo": "“Esta Navidad se ve muy triste”: así viven diciembre los damnificados del terremoto | El Colombiano",
+      "medio": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmlhVHM5OW1TYWpDZlJCS2pES0xVeHJGaFlNV05ENXl5OVZEWl8tRDFJLXl4T2ppRTc5WWNvdjVzVVoxa2ptWHhDeUt2eE9la05YY29OVUk4RG9Cc28xVjZqa1R3TEx1YnFDekl5OWpGR0VaV1MxaVNDWlBRYzdOdUgxY0RRbnlRZVFfZWVpRHFrQXkxTkdfUHhTS1RTZEttNXNlVWdsMNIBrAFBVV95cUxQU1hOT3RuRXlYOGVRSW02Ny11Vjk0UHJDNlBsRlRQV3VOenR2ZmNrekt0c3JfOG01WUVtLUxYc0Z1R3VSUVRFdXQtd1NTdWJMVTZSN2ZjSWtuU1ktQmM0a1MwbjhJWm1zT1JCUjFxRE5xVGdRa3k5LXVhVmpjY2ZRb0FLLWgtNkxjSkFiVkx6eUxQdUFvLXY2MzRid3hWS3RmNm56emZaNk13dUNM?oc=5",
+      "fecha": "2026-12-13T10:10:15.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
       "titulo": "Fot&#243;grafos rescatan &#225;lbumes y documentos entre los escombros del terremoto de Cali, en Colombia",
       "medio": "Radio Mitre",
       "url": "https://radiomitre.cienradios.com/internacionales/fotografos-rescatan-albumes-y-documentos-entre-los-escombros-del-terremoto-de-cali-en-colombia/",
@@ -1247,6 +1290,14 @@
       "fecha": "2026-12-12T19:39:19.000Z",
       "depto": "Nacional",
       "consulta": "damnificados terremoto UNGRD"
+    },
+    {
+      "titulo": "Fondo Milagro bajo cuestionamientos por contratación y falta de transparencia en la reconstrucción",
+      "medio": "Diario del Huila",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90VXloQlFCUjV2MndyeDlPUVNkQ0ZtRzVNS2NjZjg0MFVldVJOLVl5V0Q2MDZnNTMtQ25scWJSeVRKQS1FZ2E4SGltcmVyZGgzWnZmTHFGZUduNkthMWRyU2pZWGRGUkU2V1g3V3dOc1lyYXNmei1MbXhIN1I?oc=5",
+      "fecha": "2026-12-12T15:23:51.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
     },
     {
       "titulo": "MinVivienda y el Fondo Milagro destinan $700.000 millones a 30.000 mejoramientos de vivienda tras el terremoto",
@@ -1641,56 +1692,6 @@
       "medio": "La FM",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTUtpVUYwR1RiS2sxU1lhcnJTVUxMTE56emdOU0REMnVLcklNc0FIdEE5bFpManRaVDVPUzFkLUw2YjlLbjZHLWs4MUV0WVFQc0duMVJNeXdDektFTk80YjFwNmpEeWw1cWk2ZDhlRFRhS1ZJbmJ0QXFOLXNKNFEycmNmbGdyN29YTHdsNmlqVnE1Um9XenlVZm1HQUgtRERGOEtPeXVONHdFX2dBeGg4RVlIMWxlcGkzY1NwR3gxQWxpS3IwSk9idjNaRG5aeVJiR1RiNGV30gHWAUFVX3lxTE9MZGtZdzlKTlpTS29US1dDa1JoSmtoZUVMUU02bDZkUEpWX09mWFhjWGtBME9WMjFLbmxwdTVYeWdtbzJIclVZb2dSNUZ5Z3lGbVlIRlRMLWoxWlhSa0NCalhCYzRFc1NqVlAzcnQ5dlVVVjFmLUpIakdrejlGSXRSVExQTFJMNjhmR0NNNXlmejNReGhfVDRQYlJ6b096M1ZPQlFxdk1EcnFSeEsyWW5Zc3l3YjlsRk9FWnRZdkgybWdPemFNbTQwVWE1dnZpYWthX3V0OFE?oc=5",
       "fecha": "2026-12-11T14:33:30.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "Aeropuerto de Pereira completará su reconstrucción en febrero de 2027",
-      "medio": "Forbes Colombia",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0VWbTNLdEdoVlo4RF95LUtzeWZVWk5aUm81U0ZqbjgxZTlGeE5xQ2JJa2YtUnQtQjlHbm1qalZwSWwtUTFINWxkQmJyLU02S1RPYzR4WDI3QU5Rd1FVTHpURy03LUVNN0cxeXgwcXdBT2hGUXFEUHlCWlJGMUZLVW5PN25zVnptaUgtSmhGdGlWODZfbmJaSi1rcFNsSVd6NEg5UjB2S1J3TjRIWEtR?oc=5",
-      "fecha": "2026-12-11T14:17:39.000Z",
-      "depto": "Risaralda",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Más de 700 familias están priorizadas para adquirir vivienda en Cali tras el terremoto",
-      "medio": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ3loajVlSmlaU1lUN0RUMXlES3ZUanVkMHpWczJsVGx3Z0FhTUU5Y0N3T2IyTWswZ2VZWGtXQ1Q0YWEzN21fc1B2Nl9lN0x6Unh6a1BwSlBTVno3WXpKbEtLTXI1ZFhjREVuVGltcGZablBoUmJTbVBSc1R5a093TWEyUnpWVVl3TGlqRHhGNmNseWxPbHlHejRZa3BxZk44OXR2cVpIaktZSGhQeFNremlsU2tMdTBnTjZRRGVB0gHSAUFVX3lxTE5SSUtyNW5kZzh4TzA0bGp5VzU1SUZUYXMyd3BzX19Fd2duTzktOHBCbUlBeFhQUE5wVjZMcVhTdC1ldzdTek1JRDdkSm1neE1MUHg0MHZQSi14d1JZaHVJb3ZkekpTbE03Y0haR0E2Z3p5czN5UldGUXA0NVJBZkVZSGY2Tm1lQk91MHZDMldILXB0NmlSbEpuTmxicC1JZmlPbXZPY242TTEyR1JxbUM4d2w4dWk4UlJYUUVQN0FoaW52NE1DY2tqSTRlT1l4U29HZw?oc=5",
-      "fecha": "2026-12-11T14:03:12.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Colombia complet&#243; el giro de 343.515 millones de pesos para los damnificados del sismo de agosto",
-      "medio": "Radio Mitre",
-      "url": "https://radiomitre.cienradios.com/internacionales/colombia-completo-el-giro-de-343515-millones-de-pesos-para-los-damnificados-del-sismo-de-agosto/",
-      "imagen": "http://www.bing.com/th?id=ONUT.aMwZAOcyli_Y5zvCS1LFmw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-11T13:23:00.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "Postobón invierte $103 millones en mobiliario escolar para zonas afectadas por el terremoto",
-      "medio": "La FM",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcTVjVFZQbnhLN3NfQXRhR1Rra2VSaF80UGdfRlMzUWJNdWpWRzNBbnlIeGxkQmM2eFJ3eTJFTzQwVUxHWXJzZlZVc2t3bEFNXy1kRGpQbmI5NFlMMnhrSzBMek9wU01QSE9LVG4teGpBcWtUSzFWOEFmZEhkVjl1OXJlZkFYZzl0NGZjcWtyVG1md9IBkgFBVV95cUxPQmRUMkwzWmxfY19VVV9ZMWdrZktWUGYyNkoyZzN3NFBtXzZBTy03aG80X2tBc0g1dFZQYnpNY1hndnVmaG9EZEhHR3hNWU03SkhBZ2VPdmM0Mk5IQ3FnSVprMEFmbHlTd3NVQXdrZXI1UU9uWHNRa0c4TUpGQzdsWnNhcHFQbEpyQURzdUVsMzdLUQ?oc=5",
-      "fecha": "2026-12-11T13:20:15.000Z",
-      "depto": "Nacional",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Gobierno De la Espriella cumple a damnificados del terremoto: Ungrd completó giros por $343.515 millones",
-      "medio": "El Meridiano",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcGJKMzZPOVRaNWRzM2hOS3hYZ3lZWWx6Q19Xc0hVaGE0V1VVdFhld0ZrRTJEZDZic1hXaGo5UWJIdnVPbjZuNklqNkhEV0dnbGJPUkpyTHRiWFRWTEkwV1lzdHdQX0ZIdUMwbWlfZmM4WkZWaDVNMTNqUmFCWDZPLXN0MHFZTF9qR2prbHZldFN5VzZQMk12ZFh2QVl0aUNTdFNzV2d5WmZKZDV5LWFhaFpHeU5YQktwanl6OTlGallYazQzOTRGdFIxWlJjdWltTk9LSWlnd09FT3dX?oc=5",
-      "fecha": "2026-12-11T13:04:28.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "Damnificados por terremoto: Ungrd complet&#243; giros de ayuda econ&#243;mica",
-      "medio": "El Universal",
-      "url": "https://www.eluniversal.com.co/colombia/2026/12/11/damnificados-por-terremoto-ungrd-completo-giros-de-ayuda-economica/",
-      "imagen": "http://www.bing.com/th?id=ONUT.YhFvjNpV3L25WIfR0fdlZg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-11T12:33:00.000Z",
       "depto": "Nacional",
       "consulta": "damnificados terremoto UNGRD"
     }
