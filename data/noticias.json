@@ -1,7 +1,50 @@
 {
-  "actualizado": "2026-12-20T10:04:20-05:00",
+  "actualizado": "2026-12-20T14:28:13-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "21 de diciembre: pereiranos convocan movilización para exigir respuestas por el terremoto",
+      "medio": "Canal 1 En vivo",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSXdUa1A5cFNOQlpCeldRdU1MUzdCMklPQkgyNm0wa0dOaXVTZUlQLU9PVkdfVUluSngwSGhUVUdJbzBlbXpLSXZIUkZCQnhoeFdwRm5wd0l6YkR5MUVvRC14TnBnWFk4bUF4NUZsaHFhNFJhMnlYSFhKMExUd01SXzd0c0IzUVFKQ09oSmdxRHBDaWNXTm4taG9KcDJRZy1QeF9EbEloaW9LUTVIcjNnZkVxS1ZlNWR2LTNN0gHAAUFVX3lxTE81eUc2bGwwNERtQjJZUVVCNThtWXlUc2RYcGNsODk3MWRMSDg1eXplWlZHYVRVT0t1ZW1YWTQxOWNhYjk0ZEdYb2w3SjlSZ0NpVlFlaXdTQklYSjdydUt0aXhaVENfOTlxd0JWa3lYQzJlVjNrM1RRQ1BUbEJmdDN6UExhOHFmeUFra3Ffci1wU0hkS2RuVzBJM3JhQWdPLU1yZUdNM0dWazFFcGZtZW9yVGk0RU5MZmNUdGVxWDRIZw?oc=5",
+      "fecha": "2026-12-20T18:10:53.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "En articulación del Fondo Milagro con la Alcaldía de Cali, inició paquete de 36 demoliciones",
+      "medio": "leanotas.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbzVaYmstaWRjZnJDVi15MkpvV1hlbEZ6ekpoeFdwSVhNd1FscXhPVEpjZTNXdldFNGlNbWxzaXlubV9jNXdhd3NFRmYtVXczNlFyaHNSVFh1eko2RjJ2cnhhS09LUEFzMHpLbDByYXp5bm85eUlYZ1U5VmtTWGNOdndRSUV0QWRENTQ5cl9DUUd3dUVWX013Yi1JZDB3bC1ZRWwzWWtuaHlWb040a2doR1FGYw?oc=5",
+      "fecha": "2026-12-20T17:12:55.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Cali completa cuatro meses sin morgue tras el terremoto: denuncian demoras ante traslados a Medicina Legal de Palmira",
+      "medio": "Diario El Pa&#237;s",
+      "url": "https://www.elpais.com.co/cali/cali-completa-cuatro-meses-sin-morgue-tras-el-terremoto-denuncian-demoras-ante-traslados-a-medicina-legal-de-palmira-2008.html",
+      "imagen": "http://www.bing.com/th?id=ONUT.MLlp0lDC2ph3mtx1PfzS7g&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-20T10:15:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "21 de diciembre: pereiranos convocan movilizaci&#243;n para exigir respuestas por el terremoto",
+      "medio": "Canal 1",
+      "url": "https://canal1.com.co/programas/noticentro-1/21-diciembre-pereiranos-convocan-movilizacion-exigir-respuestas-terremoto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.h3CSTA2JLbAi3dujhnJ5Og&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-20T10:11:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Derriban mediante implosi&#243;n simult&#225;nea los edificios Laureles y Ana Pilar, en el sur de Cali: ya son 33 estructuras demolidas tras el terremoto",
+      "medio": "El Tiempo on MSN",
+      "url": "https://www.msn.com/es-co/noticias/otras/derriban-mediante-implosi%C3%B3n-simult%C3%A1nea-los-edificios-laureles-y-ana-pilar-en-el-sur-de-cali-ya-son-33-estructuras-demolidas-tras-el-terremoto/ar-AA2jZ94q",
+      "imagen": "http://www.bing.com/th?id=ONUT.W56QyqcaCrUJIes_mkyQFw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-20T08:05:15.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
     {
       "titulo": "Cali derriba hoy dos edificios que quedaron en pie tras el terremoto: as&#237; fueron las implosiones",
       "medio": "Telemedell&#237;n",
@@ -601,6 +644,14 @@
       "fecha": "2026-12-16T19:09:00.000Z",
       "depto": "Risaralda",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Proyectos ante el Concejo de Cali buscan la reconstrucción",
+      "medio": "Diario Occidente",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVzhWbnhHQ0VaY2dEWjlEZFJUWkpVU1VNa3hhLU9NNS02ZDJJeVViRVg3dmpvQ1JhWTZFWUhraHhlR0RLMnZPLXVVa01uN1NkZVFCZ1ZDMWdRa2RRV1ZqbGpyU28yVE1LaWFBSzFKSmNqY2ktSmFKWHV4bEtVbHFzTHNXV043NnN5Zm12ZFRqc29YSGvSAZ4BQVVfeXFMTlR5RWN5TWtPcmcyWkhaOVpDUkZlbU5wQVk5cC1NT180WmU0TnVUclJSZFpsNEZYNDFjYUFONFlNNlF0TEVENHZKTW5JSVVrQzFaWWdvR3pza1U2YXNDNFVXQklONTVkZ09vaGFyOEZDOXR4LTNNVnFtZ0hJUUFLYlJhdmVmZTU0MS1YRXNZZ1M1eFp6ZTdhY3hDeFpjWXc?oc=5",
+      "fecha": "2026-12-16T19:01:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
     },
     {
       "titulo": "Cuatro meses después del terremoto, Cali avanza en la reconstrucción y la atención a las familias afectadas",
@@ -1647,56 +1698,6 @@
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\"",
       "sinFoto": true
-    },
-    {
-      "titulo": "A cuatro meses del sismo, Gobierno informó que completó giros por $343.515 millones para apoyar damnificados",
-      "medio": "IFM Noticias",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTm8yWVh2ZHFfejNMVXJDdjVWUTZ4TEMwTmZXakRwc0tWR0xyVGw4OVRkdEVqZVVLWUVQVVFJeUo3QUVVYkExSklQVUtGSTlaQXJ2UmhqRDM2eVFWSXJFNzItYmNoZWw3OEJQVWJfM1RNNlZXTWg2RnEtR0lXY0tfUnc3VjlEMGtleTV5ZGUtV1M2a0d4S2kwdTRZREJUMGFaR2QtMjhaSVlkQ2lNVE9VVEx6ekFSNklSZGRWLWZFY1F1QkRBUkhiQ0huU2hSLTYwbGlwZ09FY2tYdzdoUFE?oc=5",
-      "fecha": "2026-12-11T16:21:55.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "De La Espriella agradece a la Corte Constitucional por declarar exequibles cinco decretos por emergencia del terremoto",
-      "medio": "La FM",
-      "url": "https://www.lafm.com.co/politica/dela-espriella-destaca-aval-corte-constitucional-decretos-terremoto-419971",
-      "imagen": "http://www.bing.com/th?id=ONUT.i4zG1XyL8zq-CdLTCN_oFw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-11T16:15:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Avanza la reconstrucción con nueva convocatoria para adquisición de viviendas en construcción para hogares afectados por el terremoto",
-      "medio": "Minvivienda",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTmVPOXhhdURjMDJNRThlUk1tak53Mnd5aTJSSFJrWnVScHNzaU5qNzdiVXM4RXVqVFRHRERqX2t1bEtYNno5VFNFRFR0eHJrMGdfZzY0SGZBejVrUy1TcngzTDNpNXpFVDJ2UXFCZm1HSU9nYktZSTktVHFYMUNyakhuLUM3M1lVMGJTU1FfVzNJN01TbDF2cVFLYmxEVHJfZWNOVG80a0RsaDN1UGRheUZISGExQWNCVW5LaUlMR0ZRQUZ6NC13TXFIWDJXMnlIeEJOc2pqdTNzbnRQY08yYlF0Y3hFVmlGd1pJNTFXVFI2b21XRDhTY1dLbkZGTnV3RHVJTzlEc3ZfM2s?oc=5",
-      "fecha": "2026-12-11T16:04:14.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Terremoto en Colombia: cuatro meses despu&#233;s, habr&#237;a hasta 1.600 estructuras por demoler en Pereira y Cali",
-      "medio": "Radio Mitre",
-      "url": "https://radiomitre.cienradios.com/internacionales/terremoto-en-colombia-cuatro-meses-despues-habria-hasta-1600-estructuras-por-demoler-en-pereira-y-cali/",
-      "imagen": "http://www.bing.com/th?id=ONUT.2tb-8hnSpnQXrkWJIy9OJQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-11T15:59:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Fondo Milagro: prometió entregar 2.700 viviendas en 2026, pero solo reporta 33",
-      "medio": "CAMBIO Colombia",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbk5mMkQ2SlBfZkFZRnNRZ0pIU09QSmphbHYzakwxWDF3d3o4WHBBQl9zeGZoN2VTaW93eGZ6R0JNb1B5cXJkSWF2dTdjUUtySzRGYVNRZG9KbU1rbTNQRXJNMEZxWEt4RXJiRVBoeVlPMklFZkpKbkFCcjRQZFFMS04xNkFYeTc1UXVrcDQ3TUNHaFdZdU40bWhFOGFSbktmZzlXdkhieFFIS3phTE96Q3JlSXRDd2t1b1MyaEZTbktPUGRaUHBSZGhYTC1LRnJHVFFmbWo3UQ?oc=5",
-      "fecha": "2026-12-11T15:34:25.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "La reconstrucción tras el terremoto queda bajo la lupa: 401.000 millones en contratos y dudas sobre las viviendas entregadas",
-      "medio": "DDC",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNEhiRFJpOW5sT3VoSzgxZGxXa2dHLXBIREVPU0N4QWtDeFljeGVsMkVmN2hQM3hFdzJKMjA4M1ZuNVB1ZVJUZ3B0NmFYTzN1dVV2Z29BVkpobXZqMXhYQWJkU04wdmlCN0xCcHlCdlNsT0EzX3Z3U2VwQnVaMmI2SEh1OG1BY1B3eW9MS0E1S2dMcHdrVHlmcEd4elk0VXRQUE5zTGtWeFVxMG5LUVlFX1pFS2RiTXpWRWNPRkZvNU1kR1RWeV9BbUJhNTczV01vSFNLTnU3MkxWQnRaN0xXRXJoVWhNN20yVWVlRkNPWWxEWDNoNU1z?oc=5",
-      "fecha": "2026-12-11T15:29:04.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
     }
   ]
 }
