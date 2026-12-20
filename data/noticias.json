@@ -1,7 +1,43 @@
 {
-  "actualizado": "2026-12-20T03:36:44-05:00",
+  "actualizado": "2026-12-20T10:04:20-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Cali derriba hoy dos edificios que quedaron en pie tras el terremoto: as&#237; fueron las implosiones",
+      "medio": "Telemedell&#237;n",
+      "url": "https://telemedellin.tv/implosion-edificios-cali-afectados-por-terremoto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.HlyWz-7VVHnP2f2IghmRlQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-20T06:27:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "La ANT destina m&#225;s de $6.500 millones para recuperar viviendas y econom&#237;as de 800 familias tras el terremoto en Choc&#243;",
+      "medio": "El Tiempo on MSN",
+      "url": "https://www.msn.com/es-co/noticias/other/la-ant-destina-m%C3%A1s-de-6-500-millones-para-recuperar-viviendas-y-econom%C3%ADas-de-800-familias-tras-el-terremoto-en-choc%C3%B3/ar-AA2jYw76",
+      "imagen": "http://www.bing.com/th?id=ONUT.3BRR_4tBsk6SJWEIbTuhJw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-20T06:07:04.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "Ayudas para familias afectadas por terremoto en Choc&#243;",
+      "medio": "estrelladigital.com.co",
+      "url": "https://estrelladigital.com.co/nacional/ant-terremoto-choco-familias/",
+      "imagen": "http://www.bing.com/th?id=ONUT.mXhvDONQXBPLCBkNvsBiPQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-20T06:06:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "ANT destina $6.514 millones para recuperar viviendas de 800 familias afectadas por terremoto en Choc&#243;",
+      "medio": "Portafolio on MSN",
+      "url": "https://www.msn.com/es-co/noticias/otras/ant-destina-6514-millones-para-recuperar-viviendas-de-800-familias-afectadas-por-terremoto-en-choc%C3%B3/ar-AA2jYABN",
+      "imagen": "http://www.bing.com/th?id=ONUT.So4n_yBeOYsKwGAxPsHO7w&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-20T05:56:10.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
     {
       "titulo": "“Por cada cuatro pesos para la reconstrucción, tengo uno”: Luis Felipe Henao, gerente del Fondo Milagro responde por su gestión | El Colombiano",
       "medio": "El Colombiano",
@@ -9,6 +45,15 @@
       "fecha": "2026-12-20T05:38:04.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Cali abri&#243; convocatoria para entregar 21 viviendas a familias afectadas por el terremoto",
+      "medio": "KienyKe",
+      "url": "https://www.kienyke.com/regiones/cali-ofrece-21-viviendas-familias-afectadas-por-el-sismo",
+      "imagen": "http://www.bing.com/th?id=ONUT.PKnq9gXA9GYI0LSx7N_u4g&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-20T05:00:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "viviendas damnificados terremoto Colombia"
     },
     {
       "titulo": "Desde Boyacá enviaron 200 toneladas de acero para la reconstrucción de Chocó tras el terremoto",
@@ -598,6 +643,14 @@
       "fecha": "2026-12-16T17:34:18.000Z",
       "depto": "Valle del Cauca",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "El Estado le pone $20.000 millones a la fundación de Shakira para reconstruir escuelas del sismo",
+      "medio": "Pluralidad Z",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2xrV0Q0dXVlMjY4M3Vqb2ZISVB1UEtGMWoyQjdMeGtvOTNSSHJVX3lGaDh1QmQ1dy0wc2Y5alVVWjlaTmNDNVlsNzFVQXplanUzVTNaRTZTVm1yT0tGT3lNMmg0YVZsRmtDTGVaTF9xb3NCY3YwR09rU1lnUDBkOFZ6WjJCdmtzcmpQUi1BYzNrbFMzdGFyRzRqcFVsWWdCYUl5aERGZ095NDBDcEpMU0hpOU1ick5KNlFvTXRFNTdiWnpqalB1Qg?oc=5",
+      "fecha": "2026-12-16T16:16:05.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
     },
     {
       "titulo": "Risaralda se queda sin la gerente regional del Fondo Milagro: Ana María Cuartas se separó de su cargo",
@@ -1644,56 +1697,6 @@
       "fecha": "2026-12-11T15:29:04.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Corte Constitucional avala, pero condiciona, recursos para reconstruir zonas afectadas por terremoto",
-      "medio": "Blu Radio",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdlJwdDR6ZDk4WENiNVpGYWNMNnpZZTlrWEhXSGgwMk14NmFRMkV5Q3NVbkhRUTVzcmpGTUhiVmZCX1VnaGhCdzB0cEZObjlGNVZBdjRfYi1kdTVPcGdPdlJaMEkxUmQ1T2IwenlYOHdMU3A2a29QWXlwRVNjMzFCZTJxQlJZdUd6VU1XZ2VTbUludEt4NFhtN2FSalZNWHpfUHJnRjFjOXlRREp0SGlPWDdDWDRhdXVnd0x5MWFDaVZvVjhvV2JfWDBUR1E5ZW_SAdwBQVVfeXFMUElSR2hWTXFQUDZkdlNrMk5oRTE5Ti1NMU9EZnJ5c3lNdlRFOWJjbS1QdDJBMFNlMGNLOVZ1aFMtWldJZkZXZXU3WnJfMXRSMlh3TnRJYXhyZ3RFY2pBTEZWYVJ5bXExX0R2cnJ5RmJLdHoxdmdBWGhkRXozVXhJQXd2NlVMRThmMGswTGt5Z09fbHFONUhkcVo1aUNNeDFySnFzN29RQnFRUzVhbldGZ3RBTnFTTzRIdTdmR3llV3BJWnl5T3kzbzkwZDk0d0dNb1FBMkdGQUJ1T2dydA?oc=5",
-      "fecha": "2026-12-11T15:26:47.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Chocó reconstrucción",
-      "imagen": "http://www.bing.com/th?id=ONUT.sMwRfdYzegGEU-hRnm39pA&pid=News&w=640&h=360&c=7",
-      "urlDirecta": "https://www.bluradio.com/nacion/corte-constitucional-avala-pero-condiciona-recursos-para-reconstruir-zonas-afectadas-por-el-sismo-rg10"
-    },
-    {
-      "titulo": "111 colegios afectados por el sismo en Cali se recuperan con apoyo privado",
-      "medio": "CW+",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQjZDZkhWS2ZlSmlpQnZWWF9YY0NTTVJXc1lEWUxfcm51dHQ0LXZLQTBJOWNleDN6VzhxRzRVaW4za3Qzc2JaRXRqRFBKVlN1MWF1Nk1hY1pQYUNYYUV3bndnWGEtX0k5NHJ5QnF5cnd0Zk44aHo1VDk5LW4wOTZadndsU2FxMFJMZ2hwSzlXYjdLZw?oc=5",
-      "fecha": "2026-12-11T15:00:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Alcaldía, primera dama y empresas intervienen 111 colegios afectados por el sismo en Cali",
-      "medio": "CW+",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQjZDZkhWS2ZlSmlpQnZWWF9YY0NTTVJXc1lEWUxfcm51dHQ0LXZLQTBJOWNleDN6VzhxRzRVaW4za3Qzc2JaRXRqRFBKVlN1MWF1Nk1hY1pQYUNYYUV3bndnWGEtX0k5NHJ5QnF5cnd0Zk44aHo1VDk5LW4wOTZadndsU2FxMFJMZ2hwSzlXYjdLZw?oc=5",
-      "fecha": "2026-12-11T15:00:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "UNGRD giró $36.167 millones al Quindío por el sismo",
-      "medio": "Crónica del Quindio",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVlfRkoyckZkS3JjSzAwSm40NjMyZGRnRlFrcjMwVmo3Z3BEMlVHenBVYlZCYzRVeUF6LWlXV05mYkljVmdMRmlCSHR2eTRFa1hjUE91cHlXNk4wcXFGM3NCaWlSbGNRWER2Qlhkd1A2Z3k1Q3lxLVNkemdxRWVPVElxRUJTa1A2aDhIVXpOZDZwZGFsRHM0?oc=5",
-      "fecha": "2026-12-11T14:47:37.000Z",
-      "depto": "Quindío",
-      "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "Colombia completó los giros del apoyo económico a las familias damnificadas por el terremoto del 10 de agosto",
-      "medio": "Radio Mitre",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV2FZbjI1NFhxMFZ2ZnlvenBGRDB6djNhbVZITVdCYmZWRWM5a3Y2TzhZT3VsMnNUdC03Ujg1WkZCOGV3clIxdS1MYzIyU19uX0o4X3JTSkp2NS1GeTE5ZlhjSjZTVlF1TUstc005aEtkaDFsTk5rN2lJbkk4MTIyUEI4V0N5YzR3VS0ycnB6V1pPdDRUTWRZa2J4Z0s4a0p2NDlXT0ExNjhsaWlUM3ZHRXBrczNBUEdoSUxRN1htd0hBY0NhcGRhNUxXY2FZUUFzZXpNcVQzQXZmbEUwSGJEaVppREtKR09vMmJQM3FwUzhsdw?oc=5",
-      "fecha": "2026-12-11T14:36:03.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "Corte Constitucional pone límites a recursos para atender emergencia por sismo",
-      "medio": "La FM",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTUtpVUYwR1RiS2sxU1lhcnJTVUxMTE56emdOU0REMnVLcklNc0FIdEE5bFpManRaVDVPUzFkLUw2YjlLbjZHLWs4MUV0WVFQc0duMVJNeXdDektFTk80YjFwNmpEeWw1cWk2ZDhlRFRhS1ZJbmJ0QXFOLXNKNFEycmNmbGdyN29YTHdsNmlqVnE1Um9XenlVZm1HQUgtRERGOEtPeXVONHdFX2dBeGg4RVlIMWxlcGkzY1NwR3gxQWxpS3IwSk9idjNaRG5aeVJiR1RiNGV30gHWAUFVX3lxTE9MZGtZdzlKTlpTS29US1dDa1JoSmtoZUVMUU02bDZkUEpWX09mWFhjWGtBME9WMjFLbmxwdTVYeWdtbzJIclVZb2dSNUZ5Z3lGbVlIRlRMLWoxWlhSa0NCalhCYzRFc1NqVlAzcnQ5dlVVVjFmLUpIakdrejlGSXRSVExQTFJMNjhmR0NNNXlmejNReGhfVDRQYlJ6b096M1ZPQlFxdk1EcnFSeEsyWW5Zc3l3YjlsRk9FWnRZdkgybWdPemFNbTQwVWE1dnZpYWthX3V0OFE?oc=5",
-      "fecha": "2026-12-11T14:33:30.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
     }
   ]
 }
