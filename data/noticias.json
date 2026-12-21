@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-20T20:51:15-05:00",
+  "actualizado": "2026-12-21T03:28:23-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Terremoto en Colombia: la Unión Europea visitó Cali y relevó daños y necesidades de reconstrucción",
+      "medio": "Radio Mitre",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRDJJaGx0Y1dtZVhXMk9tMEZtNUQwb2FpanpqOTBJa0doeWtibFZLQzY2RmZVVGU5RFp2bTBHWENjRHBrZDgwb3JzTm5fVWxGMDFXNDdrVnRSSzlMTFlJcVRuUndYaHFwR3pWWjdsYjNQMkg1X2szTGZwVDhvOHd6Zi1mOGM4QzVaeTNnVkVISk94N1Fvc01IY3BUNUZuYWxlRXBPekVEQUJiZ2x2ZXJObnVkSnFUZXpjdlJNN0ZDcWQ4NVZNbW12Wi1rZ2RwOG9NNnFFZE56TmxWb3V6SjZQV1hB?oc=5",
+      "fecha": "2026-12-21T03:13:42.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Delegación de la Unión Europea visitó las zonas afectadas por el terremoto en Cali; busca fortalecer las ayudas",
+      "medio": "El País",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX1pWeDBBelZoaENHYzRVOWJEMlBINE9YX1Zud0w0NlJrWkl5Slh1U05CME9XRWkxTHdaWWd1NGNYUW83b1BGcmhWY1dOaVV1ZEVjbjVaUmU3ejZmYlBjWlQyZEo4bk5oWXFZVzNDMDJHTERoZ3ZvZ1Vqb2F5cUtLelZqTE84M1g2X2dyUzFpTVJJRjFyLS12QUxhbkVmbFBZbmRzSE1UYXlwV0lNU0czTWt2VllIcnNocU41cFBPckpibVBtRi1JVXZ6V0dOdlZxQlBLb1BLYTdJZ1M2UGhOMllvOFpSZ9IB6wFBVV95cUxQVDJLRzhYSDhXS2dlN1RwNmNzNW9pdE1XQ09QbUlUY05lNVRJeG95UVBTcHZTYUhmandWbGU5M3ZqaFRpbkdvMHphQ015THROYlAxcDdhNWNjTjBYUEZpVDhqVGI1bUdocUpyQ3M2X0hTRjQwODZsYmtRVUNOTGQ1YVZmWVdDc0RseHMzSkQ1elhOZXdqOEV4d18tOTUwTW1CV0VQNnpRTll6VHowb3pGNnUzRFNBTFZpbEdxMzZ1R1dwRmZLT0Y1cUZTVk9ZZ0I4RDlmRHg1R2dqeklsVUdtcEE5Rll4d0NvaDg0?oc=5",
+      "fecha": "2026-12-21T01:49:48.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
     {
       "titulo": "¿Por qué denunciaron a las “gerentes” del Fondo Milagro en Quindío y Risaralda? aquí les contamos",
       "medio": "Caracol Radio",
@@ -27,12 +43,30 @@
       "consulta": "terremoto Pereira reconstrucción"
     },
     {
+      "titulo": "Delegaci&#243;n de la Uni&#243;n Europea visit&#243; las zonas afectadas por el terremoto en Cali; busca fortalecer las ayudas",
+      "medio": "Diario El Pa&#237;s",
+      "url": "https://www.elpais.com.co/cali/delegacion-de-la-union-europea-visito-las-zonas-afectadas-por-el-terremoto-en-cali-busca-fortalecer-las-ayudas-2048.html",
+      "imagen": "https://www.elpais.com.co/resizer/v2/4XL7KEB5SNHOZON37MDWBQTCDA.jpeg?auth=7a3e7a8bb9365548fe93ce500258c4bce53970a68a7f2ae89f7ca652c160a422&smart=true&quality=75&width=1280&height=720",
+      "fecha": "2026-12-20T17:50:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
       "titulo": "En articulación del Fondo Milagro con la Alcaldía de Cali, inició paquete de 36 demoliciones",
       "medio": "leanotas.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbzVaYmstaWRjZnJDVi15MkpvV1hlbEZ6ekpoeFdwSVhNd1FscXhPVEpjZTNXdldFNGlNbWxzaXlubV9jNXdhd3NFRmYtVXczNlFyaHNSVFh1eko2RjJ2cnhhS09LUEFzMHpLbDByYXp5bm85eUlYZ1U5VmtTWGNOdndRSUV0QWRENTQ5cl9DUUd3dUVWX013Yi1JZDB3bC1ZRWwzWWtuaHlWb040a2doR1FGYw?oc=5",
       "fecha": "2026-12-20T17:12:55.000Z",
       "depto": "Valle del Cauca",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Terremoto en Colombia: la Uni&#243;n Europea visit&#243; Cali y relev&#243; da&#241;os y necesidades de reconstrucci&#243;n",
+      "medio": "Radio Mitre",
+      "url": "https://radiomitre.cienradios.com/internacionales/terremoto-en-colombia-la-union-europea-visito-cali-y-relevo-danos-y-necesidades-de-reconstruccion/",
+      "imagen": "http://www.bing.com/th?id=ONUT.G-th-SRa3Te-YtcC8WaHkQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-20T16:00:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "Video | As&#237; fue la implosi&#243;n de dos edificios afectados por el terremoto, en Cali",
@@ -545,6 +579,14 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMzFfQnZJRTg0Zk5mcDZRTkMtSFZrWHY1SEI5RUx2ZGdLZmsycGp3emdTSGQ1QUstMFdoWEpBY2FObzAtQkVQZTZPQUNEQ0pkWjJTcmZxUmp6aTBxR2xIblktTHZKRGxQUUtNejllOEplR21rNFZDQzVKWi1lQTN0em40LXFfN3RnZlJEeFM5bV9mcjBMQXM4UldMZVpWc3lUdnRpNXJucDNDemtQNVByWndIaEtkb0ZtVnU2cE9YbXVTSXN1REI3b3BR0gHPAUFVX3lxTE8tYlZvamY0LXplQUN6ek1SNWdORHdzSHhIcmlQZ3YxaVpBRUsxNUNka0xDUmoyXzJfcnNYRVFOQWhVX1ByZ0tySnh0dVAwcEU0OTFlZGhpUExzV2NQQy15N1BubkdFeE5OU0JaVFlXUEExUUhVaUw2d3JvMlR5V0xIalgzSzQ3VjJrNE1ibFE2ZHVlUE5MUm41WXZLNGtFN1NpcVg5akZMc19XdFhJTnJKZkpaOEstaGpiLS1KNkNRdGJPVE11eGNOYzRub2lsZw?oc=5",
       "fecha": "2026-12-17T19:45:48.000Z",
       "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Reconstrucción de Cali avanza a dos meses del terremoto",
+      "medio": "Diario Occidente",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2lwaEFkMGcwMEotV3ZJOF9ES2tJLTBwOXhpZDRoYlY5eWYwQTJhX1djQWY4R1k3NUl4ZjBnNEk1R0sxcDBkTjdkNjN5eVVpSFRPalBrd1NDb3VrZjJFTHIwRkFUOHBVTU5hR3dzSEYyeElseWszSzkwYkpBR1lmNWxfdTBXd29JUFkxa9IBlwFBVV95cUxOS3I3QzNGU3c4d3c1RFBxeGo3UjU5OVktRXJoYkxiaWVDUkMzVlFKZjRuTXFWa1d2SjJ3aHpwdzM3VnlRalM5UkttQnBlNmZqUE1Ja2dqOG9JbGhHSV9JQlphME9vQ2FiM0pOZHQzMEVjNnJ1ek1lcENlRkhaSkl2UjN1aGx0SGhNR0YyNlVmWTczb0dyYl8w?oc=5",
+      "fecha": "2026-12-17T17:28:00.000Z",
+      "depto": "Valle del Cauca",
       "consulta": "reconstrucción terremoto Colombia"
     },
     {
@@ -1660,48 +1702,6 @@
       "fecha": "2026-12-11T20:33:00.000Z",
       "depto": "Nacional",
       "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "Cuatro meses después del terremoto, los negocios siguen reconstruyendo a pulso",
-      "medio": "El Espectador",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQ21zeG00Q1RhVnBrbVRPWGQ2anRLOXcyTWRWNldHaDVyZGhTWEhwWU9qM1JxTUZNQ3R0Z1VwczVYcU5oRDFaZEdDSlc1TUpmMFNOeV9TQ1RXVjhUYUZZNXk3ZURCNzBvMGNPR2ZaeXIwdnlGZDBYb2hEM1NORTZOYVVuQ04wTVlJUzdwVFFqakhKU3p4SlpVbUhqT2ZLSTZheHc3bEE2bkp0Mk5ncE5qemxIV0U3TUNQVzlDcWlDdjZKQ1NwcnByYTY1Y2NhS3hueWlWaWFmc9IB1wFBVV95cUxOQ21zeG00Q1RhVnBrbVRPWGQ2anRLOXcyTWRWNldHaDVyZGhTWEhwWU9qM1JxTUZNQ3R0Z1VwczVYcU5oRDFaZEdDSlc1TUpmMFNOeV9TQ1RXVjhUYUZZNXk3ZURCNzBvMGNPR2ZaeXIwdnlGZDBYb2hEM1NORTZOYVVuQ04wTVlJUzdwVFFqakhKU3p4SlpVbUhqT2ZLSTZheHc3bEE2bkp0Mk5ncE5qemxIV0U3TUNQVzlDcWlDdjZKQ1NwcnByYTY1Y2NhS3hueWlWaWFmcw?oc=5",
-      "fecha": "2026-12-11T20:28:13.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "Cali demolerá 60 edificaciones afectadas por el terremoto: 36 ya tienen aprobación y avanzan las evaluaciones",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPazdreEdwLXFBZ3JMa1VUR3ZfaG8zOW1IZDNEMkpzOUJZcU1xSjdJaE9PM3l4aW1fLXJmT3dOd3NtQ1RBelRvaWhVLXFCN0Uxd2stNWJJMkpmVWFTcG5Db2ZWZGdUWGZ0LUdiRnkzbk5DcXRWX3RkVGNOM2x3U1NRMkVB0gGMAUFVX3lxTFBHTWkycU1RT0FrUkpYZ0hhNnpCWm9qQ1lSUllrdkV6TzZMNGR0dVo0d1FmUVVKWEZndUlsQTJNMjlJdXZIZWxYZkN6NGNTZzhzUFExQlZwMTR4V256bUJjR29fejBvZkJ6c05tcmdLVFFYY19xN1RteXRldzBzR0I4a0drdHFrMUdWMGkz?oc=5",
-      "fecha": "2026-12-11T20:18:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Avianca TECHO y ABACO construiran 15 viviendas tras terremoto",
-      "medio": "areacucuta.com",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbGxGTnFmS2hnN2toTG1BN0dLZXJIYTRNQ3EzM0tHNkJ6azA5VjdVVGh0QTRaUHk1NkRRQ08yV1F5eVF4cHMwM3Bmc09YX0R0cXZwQ2Zic2drSzNYTG4xdnpXby1tSUJsM0hwdTZrYjdoQkEzbmQydXZiRGlzdlJwNzJ4ejJ4NFFILXVWSUl2RDhWR0RuVkUza0tKTngyb2RJLXg4eUo4Wko3NGU5UUlJcFE5eDNhTTZkOHNjbXRtU3gwVFU3NU1NRFdHWGNxaVlKMVMyenUwTkdiV1A0NnVEbmc2T2ZoUU9oUFNKbnFRTDZEdDQ0X012a3l4TEpwSGxaQXc?oc=5",
-      "fecha": "2026-12-11T20:07:42.000Z",
-      "depto": "Nacional",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "UNGRD completa transferencia de $343.515 millones para damnificados por el sismo del 10 de agosto: recursos llegaron a Cali",
-      "medio": "El País",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMGNZUll1T0x6R3o2R3NqSlNaQ182dnZqWnY0dy1VdW1yS2VtSWVsM2YzNzRaaHFQQXVGdXBiUkU3dkgxSi1IN3l4dFlMNVY3cnJXUlFQeVpFbkF0UjFseEt0aGJIT2x4RUV6dXU5NTdXUFJsZklXeUh2a0Zyd2VIOXdTZVZnRE5IVTJCZWxJZlhHUUVZTGUzVTJ0LVJfWkZOajFlcjNldFN5Z2g1ZVBKMGtXb1VGdndNRHB4ZkVTY3JpdC1HT2Z6VE5FU193bi1SdmdhaVczdUx0VjJKWU9ickZ6SVRLWFBNa2NSQUd5MTdHbi1TeXVBWtIB_gFBVV95cUxPcGYtV2V3UWs0bUhKZ1BUcEcyN1hSRkl1Y3NZclVBY1JMUW5aMWlGWFRqbGd1eExNVWNKalJGQ0lUOXVlV2k1Nmt0azk4TVBIU0NQak5RZ1ZlVW1kRVMyLU5GSlM0ZjNLZjFMeWFicm1FNW9jWlVXU0lETDhvSG0wZTBOcUFEZ3lyM0JRb0lfYTZNd1F5Sjh0NEtOMXhfVFZvV0J3aXdoRHEzSW5yNTQzOEM3REtTY3pZdk4yeXhCM1FqUkw5dTJpRC1mazd0MVEzMjRWMXpiRi1sU1BTNlEyQ3dmX3JQUHZPQnktUmVIX0hXZjRRVHcwTTU0RG5Pdw?oc=5",
-      "fecha": "2026-12-11T19:33:09.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "damnificados terremoto UNGRD",
-      "imagen": "http://www.bing.com/th?id=ONUT.Bvp-0knm_zLToIYnQ2rIDA&pid=News&w=640&h=360&c=7",
-      "urlDirecta": "https://www.elpais.com.co/colombia/ungrd-completa-transferencia-de-343515-millones-para-damnificados-por-el-sismo-del-10-de-agosto-recursos-llegaron-a-cali-1109.html"
-    },
-    {
-      "titulo": "“¿Qué es el Fondo Milagro?”: voces de las víctimas del terremoto tras 4 meses",
-      "medio": "La Silla Vacía",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaF9yMHo0R2h0X2NoT1VmYm9fb3ZoaFJpS0pUUEdGQjdKbEtWdzBTNEV1Q0tMWXQ2aEttVm8wMGtjZEFHSndBM0k4ZXpuRUVYTmE1LXZaZXFmZE1QWlNvdldsVUpTTm93d2NaVThyUDNlM1lVQzd5eGJWMTdkXzJGWWdWN0dNbmh6cFVid21rNjIweHdMZzRpRXJ4bTUxMEtHSF80WGNIZ1JHenhpT056a2FKOVloYkZo?oc=5",
-      "fecha": "2026-12-11T19:22:54.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
     }
   ]
 }
