@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-20T17:42:41-05:00",
+  "actualizado": "2026-12-20T20:51:15-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "¿Por qué denunciaron a las “gerentes” del Fondo Milagro en Quindío y Risaralda? aquí les contamos",
+      "medio": "Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSzVZa0tBQ0szN3FZZ3JOc0h4RGhTXzhXN2ZnWVI0QkVNQ0V0c2QzVjZxVlhXYWFYZkctdlNGWG5aVkpKeHdXTDljWGZtX3VOUHNLN0RmZXFFWXlUdmNoeUttUFhXN0l3cGs3cEpQWUZEb3VsYzFXdXJfZTcxSlMzZmdhUjduVS1VMnB2M1dBRGFNaEgxSlgyRmYxcnRvUjJLcmcyRmthZ1owWUV0SW5EMi0tWG1JZWp6d0lDVUYzRVJMdWd3STdr0gHbAUFVX3lxTFBvaWotZzQ2UXI5Y0lIUnZOZjBtVkd5YlFCTWsySjlfaE5vTmRlbERjUDYyN3hQNS1xV2xHck8zWlFFd3E1ZUtHWWRnR0FHdFBiZEExWV9UenJqTlpEMXFlTWdMTWpoOFBBcjR2MzUwcE41dVIyUDlsWmV0MTRRbEJCcjdEXzU0bGFrRnpJOW82RVhMckRDRkVmdGtlZFVCMjUxdUM2T2o2X2JmazduV1czNUgwQnd0LTYyZW5DcEEtSW9EVmR4d3pkbEtFbVVFRTJ5aGtMUV9qU3QwVQ?oc=5",
+      "fecha": "2026-12-20T22:49:20.000Z",
+      "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
+    },
     {
       "titulo": "El alcalde Jorge Eduardo Rojas explicó en #ConversacionesConElDirector que la gestión del Fondo Milagro en la ciudad se realiza de manera articulada entre la Alcaldía, Infimanizales, Camacol y la Cámara de Comercio.\n\nLa decisión busca ahorrar recursos que, en lugar de destinarse a un gerente regional, podrán invertirse en el municipio.\n\nVea la entrevista completa en nuestro canal www.youtube.com/@lapatriamanizales",
       "medio": "Facebook",
@@ -60,6 +68,24 @@
       "fecha": "2026-12-20T10:11:00.000Z",
       "depto": "Risaralda",
       "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "&#191;Por qu&#233; denunciaron a las “gerentes” del Fondo Milagro en Quind&#237;o y Risaralda? aqu&#237; les contamos",
+      "medio": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/20/por-que-denunciaron-a-las-gerentes-del-fondo-milagro-en-quindio-y-risaralda-aqui-les-contamos/",
+      "imagen": "http://www.bing.com/th?id=ONUT.iorP2qEU98w_wmu-rIfUvg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-20T09:49:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Cali implosion&#243; los edificios Laureles y Ana Pilar, que el terremoto del 10 de agosto da&#241;&#243;",
+      "medio": "minuto60",
+      "url": "https://www.minuto60.com/colombia/terremoto-cali-alcaldia-implosiono-edificios-laureles-ana-pilar/21339",
+      "imagen": "http://www.bing.com/th?id=ONUT.0eb5whibLD-PiLgoh52Inw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-20T08:57:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "Derriban mediante implosi&#243;n simult&#225;nea los edificios Laureles y Ana Pilar, en el sur de Cali: ya son 33 estructuras demolidas tras el terremoto",
@@ -1676,30 +1702,6 @@
       "fecha": "2026-12-11T19:22:54.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Reconstrucción del aeropuerto Matecaña de Pereira alcanza 55 % de avance y culminará en febrero de 2027",
-      "medio": "El Tiempo",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQW9iSnN0TlNwXzV0RmM3Y2J6OEg5a3lYcExFekFYT2ZSaXp1VnF1ejZYeFVLZzBsSEFZQnpuSUFHLWpnZk53ZWpEQ1VrMHBKVDNUWEdOZGlUSndVLVI5dnNfVjluZTlXY3F3SW54ZUh1MkpkMzNFRjRnVFM5UjNNX2ZWUldQdWI3cWlqNXI2OWdCME5Wejh6UjQxUE1VWjZXM1pELXh3RjE4RVBjR2lFU1Q4Qmp1M0ZTdVhDVUo3eGNraUV3Q3ktV0xBd003Ylg5Tm82WmotdGVPclpQV0RrMdIB5gFBVV95cUxPZ2VxZFdYekt1VEM4QURqNjhQZUZXSnh2V0pwQUVoaUx6alpDNUhZS2xwQlBIRkNTQXBPcGl5ZTdhSlY0emQ4LUxLc0ZiVHd0bFFjX3NqTEYtdDRNam51MEVlSWJMRVBjM24ycEZsWDZLQkh6QTV3Rk5OQkNFZXBxeUNwNHk5SjJkOEdYNkhkRF9DUXJyZW9vRUd0RG1zUHdGN1ZIQkVnY1VicnF5RnZDcHRrMGRSY2Mwb0g0aUpPalZKRS1WcWNwcE8xUF9DOTJTc0JaZ1BDakdOekRmSV9kanBza2dLdw?oc=5",
-      "fecha": "2026-12-11T19:12:28.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Primera dama entrega viviendas a más de 20 damnificados por el terremoto en Chocó",
-      "medio": "Ke se dice",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWNFU3pUaUxxaVg3TVRmQ0lKQUdTeHNuUl9BbGUwX1JVVVNIRF9URVhPYmNWYXRGMlhVVWE2YzdLdjFOaS1CMmMtM2xmSFNYX1V5UVFNRlBTTTNHTzlkTGN4OHZMWnFrVjJQLW1rU0U0NGRlQlVjLWVLNUVBUzZXeFljdHZwUEpBa0dTZldQOC1ZWU1CQVFmaUlKQ1JQYzAzS2VQRk5xZ0RVeUhWNVNXcTdwSVNvWG8?oc=5",
-      "fecha": "2026-12-11T17:20:55.000Z",
-      "depto": "Chocó",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "El anuncio lo realizó Jaime Andrés Beltrán, ministro de Vivienda, junto con Luis Felipe Henao, gerente del Fondo Milagro, en Manizales, ciudad en la que citaron a los alcaldes y gobernadores de las zonas afectadas por el terremoto del pasado 10 de agosto para firmar un acuerdo. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "medio": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbmVIdFhhdUFvb2NMbHE0SFM1a29yNHhEX2U1am1fZ0UtdVNfNXU4emFBcFhoazMxdTBYV3BOaGx5M041ZVhRZ1ZJd3dzeXhiaVRRd0UzNHRST3VvRGJzbk50YWpSTzdzeENnUExubV80N2Voal9aY3dBTDl6QkxmR3o2UmxFandZTXMyR3dZWjYyWXdWMnktLUlWMmdWS1VUT1FFUXREdExUOUJPT0VNdGQ2aTFsdEhkQ25Za3hVN3JRZ2ZoQlI2aDVlcFE2RmV3eVRMeks1RjVVcHdDRVRNUnFkM3ZBZ2lIa0JNakZDd0hsSDNQbWc?oc=5",
-      "fecha": "2026-12-11T17:16:04.000Z",
-      "depto": "Caldas",
-      "consulta": "viviendas damnificados terremoto Colombia"
     }
   ]
 }
