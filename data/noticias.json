@@ -1,7 +1,39 @@
 {
-  "actualizado": "2026-12-22T10:13:51-05:00",
+  "actualizado": "2026-12-22T15:58:36-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Un carro sepultado en Pereira refleja las secuelas del terremoto",
+      "medio": "El Pereirano",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ09TSWF0dzZhOUI3bFQydHVxa3NuckJIOGtjTmZUX0ppYnpfeEpjZVR6U252T3F3NExUWk1xXzBzcjdYckUtbEduR3dfQVNoNGlkT2g1ZkFHcmw0Vm5oMkRkU19oWTZ6ejlCRkpLcEVSdktBRWh3SHprU1BEUVdFZWx5cnRYQTlGSVRFMF9lc2RIWWJuZXR4cnFqU05Ydw?oc=5",
+      "fecha": "2026-12-22T18:29:28.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Inician reconstrucción de la Institución Educativa Carlos Holguín Mallarino, afectado por el terremoto en Cali",
+      "medio": "El País",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZGNVQTc2OVBMU2h5d3liR29fdF94ZDYtaTdzQ3JoRU9PUjBkZW9NVmFQdXlCeWYxR1FhbS1qTlFzYUtLVmVsVUNLbWVJUjdUTk1IdjczRkxWQk4tek44UHlvSllSOUVJUU1xUjNkSEFPeU9iMkZzUi1lcUZVYUlITVFfQTcwQ2h4TUZiUjZjWDYyMzRxS0R6OVNvTEFtTEFRRWZGZG9VOGh5RlpoVFJqWXpudmEzMkVkNFpoLUdXTkhQd3ZpcnBublJtR3JlREhfMC05TVZ5eU9zR0tBTTBrdkZpU1HSAeoBQVVfeXFMTlk4VE53MjA1bUtlQmpZcF9pZnN6b3R2Q09oazdCSHFFRFJGb2MzSWZWQ3NuRjgtcGt1S05xOUJuYzdweGpJaEpVclJpdDlFU21jT1NzZ3JmU3JPZGpjajlFcFBXWEdMT0hGUlYxdi1Qcy1xM21zLXNNWVBZN1RVT0pDTUU1UEUwcTk1cHBXZE54c0FKeG9TU3Rtb3lUNURnNV9fLW5rSldiUUdvU0hSSUJOdzZvWDZOWU1BWEJwVVItN0szc0VOYzROUk16dVY0WTB0LWVWNDVQRE1yeWNSaDZiUnd0eWRjR0F3?oc=5",
+      "fecha": "2026-12-22T16:43:41.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Empiezan a recuperar un colegio del oriente de Cali tras el terremoto",
+      "medio": "CW+",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc3h6dklRYW51bkp4a3BmbEo5OHVpWUlDdy1lV25vT3h6VER0R0N2QVZBWXhnNzFWeXFNZlpUc0Y0czdLNFVJQlctS1V1NWxjTlhCZVpRM0dhblctOHRjWnhoWG1OTW9uZ1Y4LXl0RlRLLWszWDZXM2Vma0JNelpURzhyak51ekVPLXRwcVRlaC1DdVk?oc=5",
+      "fecha": "2026-12-22T16:30:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Una alianza entre Cali y Bogotá busca cambiar el panorama tras el terremoto: ¿qué harán?",
+      "medio": "Revista Semana",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWkVUbU40Z3Bzam9JYTJwM3VqRWFoQ0VqWnVKRGUxWV9MZTcxbjJzUlI4THdZVTZ1S3hNRzY2alRhdmUwRjV6ZF9YLUgxeVhONkQ5QTJSRlcwOHh0MFZQVkVXX1FDN2ZOa2xCVENDZ1Y4Rzh5cU9QZU5jcjZZSXNTZlJKQ3NsOGMxZjd1bHljVHZ2LVlwbTNrQ09Xdm1pX1FIMmZTbFZqZTRDVV9WSmNPdU11aFRjdlFjQTItTlk2ZUZ1SVMwanVGd3lSZU4?oc=5",
+      "fecha": "2026-12-22T15:35:25.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
     {
       "titulo": "¡Bogotá le echa una mano a Cali! Firman convenio para la reconstrucción tras el terremoto",
       "medio": "Minuto30",
@@ -17,6 +49,42 @@
       "fecha": "2026-12-22T13:09:20.000Z",
       "depto": "Risaralda",
       "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Terremoto en Colombia: damnificados de Pereira reclamaron respuestas con un gran S.O.S.",
+      "medio": "Radio Mitre",
+      "url": "https://radiomitre.cienradios.com/internacionales/terremoto-en-colombia-damnificados-de-pereira-reclamaron-respuestas-con-un-gran-sos/",
+      "imagen": "https://radiomitre.cienradios.com/resizer/v2/SDJ3E55UTBFE5DTDD4MV63Z3AI.jpg?smart=true&auth=ea326759d59601c665554ebd8267a80d1fc32521a32f38d0bd27801182c29fcd&width=1200&height=630",
+      "fecha": "2026-12-22T11:12:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Inician reconstrucci&#243;n de la Instituci&#243;n Educativa Carlos Holgu&#237;n Mallarino, afectado por el terremoto en Cali",
+      "medio": "Diario El Pa&#237;s",
+      "url": "https://www.elpais.com.co/cali/inician-reconstruccion-de-la-institucion-educativa-carlos-holguin-mallarino-afectado-por-el-terremoto-en-cali-2241.html",
+      "imagen": "http://www.bing.com/th?id=ONUT.1NP4Q-Ov-e3E9tbvzZ31OQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-22T08:44:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Reconstrucci&#243;n de colegios en Cali: 100 sedes ya est&#225;n listas para intervenir o en obra",
+      "medio": "cwmas",
+      "url": "https://cwmas.com.co/suroccidente/cali/2026/12/22/reconstruccion-colegios-cali-el-retiro/",
+      "imagen": "http://www.bing.com/th?id=ONUT.jYh8cd8cqEE3K8JDwU0drg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-22T08:30:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Una alianza entre Cali y Bogot&#225; busca cambiar el panorama tras el terremoto: &#191;qu&#233; har&#225;n?",
+      "medio": "Semana",
+      "url": "https://www.semana.com/nacion/articulo/una-alianza-entre-cali-y-bogota-busca-cambiar-el-panorama-tras-el-terremoto-que-haran/202632/",
+      "imagen": "http://www.bing.com/th?id=ONUT.D6GrvayGnTlRI7G_HLo9iQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-22T07:28:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "Reconstrucci&#243;n de Pereira avanza con inversi&#243;n de $5.167 millones para vivienda prioritaria y nuevas convocatorias",
@@ -35,6 +103,15 @@
       "fecha": "2026-12-22T05:11:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Gobierno destina $5.167 millones a viviendas para damnificados del terremoto en Pereira",
+      "medio": "ABC Econom&#237;a",
+      "url": "https://abceconomia.co/2026/12/22/viviendas-damnificadas-terremoto-pereira/",
+      "imagen": "http://www.bing.com/th?id=ONUT.LdE3vRkPke4aelHEBGYCcw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-22T03:49:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
     },
     {
       "titulo": "Reconstrucción de Cali: Bogotá brindará apoyo técnico para recuperar viviendas tras terremoto",
@@ -569,6 +646,15 @@
       "fecha": "2026-12-19T13:00:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Minvivienda pone la primera piedra de macroproyecto de vivienda de inter&#233;s social para la reconstrucci&#243;n de Pereira",
+      "medio": "Minvivienda",
+      "url": "https://www.minvivienda.gov.co/sala-de-prensa/minvivienda-pone-la-primera-piedra-de-macroproyecto-de-vivienda-de-interes-social-para-la-reconstruccion-de-pereira",
+      "imagen": "http://www.bing.com/th?id=ONUT.pbSWvNEz9msWTX02_Kbjnw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-19T12:49:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
     },
     {
       "titulo": "“La ciudad se levantó en tiempo récord”: alcalde de Manizales entrega balance de la reconstrucción tras el terremoto",
@@ -1616,91 +1702,6 @@
       "fecha": "2026-12-14T22:51:00.000Z",
       "depto": "Risaralda",
       "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Ángela Benedetti criticó “shows” en capturas de De La Espriella y creación del Fondo Milagro",
-      "medio": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ3hocUlfY3hUNHB5U0V5Qy1TVHVZc3NkWlhHYkctNllYN1ZzbENKSWtjbGptV3VmclZncjVIODhCNHVQN2s1TlljWndfVUY5V0gwZkp4NVdkakd6T0VteDhGM1ZBNjB3ODVOX2RkWmJkUHJjOHo4TDBQYjVhb1RiT2pObGhKRjI4SDcwWlBsX2VPTXJXeUlVcXM0UTQydFBVck90NlFVZmt1Y2NlZ1V3ZE9NbGlxREFfMFdkV01NYXlpRU3SAdcBQVVfeXFMUEktUERJcGMzOFdHV0xINFFyVEd4NU5CWE9VM0NfU3NCWVBaenhRNGZPYXNiRDFhOW0ydHllZDNyTExDNU1mT3pBejRodDN2SjhJZVVyNUZBZ3dJajhydU5EOGZhSjV4eWJBb1l0b3VxbTZKZ0ZheVlMaHRZSWFKeXh3UDVlSlBBSE5FWld3YVNLZTAwclJObGd6cHJhQ01MVm1mY3lUSFB0VGtQT2QyWXhSRjdwLUY2N1I4ZDY2aDdJTWtKd3FIOFFRMVlrbEMyOEctdlk3Uk0?oc=5",
-      "fecha": "2026-12-14T22:33:59.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "10.983 familias buscan casa nueva tras el terremoto del 10 de agosto: arranca la revisi&#243;n de sus subsidios",
-      "medio": "Minuto30",
-      "url": "https://www.minuto30.com/subsidios-de-vivienda-damnificados-terremoto-10983-familias/464388/",
-      "imagen": "https://www.minuto30.com/uploads/7-minvivienda-v2-54bec1.webp",
-      "fecha": "2026-12-14T21:46:00.000Z",
-      "depto": "Nacional",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Reconstruir sin la gente: el terremoto de Cali y otras ciudades y el incumplimiento sistemático del mandato constitucional de participación ciudadana",
-      "medio": "Corporación Latinoamericana Sur",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMFI2YVZ6UGFibDVReVI2TV9uSWo0dUhiMjhCTkJpTWl2WHBlcHZ6RXNGR0I3OGF1M2V0OXViVFFfTE04VDBrX3lHbDhyWlFwbHEwNXRsaEpraTVPVUZNeVZHa1liT0xEcXQzdU9QR05tTnpybmkycERQQXBQbjdOOGpIdEdPQU1ZeC1kQll0RnlkY3k3Mk9YSVBGWkwwQk5ZenJHOHZiV3F3NW14QURNXzNWeU1sLU9neElSRnBhVGVhZkRZYy1KOGt4NTUwT0t4NVVoRy1WM25VeGw2QlcyUzlpdDBDdlZIMkJKdXVVWDJxS0Zxa0hURHljcHB6RldjR3c?oc=5",
-      "fecha": "2026-12-14T21:00:45.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Del terremoto natural a la catástrofe institucional: cuatro meses de promesas incumplidas y ruta de movilización social",
-      "medio": "Corporación Latinoamericana Sur",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMUxlbEkwbmU4STE3ZWUzSUxtbkxzWURtbzhjNDBXZW9nbmhjMVhvMWRPVl9lOUxzdEdIVUNRd0JTVnNYam5QbGJ4TmtFNkswRVoxNGU2MGl3cG9NdEd4OHk3a3VJV190TW9qRmlhR3JadU1yRlZkMWN0V0dzaEtHYTZadlk2VldYbFV6Q1FCeHZZcVNGd3dPRjFHV3Jqa0p3SjU2R3VGanhhQnNQVkxHU3VzTGQtMGk1R211c2IydGRtQUJ5SHJNM0owNFlVT25YLXRyQmRqU0lfQQ?oc=5",
-      "fecha": "2026-12-14T20:40:56.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "CLAMOR DE LOS DAMNIFICADOS DEL TERREMOTO",
-      "medio": "Diario del Sur",
-      "url": "https://www.diariodelsur.com.co/noticias/clamor-de-los-damnificados-del-terremoto",
-      "imagen": "http://www.bing.com/th?id=ONUT.m_dprlPxYkRYeexJDF4-bQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-14T17:27:00.000Z",
-      "depto": "Nacional",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Así se mueve esta universidad manizaleña por la reconstrucción en el Eje Cafetero, Chocó y Valle",
-      "medio": "La Patria",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQXloOWxoQ3NlU3o2MEZRcmw1YURsQ0VwVmg2Y0d6dXVhQ2hXTHI3ZDNFT1B0Z0g4bndWQkhERjM4ZXJzeFJ4SDQ1R3BRdm9YaUxLUGFEcnlXQmh5bjMtUTBOaDNHX3FwdncxLU9lWGd5aDJjN1oxa2RVX2RPZTVYZU51SVBGd3RJZjBiUGl4c3lHZTdVMmJYWmlOTzVEUTZYdzVkWnBpRjlYYUNkU3U0cTI2ajdEbzQ3cjIzOS1QV2IxZw?oc=5",
-      "fecha": "2026-12-14T17:09:37.000Z",
-      "depto": "Chocó",
-      "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "Juvinao denuncia que gesti&#243;n del Fondo Milagro en Pereira es casi que inexistente y esto le respondi&#243; el gerente Henao",
-      "medio": "El Colombiano on MSN",
-      "url": "https://www.msn.com/es-co/noticias/otras/juvinao-denuncia-que-gesti%C3%B3n-del-fondo-milagro-en-pereira-es-casi-que-inexistente-y-esto-le-respondi%C3%B3-el-gerente-henao/ar-AA2jy4Nu",
-      "imagen": "http://www.bing.com/th?id=ONUT.KERxK2Cy2ksk06HPFONkrA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-14T16:48:17.000Z",
-      "depto": "Risaralda",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Audiencia en Quibd&#243;: afectados por el sismo del 10 de agosto exigen reapertura del registro, ayudas y reconstrucci&#243;n real",
-      "medio": "Choc&#243;7d&#237;as.com",
-      "url": "https://choco7dias.com/audiencia-en-quibdo-afectados-por-el-sismo-del-10-de-agosto-exigen-reapertura-del-registro-ayudas-y-reconstruccion-real/",
-      "imagen": "http://www.bing.com/th?id=ONUT.26V30aUVQkNx0VofaZKnqg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-14T16:00:00.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "212 empresas afectadas por el terremoto recibir&#225;n consultor&#237;a gratuita",
-      "medio": "El Espectador on MSN",
-      "url": "https://www.msn.com/es-co/noticias/nacional/212-empresas-afectadas-por-el-terremoto-recibir%C3%A1n-consultor%C3%ADa-gratuita/ar-AA2jy84Y",
-      "imagen": "http://www.bing.com/th?id=ONUT.FMeqVM_gbDnZ09QC4vfD0w&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-14T12:14:02.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "Cobros indebidos y giros sin reclamar encienden las alarmas en el Eje Cafetero: ¿cómo se están entregando las ayudas a los damnificados del terremoto?",
-      "medio": "El Tiempo",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOX1pfSHlVMmNKY0dHNWRldDBjRVdoYlNMVU9sdll0dnVrMzNEMXJjclZ6Uk5EWUtDM2pOLWZ0U0huRGZNMGIwVjJCTVFZclVxeEM1emZRSVROdmdzVm5FUWs1UHpMRnFrYTBzbGlxdXVMRGpZMFdPM0FjMXZrZTN3Wk5CTjFJSWFOYTllSjhaS2VRaUxVUm01Si1QbUQ4Qk1ZZDQyMkdnV21EbkNvNnVxdmNRQkxDX2RLMmg2THJnSF9sdlBBQ3ZMcjRpMGlvSlpDYzcxWDY0R3FmdkN1Rk01OVM5Y3dtOEdIc3ctNGxnbDBFaU9xV1VWNHNrTEhmajQ1amJPUG1QeEx0bVdEV2R3Q2tXTVpLX1FTRzRGTTd4b25acDMwMnJhR0lid3HSAbICQVVfeXFMTXd4NTZPeDZ0Mk91ZmJWa194LXRJd1dTT0dSWmhDLUh3by02c1doRnB3MlBqQU5IaG81QnNjNWRnQlFTaFlUUDVzTkRlMnVsV01yRjgtTU42OFZFa1RNTlVYOTdadk5BYVhWbGxYVXh3Mlh5ZS1fcVV5YVNpbEpoLUdYV2wxRWNIVHZuYUdjWjJZR3liWG41ZG15QkVaYlRFS2NfYjJKSTh2TVRFNElGQVpaREU1Vndydkg3M0tSdFBDRmprdUd0bmxyY1FvSmRERk9od1NiREM3UVBlVTlQclFveW9KaGRxUU1kS01lMFhnTEpEb0dvSXVwSlVmUDQ2UV9Cb1B2S2Z5UkR0SlNLanB4NWt3LXA2TTE2WXo4SktkSjR0UnhYS0x6SGg3eERCVjB3?oc=5",
-      "fecha": "2026-12-14T00:44:15.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
     }
   ]
 }
