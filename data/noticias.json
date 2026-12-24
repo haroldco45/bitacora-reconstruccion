@@ -1,12 +1,52 @@
 {
-  "actualizado": "2026-12-23T16:05:56-05:00",
+  "actualizado": "2026-12-23T20:41:45-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "¡Adiós a las gerencias regionales! Así coordinará el Fondo Milagro la reconstrucción en Pereira",
+      "medio": "Alerta",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSzdhOEQ4ZU51NUpBczBhcVA2aGpMcmRSbUJ6NTUwN1VIbnVRUkxQcjhoSHJWNWNLTzhhdE5IbDYtRFFXeDJXdEhlQm02ZmRiVG81Wm5kR0hZdWR1OWc4dXVoNnB3U0hXZV90Ykp4WjhMR1M3QXJIeFA2emxmQk5jdHJXeWV1Vnpld2szQmJNYmFBZExDckppcWZMUUpjN21ZdGM0dENR0gGmAUFVX3lxTE16REF5X3FrSmQyUEF4TUFLc2pBRVZ2M291SDFwZHRvMjdYandfNm9xLU9WRWUyampNUDg4MWxybDRXVzZvVGM2RFFsbUF5YVdDSFlOTmtZQ1NjSHRIWWVPc3JRNUxNZ0hDb3J5MmlLTG5pQVNjajZ1UWw0T3JHQ241bWpqYUI2RkF6TWNwUHMtTGxlQU5LMEhEcTFyNWRiYjNVX2d4Y1E?oc=5",
+      "fecha": "2026-12-24T00:29:49.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Reconstrucción tras el terremoto: empresas han movilizado $222.894 millones y aseguradoras pagaron $3,11 billones",
+      "medio": "El Tiempo",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbVpnZHBTZ0FhNkJnUzJodV9jdnB2MDc5NFNlQ3Jub3doQzd5N3BQNW82Z0xyODgtbUk4V19RWlV6U3ZvN1NYMGR1MzQ1Z2l4MmpRM1ZHYm1OdFZyREdrQ2ZIc3F0aDdKWWo1b25jUEROeTdvbWU4MzI3X296MU8xX1BBaWRzR1pieXgxMVZxZFlOWnhsTW1IRGdleHBMekkyVWwtREhhM0UzWVNjUWlGaFVVb09sRFQ4SV8wbUs3Q09fdXJoSjNkbkpfeUdVYnRZMHhHYVZWTTVob2ZveFpXTTNNSmFGYmNuOGVGeFpaRVdMaGfSAfgBQVVfeXFMTzduRUphcXFxckJ5djBMbGZEMEZmc0ZNLVhWOWIyT1ZGbHRxTHk4ODVheVRseVVzNk9DZm0ydTg4QmZJMW5uc2hDTm85cXV5SFZ5ZzhFbjZndGQ1dDd6R0VLTlE5N0dHbElWMUdZY2EzZ0c1VDBMM1NHR3BuN3hIYjJmcVdOLWtoWV9DckVHdnFhelpuMDdEbU8xSXJKVnFrV1lJNzlyNDdkNTlNU0VFbVpOUG54UEY4MXdRLWFRa1BNM0hIOU5jdERrdGhnS3hGak8zZlJLZ1FpYnowdUNBOXI2alpNWThiaXM1a21iTkIxdnVkZHF1b1E?oc=5",
+      "fecha": "2026-12-23T22:25:57.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
     {
       "titulo": "El exgerente del Fondo Milagro deja atornillada a una empresa que recibe el 10% de cada demolición que acompaña",
       "medio": "EL PAÍS",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTWUyNUIxQzRkd0NSMHAxSmZSMDNSckVMN2trMGN1bVBHazNEcFNGVFJUTHlpQlBqODBkMjN2UnlZQm9yQkhhMUJ0S21UdjUzblFMS1VqRFJUYWVKZjFtNEd3Vkp3VEZRTWtCOHVEV3lNQmRUc2JxcHQzWnNaeU4wR0JoYkQxRzEwcWRpQXRpVEE1OEZmY0JYUjZJMFVUdXA0ZDh2U2Z2NXBVTmNXRm0tV1kwZk54b1JUNlpMWDdBZWRETXlZLVdSYmhQa3NpSFhfb2JzMWFaOVJ4bURrdTN2UVBmUkpQQWQ0V0Vscl9xRkFBODlU?oc=5",
       "fecha": "2026-12-23T20:45:23.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Denuncian que empresa que contrató el Fondo Milagro para vigilar demoliciones no tiene esa experiencia, ¿qué responde el gerente? | El Colombiano",
+      "medio": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb1Ffbjc0SzlGajE4clpzRFg3RFFra1haLXlmVHAwaVBXcUtPSE8xZFhqSTduY2s1bzdLR1NGc09XWjc3a0J4N2h3dmRaTlBzbWNZZzh4b3RPbDhYVUVfR3NyaW14OFhiOVh2NXJHOFNHWTlfOGZ2eVZGTTVObFpnYUlid3lpdzFzX1pCMFpnTWEzZDI0NnpzM001dld6S2UxNXVrWG8tOVlYTS1HOVFrYVpJTGJLY1ZUemZCZTJOTUdpTWwzekQ5U9IBzgFBVV95cUxOTjJWb1FyTlFiT0NEaFBpWDNYWjVnNHdHZGVPUEowb3VCTnRpSzhuSldLZFFVUFBjVXgwOWYxdGJQY0lKTS1TeDRVVVh2aG9GMm52MV8xdWdvUEluWHBCRHVTeDhNQ2dicDhYcE4xNERIM01PSmMxTWpHLVlTa0VUbmdSdWVyVkRwYm9vZzJCT2tNeVhwY3FmM2t1V1BTc3JoMkhacktnenBDblB5cWhuTUJiQ2FTNTB2OXI4czZfSmpkU0hJWWJONl9EVU16Zw?oc=5",
+      "fecha": "2026-12-23T20:38:22.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "La contratación que genera interrogantes en el Fondo Milagro: Procuraduría habría solicitado explicaciones",
+      "medio": "Publimetro Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMlpONHlQa0tCMUFFWlR1SE9LcXRjcG0wbWtzc2xBcmhZMkhvanJiOWVzX3pLTWFLTU9oUWhMY0pPYmVOallQMVVFWExTTHMxbDB3M3kybnJMVXBiamdUQ3JVMURFUlFoQ2xWM3Vlb2xBcHBqUFMyVE1JcGJpWnNpODVNVlJpMkJ0WTg5UTgtc0pPYURNV0JWa19yUnE1VDRkQWtTbko1UTRfTU43OW5pcThpUVQ2R1JSOGFIVzd6NHdTdDkyYXVEeG81Wm1vQ3lXOHFQM0JVRERrckdfLUprUE90cUhCczQ?oc=5",
+      "fecha": "2026-12-23T20:26:30.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Meses contados cinco veces y un socio muerto: así llegó Cortés y Mora a vigilar las demoliciones del terremoto",
+      "medio": "CAMBIO Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNnc4RE5oSjUtbHBmcmhJeDlXRFYyRmdkTEI1LXA0ZzZqWmhEazZPcFZtWkhtbkdPZ3h4STRSOE4zWEhtbjJmSnFwc1VtQmtybXZxcmwtUlllemZoV3dNbXZZOFEwcWNWYktEOG80RE14VmxOYkxnRG9KTy12aV9DM0RyQ2plZ3lJVU52T1ZRNlFNUDBBencyeXE3TVJiYzVvTGJCMy1mSVR3U1MzTXZ2ZjhKSlBSMnV2dFBUZk51dENsVFdVbU00VmtuSTJWVlBYMG9SSlBRWlM?oc=5",
+      "fecha": "2026-12-23T19:55:26.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
     },
@@ -91,6 +131,33 @@
       "consulta": "terremoto Pereira reconstrucción"
     },
     {
+      "titulo": "Reconstrucci&#243;n tras el terremoto: empresas han movilizado $222.894 millones y aseguradoras pagaron $3,11 billones",
+      "medio": "El Tiempo on MSN",
+      "url": "https://www.msn.com/es-co/dinero/econom%C3%ADa/reconstrucci%C3%B3n-tras-el-terremoto-empresas-han-movilizado-222-894-millones-y-aseguradoras-pagaron-3-11-billones/ar-AA2keooq",
+      "imagen": "http://www.bing.com/th?id=ONUT.qKGaSt4K2d0M9LxB7Fazng&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-23T14:25:57.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Reconstrucci&#243;n por terremoto moviliza billones de pesos",
+      "medio": "estrelladigital.com.co",
+      "url": "https://estrelladigital.com.co/economia/reconstruccion-terremoto-empresas-aseguradoras/",
+      "imagen": "http://www.bing.com/th?id=ONUT.Z_yJdEL7eNtiAsyVqLY3jw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-23T14:25:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Denuncian que empresa que contrat&#243; el Fondo Milagro para vigilar demoliciones no tiene esa experiencia, &#191;qu&#233; responde el gerente?",
+      "medio": "El Colombiano on MSN",
+      "url": "https://www.msn.com/es-co/noticias/other/denuncian-que-empresa-que-contrat%C3%B3-el-fondo-milagro-para-vigilar-demoliciones-no-tiene-esa-experiencia-qu%C3%A9-responde-el-gerente/ar-AA2kevvx",
+      "imagen": "http://www.bing.com/th?id=ONUT.ves3TSZKl-wiHncmkEKIwA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-23T14:07:55.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
       "titulo": "Damnificados del terremoto en Pereira exigen respuestas: «Hagamos escuchar nuestra voz»",
       "medio": "Minuto30",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMlNYOHlPN3NnSVYtVFZFZVdsaGdUN08tVGloUllnRXBqQzF5c1Z2ZkFDckZmdlIxYTV1Zmt1NUtrdHZQOUdIN1N0TTFlaFEtaFdEcWxRZEtURzFWQ3hHQ3ZqV21qRGxIaEtxLWVuMW4xUnU5UU5RRHEtM1A0eTdkX3I0clRCX3ByVlE?oc=5",
@@ -105,6 +172,15 @@
       "fecha": "2026-12-23T13:43:18.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Colombia busca recuperar el turismo tras el terremoto: los 3 destinos que esperan m&#225;s viajeros",
+      "medio": "Radio Mitre",
+      "url": "https://radiomitre.cienradios.com/internacionales/colombia-busca-recuperar-el-turismo-tras-el-terremoto-los-3-destinos-que-esperan-mas-viajeros/",
+      "imagen": "http://www.bing.com/th?id=ONUT.XCLI8eMVIZhMcFHm9K3tYQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-23T13:28:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "El exgerente del Fondo Milagro deja atornillada a una empresa que recibe el 10% de cada demolici&#243;n que acompa&#241;a",
@@ -122,6 +198,15 @@
       "url": "https://www.msn.com/es-co/noticias/otras/la-contrataci%C3%B3n-que-genera-interrogantes-en-el-fondo-milagro-procuradur%C3%ADa-habr%C3%ADa-solicitado-explicaciones/ar-AA2kdOGE",
       "imagen": "http://www.bing.com/th?id=ONUT.PxqEJ43SP13JyB2B6Ks5Dg&pid=News&w=640&h=360&c=7",
       "fecha": "2026-12-23T12:26:30.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Exclusivo: as&#237; el Fondo Milagro convirti&#243; dos a&#241;os de experiencia en casi cuatro para escoger a la firma de las demoliciones",
+      "medio": "Cambio Colombia",
+      "url": "https://cambiocolombia.com/poder/articulo/2026/12/exclusivo-fondo-milagro-convirtio-dos-anos-de-experiencia-en-casi-cuatro-firma-demoliciones",
+      "imagen": "http://www.bing.com/th?id=ONUT.Krnc-R3X4tX_Pht1p7wGsw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-23T11:56:00.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
     },
@@ -190,6 +275,24 @@
       "consulta": "\"Fondo Milagro\""
     },
     {
+      "titulo": "Empresa sin experiencia se habr&#237;a quedado con multimillonario contrato del Fondo Milagro: se encargar&#237;a de vigilar las demoliciones de edificios afectados por el terremoto",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/12/23/empresa-sin-experiencia-se-habria-quedado-con-multimillonario-contrato-del-fondo-milagro-se-encargaria-de-vigilar-las-demoliciones-de-edificios-afectados-por-el-terremoto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.dbVgInDWxOu-VwiS6TcGYg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-23T08:49:00.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "55 familias del Valle del Cauca recibir&#225;n un nuevo hogar tras las afectaciones por el terremoto",
+      "medio": "Forbes Colombia",
+      "url": "https://forbes.co/2026/12/23/sostenibilidad/55-familias-del-valle-del-cauca-recibiran-un-nuevo-hogar-tras-las-afectaciones-por-el-terremoto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.D1JH3qn2q_AMr-MyX_dsRA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-23T08:41:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
       "titulo": "Colombia construir&#225; un colegio &#250;nico en el pa&#237;s: podr&#225; funcionar como refugio ante terremotos",
       "medio": "AS Colombia",
       "url": "https://colombia.as.com/actualidad/colombia-construira-un-colegio-unico-en-el-pais-podra-funcionar-como-refugio-ante-terremotos-f202612-n/",
@@ -242,6 +345,16 @@
       "fecha": "2026-12-23T06:00:00.000Z",
       "depto": "Risaralda",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Cinemark reabre sus salas en Cali y Pereira tras cuatro meses de cierre por el terremoto",
+      "medio": "Portafolio on MSN",
+      "url": "https://www.msn.com/es-co/entretenimiento/cine/cinemark-reabre-sus-salas-en-cali-y-pereira-tras-cuatro-meses-de-cierre-por-el-terremoto/ar-AA2kcXEZ",
+      "imagen": "",
+      "fecha": "2026-12-23T05:35:01.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Pereira reconstrucción",
+      "sinFoto": true
     },
     {
       "titulo": "Grupo Argos y el Gobierno viabilizaron el primer proyecto de vivienda de Reconstrucci&#243;n por Impuestos en Colombia",
@@ -467,6 +580,14 @@
       "consulta": "terremoto Pereira reconstrucción"
     },
     {
+      "titulo": "Congreso aprueba adición presupuestal de $3,8 billones para la reconstrucción de las zonas afectadas por el terremoto y Colombia Mayor",
+      "medio": "El Quindiano",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMGdaVjFSZllKNGJyT01iMmtETE03RmRudVFaek5wSFE4RFB5THJJWmVhczBXVndxakZ2TFRvcFM5cFlDRFNhemg5Z2RYMDVVV2JNVlM1VDlwbXlTVGtxN21NUWk1WUVDOVRSVm9FeHFUTkZ0TDVtLU5TdG1lUXAzeS0tcFBaMklFZWFhTjNPZ3JGVTdSSmwyVlBPZVBxZ0VZcHR5NFYybmhROUp6VnhCWnIxZ2xBQWFzUjZWNEo0XzdEb1ZoZE53dkhwLXk2OTVXX0JZcy1vdVBXQWdEM2FwSnNRM245LVJLX2ZMampVQkltYTRERVdwMEd6S2IxM2hYYXc?oc=5",
+      "fecha": "2026-12-22T05:35:10.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
       "titulo": "&#161;Bogot&#225; le echa una mano a Cali! Firman convenio para la reconstrucci&#243;n tras el terremoto",
       "medio": "Minuto30",
       "url": "https://www.minuto30.com/convenio-cali-bogota-reconstruccion-terremoto/2465852/",
@@ -657,6 +778,14 @@
       "fecha": "2026-12-21T12:06:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Shakira y CAF invertirán US$1,35 millones para reconstruir escuelas en el Chocó tras los terremotos",
+      "medio": "Tolima Online",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSnRRN0t5YmZObFVNeUc0UjFZbFJIWkkzdmhDWmYyQ0RkYktjQUxwLWRydFdPbGNrZ0xFcTZDUTh3VWJyOE5ZYmZqWmhWNmI4NFJUNGsydDN3aHlERnVDRXNyWHBKYzZ4d3VhbEpFVk5PeThIMGlEVTNYUTByaFBVWkxCU2hCdi0xSXdwSllxZUV3cUNzb1ZGWWhyLTB4QlJVM0FKSlpNaEZTS1k3dFlMUjNZdDdyWFJXcUx5Q3I4Y0c?oc=5",
+      "fecha": "2026-12-21T11:20:32.000Z",
+      "depto": "Chocó",
+      "consulta": "terremoto Chocó reconstrucción"
     },
     {
       "titulo": "Fondo Milagro admiti&#243; d&#233;ficit financiero para reconstrucci&#243;n: solo cuenta con uno de cada cuatro pesos necesarios",
@@ -1024,6 +1153,14 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Hb3kzWG1JOE9OZ1ZVbzBUSWJVRDJWYzQ5OVVRX2daU2UzMzRQYjlIZ2ZsdU8yUVo3QnZhejZoUnQ4Uk1OMTFfSXRJeTVzTUtBTV84VUM1Y0UyMHJnUVFKMFR4NUctTFk5X1VGTzViM1VmVUZhNHNYUXhn0gGEAUFVX3lxTFBGWWxCWlJNTUFlVE12QTVWc0lKTk1CTktUQmZsaEp0Nm5qSVN1S3c0UTZxU09HdXRvRTVmS2ZwaTZKdllraWw0SWpEOEliUVRVZGVzS3ZFcXZpUXBaQ0ZVbWlnZDh0RkI3UXpKT2dCczNEOE5mLWpfS0k3M1FKNzEyUmM1Xw?oc=5",
       "fecha": "2026-12-19T13:00:00.000Z",
       "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Escombros del terremoto en ecomateriales: innovador proyecto",
+      "medio": "Diario Occidente",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWNHUEtSR3ZZX0FwRVNHTTlmMzdxc1ZsdU5QX1lzY2QwMnRRY2hrSTY4TVV4R1hFaTM5emFDaW1mdWZ3OE81N3NKLW4yd2lDclRPQjN6VTNqWUQtUU1BcTdHUHNwNWV1aUpJY0pqZVNjTmE3Q2pMVHRjSlFMaURneDZqMDFEcTJfQ3QxR2dWcDUxSjA5VDhTStIBowFBVV95cUxQRk1fTmFkZlZ0SXVHYXZDNWctWXQ4b09wVGpkdFhQaUNKbjcwTGtYaWdBZlYwZ3JCMEdmVV9DcC1GYkU3ZWVOTWlRRVFDeXp5WVo2QlZaOHRHMmhvcktiRnpSRkN4WEhMQndBWlRrMk5vLV9IWEVBeHAwRi05aUFJS0xHMmZaUm03WGJLQnUtdy1ESE1PSndPS3BkM0g3NE5rU3Yw?oc=5",
+      "fecha": "2026-12-19T13:00:00.000Z",
+      "depto": "Nacional",
       "consulta": "terremoto Cali reconstrucción"
     },
     {
@@ -1489,6 +1626,14 @@
       "consulta": "reconstrucción terremoto Colombia"
     },
     {
+      "titulo": "Reconstrucción tras el terremoto: empresas movilizan más de $222.894 millones",
+      "medio": "https://calihoy.com/",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX3gtaTFMNC1WbzNocjUweWEybXgyOVNUdEpxM2VyX2tKczY2cHR0VmlmUEVEVFd6SE1VUTRnYXdOQ0pKTTJtTXp3SWVhOE1vWUNoLThKejVRcjdud3ZlbGIxTkR2UURkZFRRMFk4UFdTQVVWOW1lb0twX2VwaTdBSExTZk9QLXE4ZlU4ckVrNWFma0VYd0phRy1iYXhKZ29VSHNIUUtPWWhESzNmUEx4NXVn?oc=5",
+      "fecha": "2026-12-17T08:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
       "titulo": "Colombia: llegan a Condoto 200 toneladas de acero para reconstruir viviendas tras el terremoto en el Chocó",
       "medio": "Prensa Mercosur",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQX0ZJUnB4ZkkydWtGSTBrVWljeUJkdUxZSjBkdlNQLWptaGVhUFlxQkRzeklxcUh5dGh3enVQeV9wV1B3d0x6bGZXVjJOMFFCQ0RSck1lZXdFdy1wN0RDMVBDcTZiUldEcXI2SFA3UEJnQ0xsaWhScENYS1lyRU9pS21ISVNrd3pLVDhUR1UyMFZQUC1FcHRRRHJ5RGtXaGhZU3hNLTM3TmI5dV9Ib0lTMHN6ekk0NmVhTjZFeGgtOTk0cm8zSXBMQ2I1VXNHT3JzUGI3V1JaX09OLVpR?oc=5",
@@ -1562,148 +1707,6 @@
       "fecha": "2026-12-16T21:57:53.000Z",
       "depto": "Risaralda",
       "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Primicia | Henao no quiere aceptar renuncia de gerente del Fondo Milagro en Risaralda: “Quiero que ella siga” | El Colombiano",
-      "medio": "El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGNnOXdjYmZsUnAtcGVISmhWWmFBUmwyUlRaYm1neFJLcWl6R2ZXNnl4LS1YXzBzU1p2cWkzQWwtajh3eGRKalNIR0wyQWZvZXBqY1Z4TVRULXdsTm5MVHRtVVJNSUZFZzFCYzlvOS1DajdkMnI4NjlNRWZhUUp6Mi1vckEtdG54TUNuQ3NISUJRSElLUkxreHBmUm9vSlZZNnUwZlVlbUYtUW5qQkVrNG5JWW1RYnRIVVlfdEtZRFRKNkY1aGx6Rllpd29DYzM00gHWAUFVX3lxTE9OMmlUcXhVVTQ4MzlWdDFYUGkyRV9RR09UTDJuWlVoTGdsdzNEc21ERFJLYXlsNkw2MWpoM1pSaTRBZ0JuMm1FeHp2alZDUi1WM1BYVDlKLTRfQlJidkhtZXlVNVg2WU1rc2lleE5TT1ZRSGI3RzBiSjZHRWJDX0ItZW1FVEZPQWJRdm42eUkyUXZIWFU5RzEzQlpReEZRcElIOVdIanFjRjZrVGlfcFNQcnVhRmNmSUxzaUdUYzdfdnZzNmtNc2xyakQxVzNfU3hGcmZRWXc?oc=5",
-      "fecha": "2026-12-16T20:51:49.000Z",
-      "depto": "Risaralda",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "La gerente designada para Risaralda por el Fondo Milagro, Ana María Cuartas, dio un paso al costado y salió del cargo. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "medio": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRHhiNkVLOE5tRm1VU2ZXOEY2SEZOUnhxcUtYVExUM1laMXAxZDh4RnZ5Y3hhVFBDTUpQZFpxODk3UkJGcTBqZlhtQVZNRE02ZEFsbGR4UFNHQWtPUC1VeWVOMC1PMS1UX1ZuQmJ2LU9XN2Z3TUI5UktLSUhlb1FNOHVwWVlwZ3BPRTdJdk43NEJLTVVod29sRndIcjFTWUN0TDZ3SE5OdTNDcV9QdkQ3UE5iRjVpNDljRlhhZzVnYTJmRjhfdWF0ZVhaSkZJMlZURnFCczlwYjl5cHVYTUh3SV9wYnJOam1uVWc?oc=5",
-      "fecha": "2026-12-16T20:02:36.000Z",
-      "depto": "Risaralda",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Ana María Cuartas, representante del Fondo Milagro en Risaralda, habría renunciado a su cargo: Luis Felipe Henao habría rechazado su solicitud",
-      "medio": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNGw2NXdEbHJiQk9ZaW5aSEtIdkNLbDB5M1M3SFdubUZZVHM3aDh2Q0xmMlVQMHNJb1UyeGJXaHg0dVJRZzBWU0EyZHpDVUVjQ2lwS3ZWaC01cXVXNHkxQkh6SFBSY2xlZzFMamczTkU5Rk9LWVVmc1c1TTJyTVdfTEljRTIweWdlZlFkUDhUQzdGN1JRZm9rdVl3V0lMQWsxSVZ1M0N1RE5lYWJNTEh5dUVCQjF1RHNrdldWb1A4X3JncTJfTHgtU2FENXQzTnU3dkYzbDZtY19MaXVQZlNZRVdUQjg4RjVFM0czbkp0eU1BUGctYV9HSVkycVFZM1NUcWtFbEFaS0lZX2V6RDBiV3R30gGsAkFVX3lxTE1CcGF3YU14dENISXk2RExJZmlzS0xEQ0RkY0d5MzNfSXBhdmp5b0puOURjWlUwMVdLTlJfLWhqSHRtV0RST0RiQkJPb19oTmV0NjJrTTlsbXRyaFlvZXkzc0V4Q3JNdksxdGMzM0hubm5GQVVFRnpmTXg1NFBGY2VzWmZIVWVYOGxzSDhqQk5JTmxOdml3U0RkRjdLMXowY3VMak1lRG5rSWt4UTdDSjlFc0NZTUNtaFFxdFZpd05MbDdBVHBjeS1vTnZ2S1JWTUtibjBZaHhhU2JTN0pscnhuZXIydGJiRHhMNnpQcWZHY3ZvRDRvZlh2TUI2eExxYjlTYk1XMkNTYnVpYmJiNEZyQTdfVlJVdG1sMVpDRjJDcHhLQkJtcTdEOVZpUQ?oc=5",
-      "fecha": "2026-12-16T19:09:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Proyectos ante el Concejo de Cali buscan la reconstrucción",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVzhWbnhHQ0VaY2dEWjlEZFJUWkpVU1VNa3hhLU9NNS02ZDJJeVViRVg3dmpvQ1JhWTZFWUhraHhlR0RLMnZPLXVVa01uN1NkZVFCZ1ZDMWdRa2RRV1ZqbGpyU28yVE1LaWFBSzFKSmNqY2ktSmFKWHV4bEtVbHFzTHNXV043NnN5Zm12ZFRqc29YSGvSAZ4BQVVfeXFMTlR5RWN5TWtPcmcyWkhaOVpDUkZlbU5wQVk5cC1NT180WmU0TnVUclJSZFpsNEZYNDFjYUFONFlNNlF0TEVENHZKTW5JSVVrQzFaWWdvR3pza1U2YXNDNFVXQklONTVkZ09vaGFyOEZDOXR4LTNNVnFtZ0hJUUFLYlJhdmVmZTU0MS1YRXNZZ1M1eFp6ZTdhY3hDeFpjWXc?oc=5",
-      "fecha": "2026-12-16T19:01:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Alcaldía de Cali asumirá la reconstrucción de las torres de Chiminangos afectadas por el terremoto",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xTlg3MExOUDZNU014QVdmeWVkSWpBMVItTTFGV0t2dFIxOG5tOFdNNXloZVB6dVRXd1pnbjNuUUZEeER2eWJjWkE3dEFLa1k0QzBQTEpfRTE1V2Ywc0FXMzljRE1XeGJzdFdYQjJ5dV9jaHAwNDBaZzhrWV9mWmfSAYoBQVVfeXFMT2x4VXpEQ05qazZYeWFsSUVnWjZCVjFnRXE5UUFVckVmSjBvZHdDR1AwcjV1bVlzT2l6TzJ1QTd1azU2OXZNYVdxY0Jab2l4dnVKa1JFeVpDYlI5ejRrLUpIRVFrNlBuYklKUmlSRm1qRk4xQ0UxWS1QWWVsaDBqX3NJdjJaWU1FY2hn?oc=5",
-      "fecha": "2026-12-16T19:01:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Cuatro meses después del terremoto, Cali avanza en la reconstrucción y la atención a las familias afectadas",
-      "medio": "CAMBIO Colombia",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWHZQTko4aExBWjUxSGdTN0gzaHEyZEtGX3RaVjdRbmw3TXJzbG9JX2lSMVlLTG5hd3ZjaUJqNEV0bVhEa0hQcXpHaTZpQ0ZPZ2FUYTBwcThPbnhXY0NOUTMyWnFXbURKcnNrMVZ6UzdnRjgxOENfa0ZhLUNId3YyNXItdlFLSUpXODlMcXJZYkg3Qm1PcnhvUXJDNXdzdE5NVFNJQmw1UGVqdW94akZrQl9STUNuMGk4RTlFb1MzR2hWWW1SUlFBTEZhSGZfRTc0aF9pc1ZpQjJKYW15TW56NjRwWjRsdjg4UzlOOWhUNFhhV2JOcGUwNmd1cG5vUQ?oc=5",
-      "fecha": "2026-12-16T19:00:15.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "&#191;Por qu&#233; renunci&#243; gerente del Fondo Milagro en Risaralda? Henao dice que “ella es fundamental”",
-      "medio": "El Colombiano on MSN",
-      "url": "https://www.msn.com/es-co/noticias/otras/por-qu%C3%A9-renunci%C3%B3-gerente-del-fondo-milagro-en-risaralda-henao-dice-que-ella-es-fundamental/ar-AA2jL5Jo",
-      "imagen": "http://www.bing.com/th?id=ONUT.2w5JBIclrrEzXoh5TPgmnw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-16T18:14:05.000Z",
-      "depto": "Risaralda",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Una familia afectada por el terremoto recibe apartamento en Cali",
-      "medio": "CW+ Noticias",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUEY5eF9BaVFrd3JQbTFScGRMRVY0aXh2T01kX3NnYnZYUHdsTnBEVjdsaHptMHpINUdCb1h1cWpBZ2c0THNQOXJBRnpVbGo0VHZ3SE04dENZd2VJREd2b1EweVczWXpobU94TWk0clhxZ1FqeGYzbW9XYV9LUkVPYm5zSHJWb3BZdHpVRnFiVlJFU2lwekU5VHRIb3VsSVlsTVE?oc=5",
-      "fecha": "2026-12-16T17:45:13.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Renunció Ana María Cuartas, gerente del Fondo Milagro en Risaralda",
-      "medio": "La Silla Vacía",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLXpkVWxuazctUHVHWGZQaG1GRUNHM3BxcV9iUzRUS3NhNkNHaUk4YVA4V3hsODN3TGRNanBCYTBoRnlVQkJmc0dIQXBvdXlyWk5xTjhEMTdOYk55MU4tdmNvRWNpenB3dUItSG5BRWhzMVlKeXY1cHRRMW1DaEl4UGE4TzJYQkFVRkFDbHhDVEE4ano2aWlwOVV4VmxnT3hDeWtHNS1n?oc=5",
-      "fecha": "2026-12-16T17:39:52.000Z",
-      "depto": "Risaralda",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Las apuestas de Cali y el Valle del Cauca, despu&#233;s de los desaf&#237;os que produjo el terremoto. El dinamismo se mantiene activo",
-      "medio": "Semana on MSN",
-      "url": "https://www.msn.com/es-co/noticias/other/las-apuestas-de-cali-y-el-valle-del-cauca-despu%C3%A9s-de-los-desaf%C3%ADos-que-produjo-el-terremoto-el-dinamismo-se-mantiene-activo/ar-AA2jJqed",
-      "imagen": "http://www.bing.com/th?id=ONUT.zBviqKFdy6-bnBDlzdl-CQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-16T17:34:18.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "El Estado le pone $20.000 millones a la fundación de Shakira para reconstruir escuelas del sismo",
-      "medio": "Pluralidad Z",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2xrV0Q0dXVlMjY4M3Vqb2ZISVB1UEtGMWoyQjdMeGtvOTNSSHJVX3lGaDh1QmQ1dy0wc2Y5alVVWjlaTmNDNVlsNzFVQXplanUzVTNaRTZTVm1yT0tGT3lNMmg0YVZsRmtDTGVaTF9xb3NCY3YwR09rU1lnUDBkOFZ6WjJCdmtzcmpQUi1BYzNrbFMzdGFyRzRqcFVsWWdCYUl5aERGZ095NDBDcEpMU0hpOU1ick5KNlFvTXRFNTdiWnpqalB1Qg?oc=5",
-      "fecha": "2026-12-16T16:16:05.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "Risaralda se queda sin la gerente regional del Fondo Milagro: Ana María Cuartas se separó de su cargo",
-      "medio": "La Patria",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR05PVUxlYmV2c1pBbmhPeWl1aWlRUHdrWWpnY0ZMNnRpS0VSUHJhNzJxNTRqX0kzdWgwX3REQWEwY0NnR1cwVnJJSDU3djl3WXJJdldxVUZXNjlBb0xEZ1dqYnB6R3JZUUpPSFk1M0NQOEZuMVEzX2drSzNsamh5XzVMd21icENnMTFMY2R0OWlGTEcxSkZWLWNzazlFMFlmcTkwX0Q0T0RvZmJhYnFweFQtVnBrY1duQkFZ?oc=5",
-      "fecha": "2026-12-16T16:11:29.000Z",
-      "depto": "Risaralda",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Colombia: renuncia la gerente del Fondo Milagro en Risaralda sin haber formalizado su contrato",
-      "medio": "prensamercosur",
-      "url": "https://prensamercosur.org/2026/12/17/colombia-renuncia-la-gerente-del-fondo-milagro-en-risaralda-sin-haber-formalizado-su-contrato/",
-      "imagen": "http://www.bing.com/th?id=ONUT.9-PO2-fRgC9hAUb0xKBEeQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-16T16:00:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "LA SOCIEDAD DE MEJORAS DE PEREIRA, Y SU CRUCIAL PAPEL EN LA ATENCI&#211;N DE LOS DAMNIFICADOS",
-      "medio": "El Diario",
-      "url": "https://www.eldiario.com.co/opinion/la-sociedad-de-mejoras-de-pereira-y-su-crucial-papel-en-la-atencion-de-los-damnificados/",
-      "imagen": "http://www.bing.com/th?id=ONUT.w32Lxbh0xL9wd5N9-UuTMg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-16T16:00:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Ni Risaralda ni Quind&#237;o han tenido ni tienen gerente regional del Fondo Milagro",
-      "medio": "El Quindiano",
-      "url": "https://elquindiano.com/noticia/284819/ni-risaralda-ni-quindio-han-tenido-ni-tienen-gerente-regional-del-fondo-milagro/",
-      "imagen": "http://www.bing.com/th?id=ONUT.9UWxIsuS9QBcOw76se0Gmw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-16T16:00:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Ana María Cuartas presentó su renuncia como gerente del Fondo Milagro en Risaralda",
-      "medio": "elexpreso.co",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUVVZGxnT3VrYW05b3o1b2dvT1hKMDNPMnR4a0hBNUhpN2Q5Z0RzaTMzYXZyNFFoWExSTTY4M3FQSkpveWNWN0NENGdZZUZBbU9VSUJkcDk4WE1RSk9MMnpDRHpGM25JT0YwQ01nVFQyR2NUSEl1eFBTdTJ0ZUQ2M3V4ZVpCYTBsRTdZU2ZmMlAyVjBGLWYtYWF0RzNtVzdURXdJQVQwMWNBWWow?oc=5",
-      "fecha": "2026-12-16T15:30:50.000Z",
-      "depto": "Risaralda",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Una carrera de esperanza: Skechers y la Cruz Roja recorrieron 224 kil&#243;metros por los damnificados del terremoto",
-      "medio": "Publimetro",
-      "url": "https://www.publimetro.co/noticias/2026/12/16/una-carrera-de-esperanza-skechers-y-la-cruz-roja-recorrieron-224-kilometros-por-los-damnificados-del-terremoto/",
-      "imagen": "http://www.bing.com/th?id=ONUT.FX0CNBOJ1VfZqh_xLJl_GA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-16T15:01:00.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
     }
   ]
 }
