@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T20:41:45-05:00",
+  "actualizado": "2026-12-24T03:21:21-05:00",
   "total": 200,
   "noticias": [
     {
@@ -71,6 +71,15 @@
       "medio": "El Nuevo Dia (Colombia)",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSl8zSHFHZkczZDQ1bFJaRS13TnJMUmt5Y05iZ1NLczdWR043OWs1eHZKNU4yckdpbW1mOU91c1dOYkZFcHlMTXhkc1piMzFHQjIxLXNSdDg1aW9HVkN2M3dkRldyczJvU3YwOFJSbmtjLURmMlJxR0VMeUd5cEdWRnhqQzJIX0dvcTFEVXdJZHJNNGJLRHNXamlWWVFoVklZWGZFYnNuWnVBQWJBemc?oc=5",
       "fecha": "2026-12-23T19:21:50.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Cuestionan contratos del Fondo Milagro a firma que asesora demoliciones tras terremoto pese a falta de experiencia acreditada",
+      "medio": "Diario La Libertad",
+      "url": "https://diariolalibertad.com/2026/12/23/cuestionan-contratos-del-fondo-milagro-a-firma-que-asesora-demoliciones-tras-terremoto-pese-a-falta-de-experiencia-acreditada/",
+      "imagen": "http://www.bing.com/th?id=ONUT.dsQpCoEFONGjvbbjbxAy-w&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-23T18:47:00.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
     },
@@ -183,6 +192,15 @@
       "consulta": "reconstrucción terremoto Colombia"
     },
     {
+      "titulo": "Reconstrucci&#243;n tras el terremoto: empresas han movilizado $222.894 millones",
+      "medio": "El Tiempo",
+      "url": "https://www.eltiempo.com/economia/empresas/reconstruccion-tras-el-terremoto-empresas-han-movilizado-222-894-millones-y-aseguradoras-pagaron-3-11-billones-3611593",
+      "imagen": "http://www.bing.com/th?id=ONUT.qKGaSt4K2d0M9LxB7Fazng&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-23T12:54:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
       "titulo": "El exgerente del Fondo Milagro deja atornillada a una empresa que recibe el 10% de cada demolici&#243;n que acompa&#241;a",
       "medio": "EL PA&#205;S",
       "url": "https://elpais.com/america-colombia/2026-12-23/el-exgerente-del-fondo-milagro-deja-atornillada-a-una-empresa-que-recibe-el-10-de-cada-demolicion-que-acompana.html",
@@ -200,6 +218,14 @@
       "fecha": "2026-12-23T12:26:30.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "De La Espriella regresaría a Risaralda con la reconstrucción pendiente",
+      "medio": "El Pereirano",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWpFbzBtVTlIOXdpVzhBeHhSMGV2d3dEZ3FNZlFNQnI5U1lYcEIxMkkzcjdkY0s4a01YNUJ6T3pna09mcTFISDVMVDBLVzJqbEJnbVpVN3NEUzZ4MVZhNG1oSWRoMlN0Y3BoclRGMjF4a282S1Atekd6SVhCZkg5WTk0VFl0ZjdjMURPbmIwWGRQd040eHgzZQ?oc=5",
+      "fecha": "2026-12-23T12:19:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
     },
     {
       "titulo": "Exclusivo: as&#237; el Fondo Milagro convirti&#243; dos a&#241;os de experiencia en casi cuatro para escoger a la firma de las demoliciones",
@@ -1680,31 +1706,6 @@
       "url": "https://caracol.com.co/2026/12/17/energia-de-pereira-no-cobrara-la-reconexion-del-servicio-a-usuarios-damnificados-por-el-terremoto/",
       "imagen": "http://www.bing.com/th?id=ONUT.ukqv5xNXJ6QHtpK_4g6-oQ&pid=News&w=640&h=360&c=7",
       "fecha": "2026-12-16T22:47:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "SENA ofrece m&#225;s de $34.000 millones para negocios afectados por terremoto e incendios: as&#237; puede postularse",
-      "medio": "La FM",
-      "url": "https://www.lafm.com.co/sociedad/sena-incentivos-estudiantes-trabajadores-terremoto-incendios-millones-dinero-420529",
-      "imagen": "http://www.bing.com/th?id=ONUT.fWwgyk6l3-pZzGkEby0qJw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-16T22:20:00.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "Postobón entregó la Plaza Renacer para comerciantes afectados tras el sismo",
-      "medio": "LaRepublica.co",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTzN3cHFLRnFoZEVzM2dIenRodnFzdldwRXlxOTlwRlNRUEk2UC1zaHFqX1AwOEU1SVlrM2FtbnFJR0dpM0lfVTBsZE1LMnFnT3l1U3JBcmJRQ1ZlUWxobVNqd05aWWY0M29sWWRHeXlYRGJXOFhtMldfZ3JRX3JpTXk1UkJqNFhyRUxmMHZqWmM5bkpySUtCemluVFY0SUM4dDk2MlBfdEhNVXN2VzFYZzRXVFk5M0NVRW1yRDJvRmhNeXFVZGgwYzQ4d2JCN0ZNWkHSAdIBQVVfeXFMTTgzOGlDUkhUQ1FhQUpWbEhHQTRRbmkybjQxZ0lVTnZ4eHo3ZG5tOXdIOWJmb0xOLW82YkNYckRiV1NpYVJGX25nTDhERGl0aURUZ29SeE56X2tKb0gxenpBNHZqdHVkS1hEOHgzVEFvd3ZEZFZNMk5aVHdSR29aLU85NUFjZkVjMnY3NDdGdERIWGZiQ1NpTUtFanJrY2NiV3dBRnBEa05UaVJnVXlVUTBFN0VIa0NEZ05xUUxrcXQzY3JGRHBDby1mY0tBUVVZTHZ3?oc=5",
-      "fecha": "2026-12-16T22:07:03.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Denuncian posibles vínculos de funcionarios con compra de lotes a damnificados en Pereira",
-      "medio": "Alerta",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXc1Z1ZPclQyVDVsamMwQTYzN01PTTVvemt1VlpLcEdCeDdCYUZEb1NnZThzVnBoR1otRlU4cEY5dmNCUUJyXzMxVFlVOVJiZ0VTVEd2QnBjekh4dTRKRE5vbkxBdGN4Nlg3REtJeWl1c3k0OUNha0JlS2M3UUdQSlVCNVZhaGRQNHhGLWJrOWRmcWowZU1RUzBHTdIBmwFBVV95cUxPNWRQVWZUbGVJUWN4WVpEZzVnamFfQ0IxTkU0c0VoRDZTNFB1cVprSDVRSGR2ZDZyU3dFWEVCanZCYkJrSWV4MVA5bFJBeWdXTllUTDVPdG9yemp4a3dKeER2ZWdrdkpkUGJ2SVlrZW9ETVNCX0NRUW1ScU5UaThoUGJVOHdGZGtPdGJJVlZTYVJRWjJJRmNjRE9zTQ?oc=5",
-      "fecha": "2026-12-16T21:57:53.000Z",
       "depto": "Risaralda",
       "consulta": "terremoto Pereira reconstrucción"
     }
