@@ -1,7 +1,71 @@
 {
-  "actualizado": "2026-12-24T16:03:05-05:00",
+  "actualizado": "2026-12-24T20:33:19-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Gobierno De la Espriella estableció estas nuevas reglas para reconstruir viviendas afectadas por el terremoto del 10 de agosto",
+      "medio": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQk1tc3F6aHJ0RjVxTnJMQmU3OXQ5aVNiWExoNFFCYjJnRmx5bHpCb1VzUC03X3BJcV9vdG0xeVlhWXhfWTNoeFU1aDkzZFJfMmg2QkQxVVZ3Wk9UY24tWHlZNGNKX3F4eFJnTmtfTnk4dEViX1dzS0hQMzdPeXNJZGdzX3kxUE12aks4UWpjMWxnOENSLS1yY1AybURPY2I3Q2EtcldWZThKQ1RVV1ZwNlR0c3ZjMEZnSkZWcExWdmh1NzVmeU5QcDIycjg2dUoxaW1ONm0zRE80ejN0aUFXSzUyQmsxQVpWLUFOaUF4eU51YTR2Vi0weUlfdklhUnB2?oc=5",
+      "fecha": "2026-12-25T00:01:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "Gobernación de Antioquia e Hidroituango anuncian ayuda para reconstrucción de viviendas rurales afectadas por terremoto en Risaralda y Valle del Cauca",
+      "medio": "El Tiempo",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxORHNvWEdVS2NKSFNjelBoRTJ3NWpBOW5wSVFUckJfTEdpeDRmRGxDd2kzYXdHS25walJoRndwcFR0QXNlNDg0UWNvdXV2N2djVVA4RVJySUtXckVmNllvWWZFakRXbk9sUEFWUEZ4WlVwUHBsWkdhS3p3SHkyZllOSGxVaXYwTmt6MEphMHBPMlIwb29jQVB5ZGR5MjJ4LVZXVkpRbXppY0tLUkdXR04tT1d1cENfdXlhZkM0QTFkdk92eUNvWXctbU5uUDZtZnN6cWdwX2JlLWFBOUFfYTVWRjhuN1dtaEJWVVpwaVdHc2lGbExEVzAyQXF2Vm5YWTR0aWNDM2lZMTJTcEFQbzRWb3JJaTZVTGJ3d2lqdlRTWmdydmlvakc3Yg?oc=5",
+      "fecha": "2026-12-24T23:17:35.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Primera dama entregó apartamentos a familias damnificadas por el terremoto",
+      "medio": "El Nuevo Dia (Colombia)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDJ3emhXZVNaRjhGOFp2b2J0Nm53ZVlaTDR2b3p5dFRjRUdaZWx6Y1lNUTNNQ2lIMmt2X1FMN0xEWU5ZQU12VTZYTm5xQWhhYlZ4VldQQUNNX2tPaXdfQnhhM0MxUlI5RWJnUzlGdGNDWTdzclpmVEpERmwyYUpwNU04OVpWX2dDMjd1NC1DREt2OWlER0hvY0k0dlNVNE8tXzZmUGpkYU13Y2N1djZaUzN4dXl3eGNWSEE?oc=5",
+      "fecha": "2026-12-24T23:03:25.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Terremoto del 10 de agosto: 596 familias damnificadas podrán acceder a vivienda de interés social, conozca el listado de beneficiarios",
+      "medio": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN3NiYlQ2a2NNQnl4LWVGeGc2dnBleUU3WTRrY3FzbHQ3RFpZbXNmUlJJNzRiN0RweU16anhBQVF4MWhFYmdYU0Vjb3dSelpyNXZ4OHdJeFE1SzNhOHJ6WmhibHVnTU9DQ0VFRFY2cU5GUjRzQVN0a3F6cUdkOGhzNUFiem5mTFVheDV4cE5IdlRYTHh0UjduS1VFcnM5QVExMnBoTGRubjBTWDdrYVVMUE5MOW1KWkVHdWlnc2dPcjBYMk14MmJRN0Y3M2JtLWhBMGlqU0h1VmhWcWRoXzhQVEhGR0FVSU5ROWVZeG1JVkpIRE1BT3YxRjZBVnhwNDUwcWsyVlJpNm_SAaMCQVVfeXFMTWNQRUdmMFQ0bGpLZzF0X3JvcHZyUVBpQjVkSjU1YXdWa0gyUjZzMlVueHZWMHRXVEo5TW9YZGxaX01Edm03dld4WU05QVc4WUx1dHZpRzBCbmRseHBBYnpETTdvd1dQNTR3S1hydXlEMW1OcFpTeW5yOTRvcnFhbWtEMjZ6NG5PMlJaX3IxdlRXVWlqUndLWExQTEE5VTR6THdIZW5IOVUtV3d3cWcyRTB1STl2QXM2RWtmdUdFOFB4bEpiR1lUX2ExaGhDR2VaTkpFNkVHYTNjemh2d2tLVjVkd0U1VHh1X1pVMHFaLUZ6dkQ3UFIwd2paTnFzcEFsenNQaThPbElEMEhZb0xsVzRHWTgzVEZSYUJJTnk1XzlzM0hF?oc=5",
+      "fecha": "2026-12-24T22:46:00.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Gobierno establece nuevas reglas para reconstruir viviendas afectadas por el terremoto de agosto de 2026",
+      "medio": "La FM",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdjF4NDZ3SWRfM29vaDdaMTV1WUtyeXl0TWdCS1JkYmF5S09TN3pWNHFocmNnZUllSzY0TWtyaTFqc2RZRDhrRUxibnVGcnZjLWhaN1lNLXQ0TmZPU01mOTJOdmtieDhlVHhrQzNXXzdod1VuTVN4a3ByQTBEZ1h0RUtWbVFjX3lhdFo2dks0ZG5KWEpNMEp30gGXAUFVX3lxTE02bllpT1IteDZoaUptcTRhd0hmZlJFWWJqOVdNRXI2NXRlT0Z2Y2dCYXl6ZnhramhsdUM0N0loZVVzdkRHVzR6ZnZRNnNaVGsxVU1LWnBpWl9hdG5sbHJRWXlzRzZURUMyNXE0Y0YwX3cxZmtWb1piOHp1QWxEc3NwZTY2VmZqSHdISTJ5UGhSNEgzYkhtQmM?oc=5",
+      "fecha": "2026-12-24T21:53:17.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Fondo Milagro revisará contrato de demoliciones tras cuestionamientos a la experiencia de la empresa contratista",
+      "medio": "La FM",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNW1FcFlMOWhrMkt0LWxDTEVzaTFPZWpiQTVoWkREQ2IzNk5HRXRkWFJ3VDd2V0FnQWl4YUVYTXZUSXVaLUJNR1owUU1Bc0ZON1JRb1NQa2Qta2JRNVVKQk1SS0RSVDJRWmlfNHFlbVFDZzZLU083Y2pXb1p5b2VZV1R1MmFKcl8xQVRhOElCUXMzMTI2NXNF0gGXAUFVX3lxTE5VWXd0T0lYZWZqMXJ6T2VpRHhVM04tRFFlUkF4S2ZkcjdNLXMyajk5bXd4WjVfYVVaWWl3NktWZGVxcW1FcUtZQUFXdkF4U0JTdTVoS0NHaFlCbG1pbkNfSzZLNzVXbHFKWEF4bDFnTDZDb1UxbXBDZmV5R1NteWNrWjF3RmdUUmF6c3J5MHBuU1RmdGhqWW8?oc=5",
+      "fecha": "2026-12-24T21:04:24.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Fondo Milagro revisará contrato para demoler zonas afectadas por el terremoto",
+      "medio": "Kienyke",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSzlCMmlkek53aVlUaEpjMzdBSGJNSlFCaWRJbFdWeWZzOFJEM1ZGRWxTWHV4VjJVczRRWGItdUdWSDBTQXo5V241ZkV0NTNMUFl2ZXpFaDUwWFhkNi1BS25MUnIya29GQkN4VHQ3UG1KQkFFSlBrbWY3MHh3UEhjZGNjMmlIN1kxRVNfdUNtT1o4Z29Renc?oc=5",
+      "fecha": "2026-12-24T21:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Procuraduría le pide al Fondo Milagro frenar contratos a firma de demoliciones; gerente ya tomó las primeras decisiones | El Colombiano",
+      "medio": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONTg3aUs3TUNpZWtlOWtZcEg4N20zanZjckVoQzEtcUx1S3hIdmdVUnB3WTdkZkJuOUEtOENXMXVqa2VPLTFVTlRKZjAtb2dEcHdpNWtaUUhFTVZVTDlaMTA5R2xQcWJycDZXV3VkRmlkM3Z1YmhVUlY4M0N2LU9pS1VHNExEQTM1UHR2SkZUOEFLSjk0TkNlSUhQZlNfbGNUSU5uZWpaaXcyaXVfeFpjZ3NUTVltLUl4UHJkR3p30gHDAUFVX3lxTE54bnVjemtIOTg0UmZfTU1FbUk3Y09UOG1OSlBQVDJSWUVlVlFHcGtDWFpmZkQ0bWxsMEN2R1FnOWs2ckxRaDdMMmdSdTk4WmxXNnB1X091cXJ1RENyLTNTTlVxRTJKOUpheG5FVmxkQ0czYlIzWEpCRGhtVXFxMEtkQ1l6cFFTeTQwRlZTN3lSdHJWeHYxODc3R2xHVWg0andqcjEyejdLWVRfakJac1VOR0Nlbm9wX25BRkxNQlY4WkJjUQ?oc=5",
+      "fecha": "2026-12-24T20:40:38.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
     {
       "titulo": "Dos contratos por $163 millones: la experiencia de la cuestionada empresa asesora en demoliciones del Fondo Milagro",
       "medio": "Portafolio.co",
@@ -11,6 +75,14 @@
       "consulta": "\"Fondo Milagro\"",
       "imagen": "http://www.bing.com/th?id=ONUT.xhHAWbvaJaiji7Uokj4nLQ&pid=News&w=640&h=360&c=7",
       "urlDirecta": "https://www.msn.com/es-co/dinero/econom%C3%ADa/dos-contratos-por-163-millones-la-experiencia-de-la-cuestionada-empresa-asesora-en-demoliciones-del-fondo-milagro/ar-AA2kikpO"
+    },
+    {
+      "titulo": "Antioquia destinará $20.000 millones para reconstruir viviendas afectadas por el terremoto en Risaralda y Valle del Cauca",
+      "medio": "Teleantioquia",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQM0trWFBMbW9hcFNRaWU2THRrRzVaS0U0MEZOYmp5YTA1QVJVRGUyeEdYcnRQc0NLOE95enVhX24tSjRRYzdFNjE1YUFKVEpHV1VSWWdlZ01NcFlnMjJIR092UWhDQzU3TGlndWlMUUVjbExBc3F3MjM2ZWJNeWt0NGFjcHZ0VzdqUm9oTENEd0kxT3ZuRlNtVm5Zai1lN1Z1YjNRWUI3VFQyR1BvX1F5dExuQVJHVlB3LTJGNE4zbkhDcTFXYXVYbndfWDBEU1Fld1FncTN4cVFITWx4RGs1Zm0xc0U5R0pNLW9vZzJGYUlYWVlmaU1mN9IBhAJBVV95cUxPUDE0Smc2ZElnTlQ5eFlYRWQyUHVfUkYwcjhoZmVfeTF2anF6bG85TFc5LWVTbzdlRm5YcThoZFYtNWFKRlRVbzhYVGZUSmNxMWxRc1laZWtvUmxVVEE3SnQ1dTllMGRQZW02aHBVaW90S0NXdGgtaGcwSGNUNm90T3hjbE1rOUVTV2Y0UzRaQWRadXJDUDhiX1VLa0lPMTNMeUVOTEpBVzZLS3BGLU5sWGJfYVc3YnhpT21icXNsTWpjV0tURjlMNDZDU0dsV2FMdzVBRzhqVS1uQW1vMGE1Yk5IZmY0QVVvOEQ3Y3FmTDc1TjVGQWhwRTFkRzJpelg3MnV5TQ?oc=5",
+      "fecha": "2026-12-24T20:23:19.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "Fondo Milagro revisará contrato de demoliciones tras el terremoto: qué dijo su gerente",
@@ -109,12 +181,66 @@
       "consulta": "\"Fondo Milagro\""
     },
     {
+      "titulo": "Gobierno De la Espriella estableci&#243; estas nuevas reglas para reconstruir viviendas afectadas por el terremoto del 10 de agosto",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/12/25/gobierno-de-la-espriella-establecio-estas-nuevas-reglas-para-reconstruir-viviendas-afectadas-por-el-terremoto-del-10-de-agosto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.zHi2DSG8YKWU6YyRlCORdw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-24T16:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Gerente del Fondo Milagro asegur&#243; que revisar&#225;n el contrato de asesor&#237;as en demoliciones con firma sin experiencia",
+      "medio": "Diario El Pa&#237;s",
+      "url": "https://www.elpais.com.co/politica/gerente-del-fondo-milagro-aseguro-que-revisaran-el-contrato-de-asesorias-en-demoliciones-con-firma-sin-experiencia-2458.html",
+      "imagen": "http://www.bing.com/th?id=ONUT.HNJrxjzvJNGFHU3Ju6NDBA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-24T15:43:00.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
       "titulo": "Procuraduría requiere a Fondo Milagro por contrato para intervenir edificaciones afectadas por terremoto",
       "medio": "Hora 13 Noticias",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FWTh2a3lSd0dTbWRNWXp2ZTlNSHFUcXZ2ZTZ0eVJKbTNlcDZ4TzlzRkFXSHd5LXpiR0xtTWREeHVyekszVU4xTVFyeWlzdHo1QlkxWkZ6MTJ6STd0SmFuYlphRnZuR1QxaFRoY2phd1lJUllWekkw?oc=5",
       "fecha": "2026-12-24T15:36:33.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Gobernaci&#243;n de Antioquia e Hidroituango anuncian ayuda para reconstrucci&#243;n de viviendas rurales afectadas por terremoto en Risaralda y Valle del Cauca",
+      "medio": "El Tiempo on MSN",
+      "url": "https://www.msn.com/es-co/noticias/otras/gobernaci%C3%B3n-de-antioquia-e-hidroituango-anuncian-ayuda-para-reconstrucci%C3%B3n-de-viviendas-rurales-afectadas-por-terremoto-en-risaralda-y-valle-del-cauca/ar-AA2kidvQ",
+      "imagen": "http://www.bing.com/th?id=ONUT.GUK7-dKzo8O0sUZvFiUDpg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-24T15:17:35.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Gobierno y fundaciones entregan apartamentos en Pereira a familias damnificadas por el terremoto en Risaralda",
+      "medio": "Pulzo",
+      "url": "https://www.pulzo.com/economia/vivienda/reconstruccion-de-viviendas-en-risaralda-entrega-de-apartamentos-a-damnificados-en-pereira-PP5388254A",
+      "imagen": "http://www.bing.com/th?id=ONUT.Asfwsca3GkR8-9Qoqt7-mw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-24T15:16:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Primera dama entreg&#243; apartamentos a familias damnificadas por el terremoto",
+      "medio": "El Nuevo D&#237;a",
+      "url": "https://www.elnuevodia.com.co/colombia/primera-dama-entrego-apartamentos-familias-damnificadas-por-el-terremoto-542473",
+      "imagen": "http://www.bing.com/th?id=ONUT.RgAJBV1VrcEGw-7gzlvqNg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-24T15:03:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Terremoto del 10 de agosto: 596 familias damnificadas podr&#225;n acceder a vivienda de inter&#233;s social, conozca el listado de beneficiarios",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/12/24/terremoto-del-10-de-agosto-596-familias-damnificadas-podran-acceder-a-vivienda-de-interes-social-conozca-el-listado-de-beneficiarios/",
+      "imagen": "http://www.bing.com/th?id=ONUT.eVB4_vxJ2wTrqlDTlj7bSg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-24T14:46:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
     },
     {
       "titulo": "Procuraduría pide al Fondo Milagro suspender entrega de contratos a su firma asesora en demoliciones",
@@ -131,6 +257,24 @@
       "fecha": "2026-12-24T14:20:00.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Damnificados por sismo en Colombia pasan Navidad en carpas entre denuncias",
+      "medio": "teleSUR",
+      "url": "https://www.telesurtv.net/colombia-damnificados-sismo-navidad-carpas/",
+      "imagen": "http://www.bing.com/th?id=ONUT.vRtlR5dBSGfN8NGVM7tlPw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-24T14:03:00.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Procuradur&#237;a le pide al Fondo Milagro frenar contratos a firma de demoliciones; gerente ya tom&#243; las primeras decisiones",
+      "medio": "El Colombiano on MSN",
+      "url": "https://www.msn.com/es-co/noticias/other/procuradur%C3%ADa-le-pide-al-fondo-milagro-frenar-contratos-a-firma-de-demoliciones-gerente-ya-tom%C3%B3-las-primeras-decisiones/ar-AA2kiCsa",
+      "imagen": "http://www.bing.com/th?id=ONUT.vRCH5CvDBONU3eXRJV0PYQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-24T13:34:40.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
     },
     {
       "titulo": "Shakira anunció 33 escuelas para reconstruir la educación en el Chocó tras el terremoto",
@@ -162,6 +306,15 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVG53VnVMazhiZ245RzBva3lqaTZlTVQwUTdKVXlwd1VOMHBmVWtrZnllTmMwbUR0a0JCTnhVLUlHU1dkVlVGckFKTjdZYVQwYzdGTkNoNHF3dG1NZndtWlJITkxMLVZYM3lubmVOOE1kd2ZLRXVuV2NFdXVfQUlPSDByWnpFcnU1T3kwTlN0MWgtYkdsZ2lZZFdKeWszek1vMXQ3b0V4SUY0ZzZfTHpIRzliWUU1dWw5LTlkNlhB?oc=5",
       "fecha": "2026-12-24T13:02:29.000Z",
       "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Fondo Milagro revisar&#225; contrato para demoler zonas afectadas por el terremoto",
+      "medio": "KienyKe",
+      "url": "https://www.kienyke.com/colombia/fondo-milagro-revisara-contrato-para-asesorar-demoliciones",
+      "imagen": "http://www.bing.com/th?id=ONUT.U6p8z1Eh6BYy4_sJIdlmQQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-24T12:59:00.000Z",
+      "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
     },
     {
@@ -226,6 +379,15 @@
       "consulta": "reconstrucción terremoto Colombia"
     },
     {
+      "titulo": "Fondo Milagro revisar&#225; contrato de asesor&#237;a para demoliciones tras alertas de la Procuradur&#237;a",
+      "medio": "Agencia de Periodismo Investigativo",
+      "url": "https://www.agenciapi.co/noticia/gobierno/fondo-milagro-revisara-contrato-de-asesoria-para-demoliciones-tras-alertas-de-la-procuraduria",
+      "imagen": "http://www.bing.com/th?id=ONUT.GizmrfbknoXY-F3AeARQNA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-24T11:15:00.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
       "titulo": "Fondo Milagro revisar&#225; contrato de asesor&#237;a para demoliciones",
       "medio": "Vanguardia",
       "url": "https://www.vanguardia.com/colombia/2026/12/24/fondo-milagro-revisara-contrato-de-asesoria-para-demoliciones/",
@@ -250,6 +412,15 @@
       "fecha": "2026-12-24T09:44:00.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Procuradur&#237;a pide al Fondo Milagro evaluar la suspensi&#243;n de nuevos contratos con su firma asesora en demoliciones",
+      "medio": "Portafolio on MSN",
+      "url": "https://www.msn.com/es-co/noticias/otras/procuradur%C3%ADa-pide-al-fondo-milagro-evaluar-la-suspensi%C3%B3n-de-nuevos-contratos-con-su-firma-asesora-en-demoliciones/ar-AA2khgFi",
+      "imagen": "http://www.bing.com/th?id=ONUT.ukGI56S1kncUskqFBXoHXQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-24T09:43:48.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
     },
     {
       "titulo": "Navidad entre carpas: la esperanza resiste entre los damnificados de terremoto en Cali",
@@ -584,6 +755,15 @@
       "fecha": "2026-12-23T16:37:16.000Z",
       "depto": "Nacional",
       "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Gobierno de De la Espriella reglamenta reconstrucci&#243;n de viviendas afectadas por el terremoto del 10 de agosto",
+      "medio": "CRprensa.com",
+      "url": "https://crprensa.com/mundo/gobierno-de-de-la-espriella-reglamenta-recons/",
+      "imagen": "http://www.bing.com/th?id=ONUT.aZL4jVobo6177vyDQ7DIOQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-23T16:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
     },
     {
       "titulo": "Reconstrucci&#243;n tras el terremoto: empresas han movilizado $222.894 millones y aseguradoras pagaron $3,11 billones",
@@ -1534,183 +1714,6 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYUdUVFFjMHFQX0pWbjRFaF9FdTRNSkUwd0tycEVrdTJpQlpNUUNoU3p5NnoyN1FlbXdwQUNYblNKS0cxSWdKOXR1eGh1YkNTWEhvTkwzekR6bENaWnp4YUlEYmJBWmo4cTEtaGM5NXYwWWdWdUw4RkUyaWtTY0hJTHRjWl82OWhDMUE2RDFMbF9KOENjSTExclpWMnRPUEx6Y2R2Y1JyRWpMcDZMdVlvTWIwcmRqQmJIdkpGZmxBMXNfR1VoOUVCdNIB3AFBVV95cUxNb2o5aUpldmxqUEFRdzdVNGVpT1RhS3J4a3JPVW0weE53cTVKU21TalVibllYeWZwNF93Rk9ZLXA2dWZpYW1OZ1M5RmpHM0ctb2I2by05QnU1aExXX1JpQmpYZXQxNnc0U1ktZUczRFZqdWhsTEdWV3BkUkw3aXFFMkRGWDJfdW9zaF9MdXJSWjVyTTlDNjJFbmtULS05S0tqR3dobmtkQXRPN2YxczRVeTZIZHY2ZGtlaXBWS0l5ZW9leGxhQ3ctU29qeS13SlE1UkpiRmZGeC03Rm5h?oc=5",
       "fecha": "2026-12-19T20:45:48.000Z",
       "depto": "Chocó",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "El terremoto que fractur&#243; medio pa&#237;s: cuatro meses entre dolor y esperanza",
-      "medio": "El Tiempo on MSN",
-      "url": "https://www.msn.com/es-co/noticias/otras/el-terremoto-que-fractur%C3%B3-medio-pa%C3%ADs-cuatro-meses-entre-dolor-y-esperanza/ar-AA2jXv0s",
-      "imagen": "http://www.bing.com/th?id=ONUT.qKDqz1YoyNltynVUmRQZTw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-19T20:01:00.000Z",
-      "depto": "Nacional",
-      "consulta": "damnificados terremoto UNGRD"
-    },
-    {
-      "titulo": "Terremoto en Colombia: cuatro meses entre dolor y ayuda",
-      "medio": "estrelladigital.com.co",
-      "url": "https://estrelladigital.com.co/nacional/terremoto-colombia-damnificados-ayudas/",
-      "imagen": "http://www.bing.com/th?id=ONUT.91kX-OaFFyxTL08n736ZRQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-19T20:01:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Terremoto en Colombia: el alcalde de Manizales dijo que la ciudad se levantó en tiempo récord",
-      "medio": "Radio Mitre",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdTQ3THZVbzQtQ2prc1F1a25lTFhkRFBXMUJXLThjdjNXOWpka09zUDZnaUpoMVByNUViSUl3NUFULUhmTVROMnFXNHloc2NXRFJTOVNibFNSRy1TV2pKb255eTVvOHQ4VTJsT1ItWjNBSXRBXzJTTzk3TUpDb0lSVFJEUERoRWViSmxHVjl1WnVQRVhoc2QybWIxaVVoRDlCOVMzMnZvOTkyTkM2VDhoTFkwRHo5ak9IUi1BM2JFMVZtMU9zejZXSkthbU9URU5vUjMxWGxtSkhHTE0?oc=5",
-      "fecha": "2026-12-19T17:55:52.000Z",
-      "depto": "Caldas",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Por cada cuatro pesos para la reconstrucci&#243;n, tengo uno: Luis Felipe Henao, gerente del Fondo Milagro responde por su gesti&#243;n",
-      "medio": "El Colombiano on MSN",
-      "url": "https://www.msn.com/es-co/noticias/other/por-cada-cuatro-pesos-para-la-reconstrucci%C3%B3n-tengo-uno-luis-felipe-henao-gerente-del-fondo-milagro-responde-por-su-gesti%C3%B3n/ar-AA2jYelt",
-      "imagen": "http://www.bing.com/th?id=ONUT.r-hwlRGM_BxXKP1RciLepQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-19T17:05:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "La Navidad llega cuatro meses despu&#233;s del terremoto: expertos sugieren acompa&#241;ar a quienes a&#250;n viven el duelo",
-      "medio": "La Patria",
-      "url": "https://www.lapatria.com/salud/la-navidad-llega-cuatro-meses-despues-del-terremoto-expertos-sugieren-acompanar-quienes-aun",
-      "imagen": "http://www.bing.com/th?id=ONUT.2RsUQVsR9wfFVw0Xyz4x9A&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-19T16:00:00.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Aseguradoras desembolsan $2,87 billones tras el terremoto: Risaralda lidera la recuperaci&#243;n",
-      "medio": "emisoranuevaepoca",
-      "url": "https://emisoranuevaepoca.com.co/aseguradoras-pagos-terremoto-risaralda",
-      "imagen": "http://www.bing.com/th?id=ONUT._L2Gg1xB4B8SfYXYbWI8JQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-19T16:00:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Inició paquete de 36 demoliciones del Fondo Milagro en articulación con la Alcaldía de Cali",
-      "medio": "Alcaldía de Santiago de Cali",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVFdMVmxmRjFST3A5TU1nOEdENUt0d1BTYkY1bGJfVWRRS1JIMEg0TkNfNGFyNXBPWEl6bm1nU0FVS1BhQllpdUZIMHN6TzdVU21ySDFFSUEzVWdRbVJQRmg2LWZERzZWNWc5NFFIeDlQYmF6U0V5LVVzOVRhMERHNDN1eXlQTDU0MkxiRDh3elY5bzMtMnZRMWVfaUNGTW9qNTJJM0l5a0tkclF6RW1jbU9mbjR3SFBtOXU1LUpqZ0h6aElFZFN2RlpXdW1JY3h3a0JB?oc=5",
-      "fecha": "2026-12-19T15:13:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Damnificados del terremoto: lo que cambia para reconstruir",
-      "medio": "Minuto30",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV1NHY2VnN25pcUlpRlBwbkh0NTZQMU91ekY2UV9fX2doRUk1Y3F3aktGRGpzQkRrZllVUFpxSnQtdXJLcU1YaVR0UTRsNGJVY0Y2dmRUWUZPMHN5R1hLVTJaVGhPTW9IeVpaa05Tb2kyWElFek9FM2tlNkFfR2pfdEwwUHM1aFd6dW5Wb2JtTHBBUQ?oc=5",
-      "fecha": "2026-12-19T15:11:32.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Gerente de la reconstrucción en el Valle: Juan Manuel Muñoz",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWVBMa3M5bVJwMnVYd0ZKVElZWkxJNm1UOFgzN1dDbE45RFFPeXBETnpZZWx0QTN3ZndVSldheWNGTUR4czJhMGpURlNQOTdxZWtIWjZLTEhVNjUxRUh2NS1XSGVxLUdUY2tuQ0NBYmw5SF9RLWIxN19hXzY2c0pnV1Z2dThpREtWejNWRk5qbFVpSkRtQkFLR04ybTREaGlDUkR2aXhWV0FDZkxaZHBCQjRBQmwwa3pfRmpMaFJB0gHIAUFVX3lxTE5uUEpwbzZPZFZ3anFDeVNpZEt2dUxiQ2VJVGtfYkVNUWRPVGRUWkh0alU2NDYxaEVuUlNNM25rbTAtMHNFRHE0OTNUOUluQThNTnI2TnUxcWVOdmtpb2UyeWxnTERPMWp1RzBMcDNZVWdFMkdQTWxVWHRPX0w4ZkR2d1ZENDNiRXJlTE1QQm5kb2lFR3I1bUpJNkJJTU9wNjAtTWtIY1lNMklsTVEyTUxmQjZyQk50Z0Y1LUlmLVpwcHlXb1JVYzMw?oc=5",
-      "fecha": "2026-12-19T13:00:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Redensificación en Cali: modelo de Eder para reconstrucción",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0xGTFRrd2FFUHpJSzVsRzhkQ3NoYVRZNEhySDdkZ3VpcTlTMHdpZTVIeUFhOWR2dW1yR1hSVnRsZ2wwWGZ4VFlTVUt5SnB3dHJIQ3R3SkJiTks4TGNjZkhXVUlBeGZ5enFIcnBMQnNIemJDQmdUc3lRRXh1dUVLUlhUT041Q0lMMVdzWkFLUldPbUFETnliaHFsTFFFd9IBqAFBVV95cUxOQjV0dXZWd0xCSktmYUkzR25zNnJ2QkxmVTlMQU1ZdXZEWWxCMy0xelhuM3lFS3JYNDBRVjFwMzR6SEgxVnpKb1JFMHIxbWN1ZFpMLVpKSWJoZHNrYk85NnYyNDV5ZzZ1ZlJfZzlmRHV3UXhHd25rd1FRaUZVazl0N0dfdnlIYW9HVThhS1QtVGhLSmlRSWdRVHBETWMyS1hRX0pXVnlGSnU?oc=5",
-      "fecha": "2026-12-19T13:00:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Lecciones del terremoto en Cali: reflexiones para la reconstrucción",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVjdpRXRIOWRQN3dWSzJjRlVOVFQtXzZBbEhycjM3RS1NSnJkMHpoUUZNQXRITHdvMHRGNy10Zkk4RUNITXMxQWxBcmpPWWpvVGhKaFQ5RUNqZVlQRVh5VWNjVWU4N2xlVVFXamU2ZnlZQWEwWWp6ZzFiMmRrSlltd0R1QWVuNDEwMnVmMFJ6elFmN3hoNTV5aWU4NXF0RF9rZDJkSUJKX2xWUzJpVnfSAbgBQVVfeXFMTnJUeXJaZ0JmREc5TV9IUld2UkFZT1pCZW9Qc1A0WjlaT0YtRGJsMG0zdEdkaGwwV3pHRnRVbktQU3FDbzh3Y0dfZmpBdWc5dDNkQlBYUENzVkVuSVpoR2tJRkF5MFpqNkhyMlVpX2ZUbmFUMk9xUmlBZzlNN0FZcVVaMV95TnRONEZCdXNnRGRSOHZsZWlBQW9vTi1hWEdaN2xDTFdKTHpUdTZmd2VOTVlrWXBQdmRGZw?oc=5",
-      "fecha": "2026-12-19T13:00:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Cali avanza en la demolición de 16 edificios afectados por el terremoto, vea las zonas",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9scWdGRlAtWTQ2d29RZURDU1pQWjIwaF9DVE9SdHdGTmd3UENabl9YYzRyYUE1NGoyVjhWaVd0cFZkcUNVa19xV1piSmFWa2lncklsOEFmeEI2UkhBT2lXa0tJNVl1V3Nib0lUdGtUcTRuSXFmV0Jj0gGCAUFVX3lxTE9QOHM2YXF2XzdUX3U4elVuNVhTMTlnMmw5T01NX1Y3NjEzcEV4N05oVHNSTjFjRmp3eHdyc2VTMXowN3hpZnd4N2FobVJxcTR6WDBSUGxwa2Vkb3VFVURhRmlQMkNCVmlJdUQzbFNGQ1lDd2VaSnlvbko0MGhGV0FGcEE?oc=5",
-      "fecha": "2026-12-19T13:00:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Inmuebles para demolición en Cali aumentan a 36 tras el terremoto",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Hb3kzWG1JOE9OZ1ZVbzBUSWJVRDJWYzQ5OVVRX2daU2UzMzRQYjlIZ2ZsdU8yUVo3QnZhejZoUnQ4Uk1OMTFfSXRJeTVzTUtBTV84VUM1Y0UyMHJnUVFKMFR4NUctTFk5X1VGTzViM1VmVUZhNHNYUXhn0gGEAUFVX3lxTFBGWWxCWlJNTUFlVE12QTVWc0lKTk1CTktUQmZsaEp0Nm5qSVN1S3c0UTZxU09HdXRvRTVmS2ZwaTZKdllraWw0SWpEOEliUVRVZGVzS3ZFcXZpUXBaQ0ZVbWlnZDh0RkI3UXpKT2dCczNEOE5mLWpfS0k3M1FKNzEyUmM1Xw?oc=5",
-      "fecha": "2026-12-19T13:00:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Escombros del terremoto en ecomateriales: innovador proyecto",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWNHUEtSR3ZZX0FwRVNHTTlmMzdxc1ZsdU5QX1lzY2QwMnRRY2hrSTY4TVV4R1hFaTM5emFDaW1mdWZ3OE81N3NKLW4yd2lDclRPQjN6VTNqWUQtUU1BcTdHUHNwNWV1aUpJY0pqZVNjTmE3Q2pMVHRjSlFMaURneDZqMDFEcTJfQ3QxR2dWcDUxSjA5VDhTStIBowFBVV95cUxQRk1fTmFkZlZ0SXVHYXZDNWctWXQ4b09wVGpkdFhQaUNKbjcwTGtYaWdBZlYwZ3JCMEdmVV9DcC1GYkU3ZWVOTWlRRVFDeXp5WVo2QlZaOHRHMmhvcktiRnpSRkN4WEhMQndBWlRrMk5vLV9IWEVBeHAwRi05aUFJS0xHMmZaUm03WGJLQnUtdy1ESE1PSndPS3BkM0g3NE5rU3Yw?oc=5",
-      "fecha": "2026-12-19T13:00:00.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Alcaldía de Cali asumirá la reconstrucción de las torres de Chiminangos afectadas por el terremoto",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xTlg3MExOUDZNU014QVdmeWVkSWpBMVItTTFGV0t2dFIxOG5tOFdNNXloZVB6dVRXd1pnbjNuUUZEeER2eWJjWkE3dEFLa1k0QzBQTEpfRTE1V2Ywc0FXMzljRE1XeGJzdFdYQjJ5dV9jaHAwNDBaZzhrWV9mWmfSAYoBQVVfeXFMT2x4VXpEQ05qazZYeWFsSUVnWjZCVjFnRXE5UUFVckVmSjBvZHdDR1AwcjV1bVlzT2l6TzJ1QTd1azU2OXZNYVdxY0Jab2l4dnVKa1JFeVpDYlI5ejRrLUpIRVFrNlBuYklKUmlSRm1qRk4xQ0UxWS1QWWVsaDBqX3NJdjJaWU1FY2hn?oc=5",
-      "fecha": "2026-12-19T13:00:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Minvivienda pone la primera piedra de macroproyecto de vivienda de inter&#233;s social para la reconstrucci&#243;n de Pereira",
-      "medio": "Minvivienda",
-      "url": "https://www.minvivienda.gov.co/sala-de-prensa/minvivienda-pone-la-primera-piedra-de-macroproyecto-de-vivienda-de-interes-social-para-la-reconstruccion-de-pereira",
-      "imagen": "http://www.bing.com/th?id=ONUT.pbSWvNEz9msWTX02_Kbjnw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-19T12:49:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "“La ciudad se levantó en tiempo récord”: alcalde de Manizales entrega balance de la reconstrucción tras el terremoto",
-      "medio": "Revista Semana",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZ1RSMjhncFRpWktibWdIQWhhRGx4Q2FCTHVBZG5haHRfZ3VtQWFvVjBhQ0REVUhRNUlVMHhFbV9namdabXNpN1lmdTJmMENBTnExblQ5bnIyMFVNM0F2Zkc1WXhiWXNCUXNkTXlTYkQyUUs4aGlJM1kxaXlrRnJCX0NaaHdkVDhxRFZUdlhrQ25QVlVDZVRCcjF3RHdUYXNxQzJKem43dXVsaFQ0Y3g0ZUQtTVZzVFpwbTBuQTJTY3dfWEkxck5taEhyMFd0QjZha0JKZllXLTZ4WWFIaHBTUnFTNUlldzg3WGpZcUhZc3BZU3pEVFBUM1E1M1jSAYICQVVfeXFMTjczUlRZanNDNFBKSE54Y3lfck0yaTVjUXVTaThWNkVMaFhRZVBRZTZsb0tJQWRzSk02a2stS0t3RnYzbjRhdW15MlpuVUNjeGJTR1lnYkEzS0FTVUhEU0o0NXVYbWxmOVBJSk1USVk5X2RIZkpCeENfbnktdVZUYXlpS3JmMTVaeW5FdTM0anVVelZsaFRYTFFySHpMNEx6QjdNY2NmVDkwd2xTalJ1anhZR01oX01NZmhiRUFrbGlyLUx5YnhaMm1CdHZnVG56SWdrcnMybW4tZEFvSFFNSkt6STN2ZnBWbnFxLXBfVGpRRU14LTRUYzVlUElCNnpncXJn?oc=5",
-      "fecha": "2026-12-19T11:01:42.000Z",
-      "depto": "Caldas",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Del doble terremoto en Venezuela a la riada de Nepal",
-      "medio": "La Prensa Panam&#225;",
-      "url": "https://www.prensa.com/mundo/del-doble-terremoto-en-venezuela-a-la-riada-de-nepal/",
-      "imagen": "http://www.bing.com/th?id=ONUT.io5IX7-OJshVJ4XDG0skfg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-19T10:22:00.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "Terremoto en Colombia: el alcalde de Manizales dijo que la ciudad se levant&#243; en tiempo r&#233;cord",
-      "medio": "Radio Mitre",
-      "url": "https://radiomitre.cienradios.com/internacionales/terremoto-en-colombia-el-alcalde-de-manizales-dijo-que-la-ciudad-se-levanto-en-tiempo-record/",
-      "imagen": "http://www.bing.com/th?id=ONUT.JlSj58BFcaxyzArU2wud5g&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-19T09:55:00.000Z",
-      "depto": "Caldas",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Kike Sarasola pide ayuda para reconstruir la fundación de su madre, devastada por el terremoto en Colombia",
-      "medio": "El Economista",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQOXhJd0h2UzZFUVRYNVpHVl9QWFBXeEF1ZWZRVWZBa2dpZ0VGdEVoUEdITkpGUE45ZnZMU1Y0c0NNcTl5QVJsUW1RN1ZmaVJ2TXpvVkJpSllJRHZQdjZnUjI2OFpZWTBRYms2X3hqRG9NcTdhaXFJUC1yYUJwbGZmTURoamJzMHBmUUoweHdvbDlpbTFXcmtiZ1A0UHZFNzJYZlU0X0pBRE9xVi1fZVZmTkZYemlMa0JWRnBiR2phcEpFZDR3TDJSZnlWVnlXVnVxQkNnYVpfMnJuZndiZzNtQmRGX2V0WmpwMEZBaDh4ZHpZX1ZsRHVPblJUYngzWWI5NXVqYk9NdXpGM1FSV3fSAfgBQVVfeXFMUDdzZS1xZXU0RnBjQzhnQWN4ektsYl81Z3N1c2JIaVlkN2tnTGhSX3ZNMGduVVoxbGhzOW9iLWM5UzU0dW5YSlRhMmp2TFItVS0tRGN4UWtESkU4Sm1ZS3pvRHhDcFZSTkZfSWZvQU4xTlBNdE5RTlc2d2VvYV9ZLVhsWlJpWE1Semw5d2dDUUMzYzVpQmdJczMzVnduSVNlYS1wTXNnLUZ4OERZNUdkQko5bG9FV29VRHh1WGRraTBmXzU3cmZXSkpVS3BaclA1b0E0dzgxblVDQWRTY2tVMXVkbnpDSU9IYVZsTktDa0gzcTNxMVh2V3g?oc=5",
-      "fecha": "2026-12-19T08:00:32.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Desde Boyac&#225; enviaron 200 toneladas de acero para la reconstrucci&#243;n de Choc&#243; tras el terremoto",
-      "medio": "Caracol Radio",
-      "url": "https://caracol.com.co/2026/12/19/desde-boyaca-enviaron-200-toneladas-de-acero-para-la-reconstruccion-de-choco-tras-el-terremoto/",
-      "imagen": "http://www.bing.com/th?id=ONUT.wI7ndU6xR6A_p56g8Lli0Q&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-19T07:45:00.000Z",
-      "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
     }
   ]
