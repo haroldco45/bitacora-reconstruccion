@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-26T14:33:23-05:00",
+  "actualizado": "2026-12-26T18:25:01-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Procuraduría pone bajo la lupa contratos del Fondo Milagro con firma sin experiencia para vigilar demoliciones",
+      "medio": "El Norte",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQW5SSWxqV0lsU2FGTkFtazVVUXp4UUthbGJ4LUlhQWU0eXpCclNnMmQ1Tm54NHJIMEprMzNMWm90QzJBakpINTd6SnAwQXVBalNnYnhWcXlRSXFNaFM4bWYtX2xEeEUzbHFyZGFRaWpOU3ZKbzJFVFN3QXdiaXduVnNJeXZwU2k2aGZxak1xdWliY0N0RXQzMWhaM3ZyQm5XRkx0bjFmc1RWc1ZabGR0bUtHWVFDNnFBM1RzLTc2S1hFMDZzTmMwLXlIRWRndnc?oc=5",
+      "fecha": "2026-12-26T15:50:49.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
     {
       "titulo": "Gobierno de De la Espriella fija nuevas directrices para reconstrucción tras terremoto",
       "medio": "Uruguay Al Día",
@@ -18,6 +26,15 @@
       "fecha": "2026-12-26T08:53:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Procuradur&#237;a pone bajo la lupa contratos del Fondo Milagro con firma sin experiencia para vigilar demoliciones",
+      "medio": "El Norte",
+      "url": "https://elnorte.com.co/procuraduria-pone-bajo-la-lupa-contratos-del-fondo-milagro-con-firma-sin-experiencia-para-vigilar-demoliciones/",
+      "imagen": "http://www.bing.com/th?id=ONUT.ZTKgx_skSK2uCGJw20nVEw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-26T07:41:00.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
     },
     {
       "titulo": "Gobierno de De la Espriella fija nuevas directrices para reconstrucci&#243;n tras terremoto",
@@ -496,6 +513,14 @@
       "fecha": "2026-12-24T16:43:58.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Escombros del terremoto en ecomateriales: innovador proyecto",
+      "medio": "Diario Occidente",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWNHUEtSR3ZZX0FwRVNHTTlmMzdxc1ZsdU5QX1lzY2QwMnRRY2hrSTY4TVV4R1hFaTM5emFDaW1mdWZ3OE81N3NKLW4yd2lDclRPQjN6VTNqWUQtUU1BcTdHUHNwNWV1aUpJY0pqZVNjTmE3Q2pMVHRjSlFMaURneDZqMDFEcTJfQ3QxR2dWcDUxSjA5VDhTStIBowFBVV95cUxQRk1fTmFkZlZ0SXVHYXZDNWctWXQ4b09wVGpkdFhQaUNKbjcwTGtYaWdBZlYwZ3JCMEdmVV9DcC1GYkU3ZWVOTWlRRVFDeXp5WVo2QlZaOHRHMmhvcktiRnpSRkN4WEhMQndBWlRrMk5vLV9IWEVBeHAwRi05aUFJS0xHMmZaUm03WGJLQnUtdy1ESE1PSndPS3BkM0g3NE5rU3Yw?oc=5",
+      "fecha": "2026-12-24T16:30:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Cali reconstrucción"
     },
     {
       "titulo": "Gobierno De la Espriella estableci&#243; estas nuevas reglas para reconstruir viviendas afectadas por el terremoto del 10 de agosto",
@@ -1693,31 +1718,6 @@
       "fecha": "2026-12-22T01:57:02.000Z",
       "depto": "Risaralda",
       "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "En Buenaventura se adelantar&#225; la recuperaci&#243;n de 17 instituciones educativas tras el terremoto",
-      "medio": "Caracol Radio",
-      "url": "https://caracol.com.co/2026/12/22/en-buenaventura-se-adelantara-la-recuperacion-de-17-instituciones-educativas-tras-el-terremoto/",
-      "imagen": "http://www.bing.com/th?id=ONUT.D6QYtsfFo6GbbTqZvjMFKA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-22T00:25:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Pereira tendrá un colegio público con aislamiento sísmico y monitoreo estructural: así avanza la reconstrucción del San Nicolás",
-      "medio": "IFM Noticias",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWEc0bnBoRHp4SVNQY2ZSTTFMcDlyY041ZE5zMWdidk9sVHJZVGNoMXpUYjdYakZ1cEU5clNqVUdVaURvbFZuWDRmcmFyZXR1WFJlODBSRlNXTU1SaTNsS3VmaUQ0cmNoMmFRaWxPY3lfb3lxd2pDRXNSWW9QbHRGcVAya2NZQ1pJQWphUEh2b0ZsMEhIc29WMWU3WXFBWnFoaWM3cU51ZmY1VlBKdXU3SjVRRmU4UQ?oc=5",
-      "fecha": "2026-12-21T23:45:25.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Terremoto en Colombia: Cali sumó la ayuda de Bogotá para reconstruir la ciudad tras el sismo",
-      "medio": "Radio Mitre",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaGR6VnN5WlBDaDJDX2MyNlBjVS1iOGVxMXI1SDRYX0hDMnd3V0I3N2JMSFF2QVhZOU5RNzdPSnFENjVsLTBGNGxwMzhwdTRDMjRGRHBIbkRGdzNWM2I3aHZpU1lpSG9oZUR0VW9XREdmaVFQdFZNR2xkR3E1bDVEN0V2QnV0bFVDRE5uMk5IekNoWFoyMExNaGd3ZUFCb21vU2d1eHRheHFTeW1XN0Q3QVVrTmlBU1ZsS0VmdG1OYlBsRUR0dmNwU2lJcWlaLU40YjZJVUJ2REkzdw?oc=5",
-      "fecha": "2026-12-21T23:26:56.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "reconstrucción terremoto Colombia"
     }
   ]
 }
