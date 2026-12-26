@@ -1,7 +1,24 @@
 {
-  "actualizado": "2026-12-26T10:04:32-05:00",
+  "actualizado": "2026-12-26T14:33:23-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Gobierno de De la Espriella fija nuevas directrices para reconstrucción tras terremoto",
+      "medio": "Uruguay Al Día",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdzNqVDBWWlNuR2ZDUzZZSks2NlFNaGJ6eV9Ra0VLQVlTeXV2aDVnYWhjWEpNeFdjQ1JtalRsdGNGd2x3TVRkQXVIeHFDaWVBUko5OG5ENXVKbzZjT3Fid3ptcUlBbFhnRjJZZG0tTW1mb2ZXN1N2MktoYkprLVVHdnY4bFZzTVRmdVJzODNVLVhpWGNacnJuUHdENUcxR3RXcUVEdWNWUldaRlk1MGVNR1pHN2NkUQ?oc=5",
+      "fecha": "2026-12-26T11:01:49.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "(ESPECIALES) Alcalde del a&#241;o. Alejandro Eder y el desaf&#237;o de la reconstrucci&#243;n: Balance de una gesti&#243;n marcada por la crisis en Cali",
+      "medio": "ifmnoticias",
+      "url": "https://ifmnoticias.com/especial/especiales-alcalde-del-ano-alejandro-eder-y-el-desafio-de-la-reconstruccion-balance-de-una-gestion-marcada-por-la-crisis-en-cali/",
+      "imagen": "http://www.bing.com/th?id=ONUT.jFQNW32Kv5boxW-xcgdiNQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-26T08:53:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
     {
       "titulo": "Gobierno de De la Espriella fija nuevas directrices para reconstrucci&#243;n tras terremoto",
       "medio": "uruguayaldia.com.uy",
@@ -1701,22 +1718,6 @@
       "fecha": "2026-12-21T23:26:56.000Z",
       "depto": "Valle del Cauca",
       "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Constructores del Valle conocen cómo acelerar vivienda tras el terremoto",
-      "medio": "CW+",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYXpLT3hmSFVteHRLZ2dFT2IwRTM1VVp1Rm9WV2NRQkpiZldUMWJyZ1BaZjIzZHVuZUt6VDNKQ2EtT3Y3T0VLRE9zSGRHWVpuRlo1S3FiMkRyMjdhSkNYUVlIMnBhb2JyUkltQW5FS3N5TlF5VjU2b2JQQmpWSm43enZOUF9ob1puY2paRTRUc2txbzdrbm9QYkg0T2ptUQ?oc=5",
-      "fecha": "2026-12-21T22:45:00.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Gobierno busca acelerar proyectos de vivienda para damnificados por terremoto en el Valle del Cauca",
-      "medio": "Hora 13 Noticias",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01ME9MNV9WOWE4Yl83Y1pfYVlrSDhYSWIwVlVQRkRkQXA4NVhXZUFHa212djB2c1JKU2RGbU1TS21PV1FheEFVLUtDblQxODljcVNJNW5BVUJsSDNVRnNuUm1COXp3ZE5LUUdtZWdKdG92cFgzdXJVZENSN0xScVk?oc=5",
-      "fecha": "2026-12-21T21:39:13.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "viviendas damnificados terremoto Colombia"
     }
   ]
 }
