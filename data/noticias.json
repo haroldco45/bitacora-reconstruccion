@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-25T16:26:42-05:00",
+  "actualizado": "2026-12-25T20:30:58-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Hidroituango destina $20.000 millones para reconstruir 200 viviendas tras el terremoto",
+      "medio": "Nos Cogió la Noche",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR3dOUjYzWkFYZGdudk93ajdVbDRFT01Ud1F3Z29RRkxsRktGQzd6V3dQOGtIZVdRNHBmamY3RVA2bnNNeFpGSVFMaThPMVhPSGpaQTg1UjNNUXFVcjNncE8xOHE2dDZ6eHB0TEhZeWJiMk1wSmU1WGEzaUIwTDU1dGZja0JLSmVMZloxSnBxT2w2YzB3V2xIVk0zbVVGSTFYb19PNy1qSG5PX2tFeTlMeWt5T2E?oc=5",
+      "fecha": "2026-12-25T22:15:52.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Procuraduría solicita al Fondo Milagro frenar contratos a firma de demoliciones",
+      "medio": "ELHERALDO.CO",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUGFreF9laVhnZk9rd2VrcEdXQUhiaV9iUGR3MFdTMnY1cExuZ3pCQnZuN2lNbmQzWmI1cTRSMVNTODc1dExKdmg4cmFycWg2WDRnVG84WmJkZEpvSlBCWUlqRzZmVEVDQWNGd1I2eXVrUzNremRtQUJsYkZjelpmY3VZNThTUkZLOEtSdl9sekFKSjA1bFVtckJnTGpiVWtoNlE4dDF0LTJHakQwMTZSNGpTMXlTN2NhanVUX3JFLUZqakHSAd4BQVVfeXFMTm5ocEUyNjJpajdrUm84R3ZYNjlFdkFVNU9wc2pESWVWaDN3TzljOGJ5LW5zemxhMWNla1Z6cDlUMm9YNnNfb3dkUmhoZTJGakVIcUs1UGZPUXdET0lkc09PSEpGMDV1d09xSkdWT2l0T2pNNC14UDZjVFZacmczM0RwTmJxQ2ZFcGVwSHpQNWJxcHZuVlhDQWh0U1pVMEliaTU5M1VxaWhoTjZyd3dteTFoUFpTQlNhT3NqY05YdDY5eXhpVGVHeGU3Z2NXQXloOUg4M0QzNVo5anhwbE13?oc=5",
+      "fecha": "2026-12-25T20:00:18.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
     {
       "titulo": "¡Buena noticia! Hidroituango pone $20.000 millones para reconstruir 200 casas del terremoto",
       "medio": "Minuto30",
@@ -25,6 +41,15 @@
       "fecha": "2026-12-25T16:14:58.000Z",
       "depto": "Nacional",
       "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Carlos Fernando denuncia contrato de $7.231 millones del Fondo Milagro con empresa cuestionada",
+      "medio": "Diario La Libertad",
+      "url": "https://diariolalibertad.com/2026/12/25/carlos-fernando-denuncia-contrato-de-7-231-millones-del-fondo-milagro-con-empresa-cuestionada/",
+      "imagen": "http://www.bing.com/th?id=ONUT.YOA-s6dRwYcPsH1cJRXoPQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-25T16:09:00.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
     },
     {
       "titulo": "Terremoto en Colombia: Gobierno habilitó a 596 familias para acceder a vivienda nueva",
@@ -627,6 +652,14 @@
       "fecha": "2026-12-24T10:49:00.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "“Cada aporte fue con el corazón”: así llegó la ayuda de la Fundación Bancolombia y la RedPro tras el terremoto | El Colombiano",
+      "medio": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3UzeXJQaDg1aHZxbDFkNDczbzlqN2c2MVhSd3RYdmZzVm5TYTR3RkpDYV9TNHlTSjZEeTR4VTBPQWtxVHBfdVpITG51Vk9HN243Z1EtS09QNmFfTTVONVoydW8tSVRLQnpwYlNObWtnYnZkdFdnOGZqZzAxX05JQnh0Y3k1QzA2c2xPNWM4YkpOb085eHNERzdYZFZNVE1qSlVhVGdNVnFqSTlmMnZCWXdtaUJzcGFyWE1qRzV2eEJpQ3dUcHlpOWVGQTR0ZGN3eEHSAdcBQVVfeXFMTTF5Rm1LSWpHUjlDVHZ2SUpjTjlxRmpEWkZaZlZSUEhNV2w0ZGhhY2JsREg3UjV3QnExam1HTUJ5SHBzN1V2bklTQll3bGJVdkNrN0lYUGgzRzZKTW52ZG1NOFRmVlp4Q1VRblNyZDNlTDdtdDFEbzQ0cjBJeGtZM2pIdnlkZTVMTlBjXzQzazFsQkJNcDJUQmI1U3ZyYk1ZVHdEejRtZ0NrSHZYdFZDa2o1TjZuaXhRaUVqSmM4YnlMWjRnbGN0bWVWdXJfZl9wT3ZWVzNCTVE?oc=5",
+      "fecha": "2026-12-24T10:22:22.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
     },
     {
       "titulo": "Fondo Milagro revisar&#225; contrato de demoliciones tras cuestionamientos a la firma asesora",
@@ -1679,40 +1712,6 @@
       "fecha": "2026-12-21T16:08:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "MinVivienda y MinHacienda proponen proteger la tasa de deudores damnificados con Mi Casa Ya: la consulta cierra el 5 de enero",
-      "medio": "Mas Colombia",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YWjFWS3pLMnFxN00xemhIM1pHN2tyX1JudEMtanNLMHhhWWNpcVZSMFBEWmpCdWMwLVlScFdUVWFPdzdIOHJ3R094a0Rkb0NObFZ1d1R5dHIxNklZNWhtY1VCSlRDcm55ajEw?oc=5",
-      "fecha": "2026-12-21T15:51:56.000Z",
-      "depto": "Nacional",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Pereira tendr&#225; un colegio p&#250;blico con aislamiento s&#237;smico y monitoreo estructural: as&#237; avanza la reconstrucci&#243;n del San Nicol&#225;s",
-      "medio": "ifmnoticias",
-      "url": "https://ifmnoticias.com/educacion/pereira-tendra-un-colegio-publico-con-aislamiento-sismico-y-monitoreo-estructura/",
-      "imagen": "http://www.bing.com/th?id=ONUT.re7RoUKU50jRd3oTMq0N7Q&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-21T15:45:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Terremoto en Colombia: Cali sum&#243; la ayuda de Bogot&#225; para reconstruir la ciudad tras el sismo",
-      "medio": "Radio Mitre",
-      "url": "https://radiomitre.cienradios.com/internacionales/terremoto-en-colombia-cali-sumo-la-ayuda-de-bogota-para-reconstruir-la-ciudad-tras-el-sismo/",
-      "imagen": "https://radiomitre.cienradios.com/resizer/v2/FLZAQLQJFZBTPBMU2WZELCKN4M.jpg?smart=true&auth=de232fdbec3e1711c1a66eed4787887a3e2b6c177fcb0d8a0f41505e656284dd&width=1200&height=630",
-      "fecha": "2026-12-21T15:26:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Unión Europea visitó zonas del terremoto en Cali",
-      "medio": "Minuto30",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZExjbENpVmhRTjhCNGVhVmx4TmNTRHduRG1lZ2gxYzhYaTVmNWJYcDZHREhfQUZoZWlIWGxRejZHNTEtMmZIaFdOSEk5X2FjLXZ3OW1SdUNJX0xvUDM0LUJUelk2SnhJU1NXSlczU0J2LTgwdWZQUWQzaEdXcDRqSlA5ZEUxZFhOQnp4NGx4M0pGZw?oc=5",
-      "fecha": "2026-12-21T13:24:46.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
     }
   ]
 }
