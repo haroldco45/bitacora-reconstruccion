@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-26T03:13:54-05:00",
+  "actualizado": "2026-12-26T10:04:32-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Gobierno de De la Espriella fija nuevas directrices para reconstrucci&#243;n tras terremoto",
+      "medio": "uruguayaldia.com.uy",
+      "url": "https://uruguayaldia.com.uy/gobierno-de-de-la-espriella-fija-nuevas-directrices-para-reconstruccion-tras-terremoto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.uHC_7sKuxBhyMiB-sUR4WA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-26T03:01:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "Plata de la salud, contratos sin tope y datos del DANE: lo que la Corte le tumb&#243; al gobierno en los decretos del terremoto",
+      "medio": "Cambio Colombia",
+      "url": "https://cambiocolombia.com/poder/articulo/2026/12/lo-que-la-corte-le-tumbo-y-le-condiciono-al-gobierno-en-los-decretos-del-terremoto",
+      "imagen": "http://www.bing.com/th?id=ONUT.j4_ZQ2KvABBwfbjpetSqMQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-26T02:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "damnificados terremoto UNGRD"
+    },
     {
       "titulo": "Hidroituango destina $20.000 millones para reconstruir 200 viviendas tras el terremoto",
       "medio": "Nos Cogió la Noche",
@@ -1699,22 +1717,6 @@
       "fecha": "2026-12-21T21:39:13.000Z",
       "depto": "Valle del Cauca",
       "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Cali demolerá 60 edificaciones afectadas por el terremoto: 36 ya tienen aprobación y avanzan las evaluaciones",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPazdreEdwLXFBZ3JMa1VUR3ZfaG8zOW1IZDNEMkpzOUJZcU1xSjdJaE9PM3l4aW1fLXJmT3dOd3NtQ1RBelRvaWhVLXFCN0Uxd2stNWJJMkpmVWFTcG5Db2ZWZGdUWGZ0LUdiRnkzbk5DcXRWX3RkVGNOM2x3U1NRMkVB0gGMAUFVX3lxTFBHTWkycU1RT0FrUkpYZ0hhNnpCWm9qQ1lSUllrdkV6TzZMNGR0dVo0d1FmUVVKWEZndUlsQTJNMjlJdXZIZWxYZkN6NGNTZzhzUFExQlZwMTR4V256bUJjR29fejBvZkJ6c05tcmdLVFFYY19xN1RteXRldzBzR0I4a0drdHFrMUdWMGkz?oc=5",
-      "fecha": "2026-12-21T21:01:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "#Noti90 La demolición de los edificios Laureles y Ana Pilar, realizada este domingo, marca un nuevo paso en el proceso de recuperación de Cali tras el terremoto. Sin embargo, el reto ahora es avanzar en la reconstrucción y garantizarles una vivienda a las familias afectadas, un propósito al que también se sumó Bogotá.",
-      "medio": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdGloTVdyYzUxaWNvREJ6VTlQZ18tSVVRM0lRMFdiZnZ1R0pWS1V5MnFvTFJVRFN1S0FGQ0pZb0Iwam1CTWtuUjdBNGZZTGw4UElhcEpPei1oMkxLaUNxb2xkLUtjaUZxYW00bEhpLW5ZSnByMDFvMWctMkJ4MmZzdzZmM2VYb2NRYjJtcFhIaFVIbER5UzVaa0MxbFZCaFdoZXhNOUlGMFhSZU8xVlowN2sxeGl1VnZJOEUtQ1AtYURWZGJUbkUtOGpGTU9aNDBQa3BKcmplZnFmcDVkX0E0M1lvdm1WYUF3c3U4?oc=5",
-      "fecha": "2026-12-21T20:13:32.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
     }
   ]
 }
