@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-27T11:48:24-05:00",
+  "actualizado": "2026-12-27T16:15:21-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Terremoto en Colombia: entregaron madera incautada para reparar casas dañadas en cinco municipios",
+      "medio": "Radio Mitre",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaWRBN2ZzNTd6ZWg1aW9qVExyQnJHcFF1anpIdUl6aHRKSjFxcmdOZTQ5SVkzWGJaRmNacEZtal9UWVFOQWpMUjRITTlzYzlqYXNmeGtNMzVFRFJKNy1SREIwNXV1NHdmNl9IOGFjUS1XWmN0dzMtZWNLc0dSdzZhZU1pX3lMLUluSEs1YkxCZ2RETTdaZUcyYkg2TlROOEx0ZnZ3TnNRZTJ3dW0tTkQ2MjZrWXNzNlhOdG5jWUZJT0N5dEpRMEdUUmsyOTVFUXU3MDlBTXdRUVM1dTg0bnRzQw?oc=5",
+      "fecha": "2026-12-27T19:08:52.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "#CaricaturaLP\n\nFondo Milagro\n\nMás caricaturas en www.lapatria.com/opinion/caricaturas",
+      "medio": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUXo5VnBQVDJDZlQ0ZXVNWGhaTmRJcU9XZW13ZFFWbjJtNkVOS0Fsa282clZKcm5lcG1fRC0wRWkxSE9mdUNlb0gzUEJodTNQUFBGY0JSQWZDdFF4UzktamRhcGpXWWx6ODJjTk11Ykx6NlJtd3FTY21MMlhmOUNjQVNNcVZTTUZzVmdqRmV3TXUzVkpDR1ZhSDU1VFVfellLTVFUOVVpandacTkxdm12cGFsSUx1S0RLS1E?oc=5",
+      "fecha": "2026-12-27T18:01:31.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
     {
       "titulo": "A cuatro meses del terremoto, Ana Lucía Pineda anunció la entrega de viviendas a seis familias: ¿cómo avanza la reconstrucción?",
       "medio": "Publimetro Colombia",
@@ -9,6 +25,24 @@
       "fecha": "2026-12-27T11:46:32.000Z",
       "depto": "Nacional",
       "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Terremoto en Colombia: entregaron madera incautada para reparar casas da&#241;adas en cinco municipios",
+      "medio": "Radio Mitre",
+      "url": "https://radiomitre.cienradios.com/internacionales/terremoto-en-colombia-entregaron-madera-incautada-para-reparar-casas-danadas-en-cinco-municipios/",
+      "imagen": "http://www.bing.com/th?id=ONUT.LLwjIbcI-Y1zLElRBtVsxQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-27T11:08:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Corte Constitucional pone l&#237;mites a los decretos de emergencia expedidos tras el terremoto del 10 de agosto",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.com.co/noticias/colombia/corte-constitucional-pone-limites-a-los-decretos-de-emergencia-expedidos-tras-el-terremoto-del-10-de-agosto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.ll6oNxJIV5BGEXx594elbg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-27T10:39:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Pereira reconstrucción"
     },
     {
       "titulo": "Corte Constitucional puso freno parcial a la emergencia declarada por Abelardo de la Espriella tras terremoto del 10 de agosto: anul&#243; varios decretos",
@@ -342,6 +376,15 @@
       "fecha": "2026-12-25T10:02:00.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Una Navidad entre carpas mantiene la esperanza entre los damnificados del terremoto en Cali",
+      "medio": "Mi Oriente",
+      "url": "https://mioriente.com/nacionales/navidad-entre-carpas-cali/",
+      "imagen": "http://www.bing.com/th?id=ONUT.cAwUlZQIMyzeEohg-0k6YQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-25T09:40:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "viviendas damnificados terremoto Colombia"
     },
     {
       "titulo": "Terremoto en Colombia: cientos de familias pasan la Navidad en carpas cuatro meses después",
@@ -1672,46 +1715,6 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcWswYzBFQnNRbmtxUHF1UFhmSTJhQlI0ZFdXYmJIUU9BeVZsMVJiUGlreXpwVkcxcmIyeC05WHhaNVBZSXo1ZHdJYzV3T3BmbzBUYml2Ny1DMS15c0t3RFo0dXFCWmZacFptMm9aUGdxbkMweEd2bVQxX2pSVzk3QUFIUE0yUmdCbEE4RGdXWTZGeEYxZWxpSVRLa2FENUZ5clB3VWdIVGNLbGFWMUM5RlhMSVVuMEJ6azRwdHJaQUktNU9UVzBMNzZKT2tSUnFvWUtkNmpFbXFRVzJTREw2WnNiNA?oc=5",
       "fecha": "2026-12-22T20:11:50.000Z",
       "depto": "Valle del Cauca",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Un carro sepultado en Pereira refleja las secuelas del terremoto",
-      "medio": "El Pereirano",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ09TSWF0dzZhOUI3bFQydHVxa3NuckJIOGtjTmZUX0ppYnpfeEpjZVR6U252T3F3NExUWk1xXzBzcjdYckUtbEduR3dfQVNoNGlkT2g1ZkFHcmw0Vm5oMkRkU19oWTZ6ejlCRkpLcEVSdktBRWh3SHprU1BEUVdFZWx5cnRYQTlGSVRFMF9lc2RIWWJuZXR4cnFqU05Ydw?oc=5",
-      "fecha": "2026-12-22T18:29:28.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Damnificados por terremoto en Pereira protestaron y lanzaron un SOS ante la falta de ayudas",
-      "medio": "Alerta",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnZIN2F3NmdWUzRHWDNubEQzRUZISkVlN0RZNmRsMElyVkVfMW1sYVM1ZWFPY2tLd19jMkg0UW15Z1o5Y1VhSXBLbzFMYThxZ1VMby1Rc1lVdWdSVjRKaWhsS2liUGNjdzdsUW9jMkxTS2RhdXM4Y1lSQVJMeEZTZW5rWFlURjd0MEdiQ0E4WmhNNGJIWnlOckpSSVJxd9IBngFBVV95cUxQdHJDTXNsdnNvSkxzLU9CMlVQVVZvM3Y3QzZEamNOUlZWeVRvTkZ5X3ZNeGVYcS1jOFQ1eXowWlJKVmhpTlRKYWQxQmVPUW1SZGxVNDlQOHZDcjlOd3dBNVJMXzBLZ3BGc0pLWVRrWC1Ga05BSXJnWmlna1hjWEV5X3I5V2xPMEgtcW5JeW1lZExJU1dZZDBGa0dyYUNVQQ?oc=5",
-      "fecha": "2026-12-22T17:22:12.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Inician reconstrucción de la Institución Educativa Carlos Holguín Mallarino, afectado por el terremoto en Cali",
-      "medio": "El País",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZGNVQTc2OVBMU2h5d3liR29fdF94ZDYtaTdzQ3JoRU9PUjBkZW9NVmFQdXlCeWYxR1FhbS1qTlFzYUtLVmVsVUNLbWVJUjdUTk1IdjczRkxWQk4tek44UHlvSllSOUVJUU1xUjNkSEFPeU9iMkZzUi1lcUZVYUlITVFfQTcwQ2h4TUZiUjZjWDYyMzRxS0R6OVNvTEFtTEFRRWZGZG9VOGh5RlpoVFJqWXpudmEzMkVkNFpoLUdXTkhQd3ZpcnBublJtR3JlREhfMC05TVZ5eU9zR0tBTTBrdkZpU1HSAeoBQVVfeXFMTlk4VE53MjA1bUtlQmpZcF9pZnN6b3R2Q09oazdCSHFFRFJGb2MzSWZWQ3NuRjgtcGt1S05xOUJuYzdweGpJaEpVclJpdDlFU21jT1NzZ3JmU3JPZGpjajlFcFBXWEdMT0hGUlYxdi1Qcy1xM21zLXNNWVBZN1RVT0pDTUU1UEUwcTk1cHBXZE54c0FKeG9TU3Rtb3lUNURnNV9fLW5rSldiUUdvU0hSSUJOdzZvWDZOWU1BWEJwVVItN0szc0VOYzROUk16dVY0WTB0LWVWNDVQRE1yeWNSaDZiUnd0eWRjR0F3?oc=5",
-      "fecha": "2026-12-22T16:43:41.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Empiezan a recuperar un colegio del oriente de Cali tras el terremoto",
-      "medio": "CW+",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc3h6dklRYW51bkp4a3BmbEo5OHVpWUlDdy1lV25vT3h6VER0R0N2QVZBWXhnNzFWeXFNZlpUc0Y0czdLNFVJQlctS1V1NWxjTlhCZVpRM0dhblctOHRjWnhoWG1OTW9uZ1Y4LXl0RlRLLWszWDZXM2Vma0JNelpURzhyak51ekVPLXRwcVRlaC1DdVk?oc=5",
-      "fecha": "2026-12-22T16:30:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Con un S.O.S., damnificados del terremoto en Pereira exigen respuestas de las autoridades",
-      "medio": "Canal 1 En vivo",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2NDOVFTS2pueFJ2RFhIM2V6UVpoY1VUWHpJTnQxSmozR3YxRkxVNElEUFRDajdadGFYV3VyWWI2THEtQ3lrNVdGRS15dHRIV3pOckc4am96XzFhSnQ3VVFra1lzcTdBQWtjc3pWM1lsUFpoVzVjS0pmVXNEWk92cko2STREUFNnLTg2UnpTaFlta1hjVHlMVXVR0gGfAUFVX3lxTE04SVZJOHNtSHpRc0hlRXI4Z3pkQ2I4OHp1YkNLdjRqLVNySnNQYjlsa0FLWGRLSV9ZQWg1TjVua05yeTMzcTAtbzBiektrcnR1VmExRi10bkFlVmN1RjdGbllrdDE1NHh6dTNPUHM0bW1Qcm9STHRxRElQR2xQbVkwQnBRNFNXbnJmV1VJNHUtV0hmTG52Z1ZxSTU5TEg5NA?oc=5",
-      "fecha": "2026-12-22T16:16:59.000Z",
-      "depto": "Risaralda",
       "consulta": "viviendas damnificados terremoto Colombia"
     }
   ]
