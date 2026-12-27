@@ -1,7 +1,24 @@
 {
-  "actualizado": "2026-12-27T04:51:37-05:00",
+  "actualizado": "2026-12-27T11:48:24-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "A cuatro meses del terremoto, Ana Lucía Pineda anunció la entrega de viviendas a seis familias: ¿cómo avanza la reconstrucción?",
+      "medio": "Publimetro Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQY0FybDVQSTlqRzlQeWVaX3Z2TlBpU3VWMENvWEdnWmJtOTRzckJSbWRTd3JqeXNhM25TamsxNmxvbFhteU5BMHEyZXFLNGtrZ3ZyRldrc2xmOVJZZTNiWWUzWlhhbHFTYmotczBQU2JHNXUteDBQMDV1VWVneW9JS0pkT3JsN3FLT25QZWY0aWNFdWtZMUd4cVBLc0dMUWlFM3RjczdxSTMyM2RYZ2dmbG1QOXdqaXBUUGVFbXZFaEJ6LXJEVDIyXzQ1bF9SU2xZV0oxR1Z6bmZRUE9pLXRXaTBKQktWQVVHSmlIM19uSG9ZRWxMZDAwa3I4X2JZdHM?oc=5",
+      "fecha": "2026-12-27T11:46:32.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Corte Constitucional puso freno parcial a la emergencia declarada por Abelardo de la Espriella tras terremoto del 10 de agosto: anul&#243; varios decretos",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/12/27/corte-constitucional-puso-freno-parcial-a-la-emergencia-declarada-por-abelardo-de-la-espriella-tras-terremoto-del-10-de-agosto-anulo-varios-decretos/",
+      "imagen": "http://www.bing.com/th?id=ONUT.y8oXCVy5deLJqA67ptexGg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-27T07:56:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
     {
       "titulo": "Terremotos exponen fallas de rescate y retrasos en la reconstrucción",
       "medio": "BeritaJejaring.co.id",
@@ -9,6 +26,42 @@
       "fecha": "2026-12-27T07:45:49.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Antioquia destinar&#225; $20.000 millones a casas afectadas por terremoto en Valle del Cauca y Risaralda",
+      "medio": "Blu Radio",
+      "url": "https://www.bluradio.com/regiones/antioquia/antioquia-destinara-20-000-millones-a-casas-afectadas-por-terremoto-en-valle-del-cauca-y-risaralda-rg10",
+      "imagen": "http://www.bing.com/th?id=ONUT.7l3wLep8HUnsDckvT3rcRQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-27T07:42:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Terremoto en Colombia: m&#225;s de cuatro meses despu&#233;s, seis familias recibieron soluciones de vivienda",
+      "medio": "Radio Mitre",
+      "url": "https://radiomitre.cienradios.com/internacionales/terremoto-en-colombia-mas-de-cuatro-meses-despues-seis-familias-recibieron-soluciones-de-vivienda/",
+      "imagen": "http://www.bing.com/th?id=ONUT.X64uQV5fzs9LFOyetGGXtg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-27T04:57:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "A cuatro meses del terremoto, Ana Luc&#237;a Pineda anunci&#243; la entrega de viviendas a seis familias: &#191;c&#243;mo avanza la reconstrucci&#243;n?",
+      "medio": "Publimetro on MSN",
+      "url": "https://www.msn.com/es-co/noticias/otras/a-cuatro-meses-del-terremoto-ana-luc%C3%ADa-pineda-anunci%C3%B3-la-entrega-de-viviendas-a-seis-familias-c%C3%B3mo-avanza-la-reconstrucci%C3%B3n/ar-AA2kpBDM",
+      "imagen": "http://www.bing.com/th?id=ONUT.FmC-w_JrMKLPLc5TEyFkyQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-27T03:46:32.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Feria de Cali rindi&#243; homenaje a los rescatistas del terremoto entre l&#225;grimas y aplausos",
+      "medio": "Agencia de Periodismo Investigativo",
+      "url": "https://www.agenciapi.co/noticia/regiones/feria-de-cali-rindio-homenaje-los-rescatistas-del-terremoto-entre-lagrimas-y-aplausos",
+      "imagen": "https://www.agenciapi.co/sites/default/files/2026-12/Copia%20de%20Collage%20API%20_1000%20x%20600%20px_%20-%202026-12-27T113044.788.jpg",
+      "fecha": "2026-12-27T02:52:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "damnificados terremoto UNGRD"
     },
     {
       "titulo": "Procuraduría pone bajo la lupa al Fondo Milagro",
@@ -36,12 +89,29 @@
       "consulta": "terremoto Cali reconstrucción"
     },
     {
+      "titulo": "Corte Constitucional anula facultades clave del decreto de emergencia por el terremoto en Colombia",
+      "medio": "CRprensa.com",
+      "url": "https://crprensa.com/mundo/corte-constitucional-anula-facultades-clave-d/",
+      "imagen": "http://www.bing.com/th?id=ONUT.EEtyqfzvJWLQ-tgn1WcFFw&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-26T16:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
       "titulo": "Procuraduría pone bajo la lupa contratos del Fondo Milagro con firma sin experiencia para vigilar demoliciones",
       "medio": "El Norte",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQW5SSWxqV0lsU2FGTkFtazVVUXp4UUthbGJ4LUlhQWU0eXpCclNnMmQ1Tm54NHJIMEprMzNMWm90QzJBakpINTd6SnAwQXVBalNnYnhWcXlRSXFNaFM4bWYtX2xEeEUzbHFyZGFRaWpOU3ZKbzJFVFN3QXdiaXduVnNJeXZwU2k2aGZxak1xdWliY0N0RXQzMWhaM3ZyQm5XRkx0bjFmc1RWc1ZabGR0bUtHWVFDNnFBM1RzLTc2S1hFMDZzTmMwLXlIRWRndnc?oc=5",
       "fecha": "2026-12-26T15:50:49.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Congreso aprueba adición presupuestal de $3,8 billones para la reconstrucción de las zonas afectadas por el terremoto y Colombia Mayor",
+      "medio": "El Quindiano",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMGdaVjFSZllKNGJyT01iMmtETE03RmRudVFaek5wSFE4RFB5THJJWmVhczBXVndxakZ2TFRvcFM5cFlDRFNhemg5Z2RYMDVVV2JNVlM1VDlwbXlTVGtxN21NUWk1WUVDOVRSVm9FeHFUTkZ0TDVtLU5TdG1lUXAzeS0tcFBaMklFZWFhTjNPZ3JGVTdSSmwyVlBPZVBxZ0VZcHR5NFYybmhROUp6VnhCWnIxZ2xBQWFzUjZWNEo0XzdEb1ZoZE53dkhwLXk2OTVXX0JZcy1vdVBXQWdEM2FwSnNRM245LVJLX2ZMampVQkltYTRERVdwMEd6S2IxM2hYYXc?oc=5",
+      "fecha": "2026-12-26T15:02:16.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "La ejecución de recursos del Fondo Milagro es del 0,027%, según el MinHacienda",
@@ -1643,75 +1713,6 @@
       "fecha": "2026-12-22T16:16:59.000Z",
       "depto": "Risaralda",
       "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Cali inicia la rehabilitaci&#243;n de diez IPS p&#250;blicas tras el terremoto, con una inversi&#243;n superior a $3.000 millones",
-      "medio": "Diario El Pa&#237;s",
-      "url": "https://www.elpais.com.co/cali/cali-inicia-la-rehabilitacion-de-diez-ips-publicas-tras-el-terremoto-con-una-inversion-superior-a-3000-millones-2220.html",
-      "imagen": "http://www.bing.com/th?id=ONUT.Ekvi-iOcZdu_EzmGlscubg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-22T16:09:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "&#161;La salud de Cali se reconstruye! Arrancan las obras en la IPS Silo&#233;, la primera de diez afectadas por el terremoto",
-      "medio": "Minuto30",
-      "url": "https://www.minuto30.com/cali-obras-rehabilitacion-ips-siloe-terremoto-reconstruir-con-proposito/2466004/",
-      "imagen": "http://www.bing.com/th?id=ONUT.sEK7RhehLW60yFh65jsumA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-22T16:01:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "El terremoto que sacudi&#243; al pa&#237;s, pero que moviliz&#243; la solidaridad nacional",
-      "medio": "El Nuevo Siglo",
-      "url": "https://www.elnuevosiglo.com.co/nacion/el-terremoto-que-sacudio-al-pais-pero-que-movilizo-la-solidaridad-nacional",
-      "imagen": "http://www.bing.com/th?id=ONUT.asOJZl86jA7Zl3uURpm88A&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-22T16:01:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Una alianza entre Cali y Bogotá busca cambiar el panorama tras el terremoto: ¿qué harán?",
-      "medio": "Revista Semana",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWkVUbU40Z3Bzam9JYTJwM3VqRWFoQ0VqWnVKRGUxWV9MZTcxbjJzUlI4THdZVTZ1S3hNRzY2alRhdmUwRjV6ZF9YLUgxeVhONkQ5QTJSRlcwOHh0MFZQVkVXX1FDN2ZOa2xCVENDZ1Y4Rzh5cU9QZU5jcjZZSXNTZlJKQ3NsOGMxZjd1bHljVHZ2LVlwbTNrQ09Xdm1pX1FIMmZTbFZqZTRDVV9WSmNPdU11aFRjdlFjQTItTlk2ZUZ1SVMwanVGd3lSZU4?oc=5",
-      "fecha": "2026-12-22T15:35:25.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "El Gobierno Nacional y Grupo Argos viabilizaron el primer proyecto de vivienda de Reconstrucci&#243;n por Impuestos en Colombia con el que 55 familias de Dagua tendr&#225;n un nuevo hogar",
-      "medio": "grupoargos",
-      "url": "https://www.grupoargos.com/noticias/el-gobierno-nacional-y-grupo-argos-viabilizaron-el-primer-proyecto-de-vivienda-de-reconstruccion-por-impuestos-en-colombia-con-el-que-55-familias-de-dagua-tendran-un-nuevo-hogar/",
-      "imagen": "http://www.bing.com/th?id=ONUT.PtORcnbBDpXO-SHsIyTGoA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-22T14:20:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "¡Bogotá le echa una mano a Cali! Firman convenio para la reconstrucción tras el terremoto",
-      "medio": "Minuto30",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMVhiNFFGNjE0S2dKS2RjMDBWTTlGS3U2NmZpM1FqVFRiRkRyWTJMUVRVcHNIV01HdlFfRGdHSU83Y1piTHJRODBYUm0xcHYzNURsUnZ4ZGpsVkNBclhkcWxnVVVVRjhSNjdPdG15UUxNQWNJMkdQZ2JadEc0QXpreEkydHpZZw?oc=5",
-      "fecha": "2026-12-22T13:11:27.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Reconstrucción de Pereira avanza con inversión de $ 5.167 millones para vivienda prioritaria y nuevas convocatorias",
-      "medio": "El Tiempo",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYUFLNjZ3aVQxUTBqdU1QYVU3X00zaEhkaDgzdjJZbTFzV2k5UG1Ya0MxZ2pMSTdnSFdpd2RUcnZJbnZNUDI1b2F1NTdwQjZCeUw2dXhNaERxN1ZBUzBRZi1nRzBXdE9kVGcwQ2tXeG5kNTFZVmtLQ0FvOWFNTU01YjZLc0MtSXNfZUJpaWV1YzJrd0gtOXBGVnJuWGJPVDNGOVhaTHpoNXRYUjZlcHd4MUZKNm02VW1iQWFISnF2bGF5X2VvcjRqUWJaNEpwYVR0WWMySm5uekhPLVlheVg2S05vWkw5X3hzTFFQbFlKY2xoUEM5MGw40gH8AUFVX3lxTE41dmRKOERzVlR0dE4wSlVjVlBIVl9kVTBDRVEwMURWU1Y0cnNhMjlNczFLbXVMcHZoX1N1LUhxWWNzTm8tMnM1R3k1SXExVExkT1pfNmxvWDBPMWNJek12ZHFuZGlEQmp1RTBTb0tIS3c5WFhxazJnZDFiTldLanNTeXhrbllOSkhjbHVFc08ySTAxMEp3SnZqM1dnNHVJQkhidDBlTFVxSGlvdFVUVEkzX3VzWVFnOUNtZFFHNldDM251VGJLeHo4Z1Z3N2p6UXE4OEVXNkxLX3F1SXItSWxFZzNVZnItVjNwc0FfRHBMTmF5LTlubUY2ZFY3aw?oc=5",
-      "fecha": "2026-12-22T13:09:20.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "“Hasta aqu&#237; pudimos solos”: damnificados del terremoto en Pereira instalaron un SOS en la Plaza de Bol&#237;var",
-      "medio": "La Patria",
-      "url": "https://www.lapatria.com/eje-cafetero/hasta-aqui-pudimos-solos-damnificados-del-terremoto-en-pereira-instalaron-un-sos-en-la",
-      "imagen": "http://www.bing.com/th?id=ONUT.SK4QT5ipuwGcd2t0X9EVVw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-22T12:57:00.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
     }
   ]
 }
