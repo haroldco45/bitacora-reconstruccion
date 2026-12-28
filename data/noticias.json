@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T16:15:21-05:00",
+  "actualizado": "2026-12-27T20:28:54-05:00",
   "total": 200,
   "noticias": [
     {
@@ -43,6 +43,15 @@
       "fecha": "2026-12-27T10:39:00.000Z",
       "depto": "Nacional",
       "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "En Antioquia entregaron m&#225;s de 140 metros c&#250;bicos de madera para obras tras terremoto",
+      "medio": "Blu Radio",
+      "url": "https://www.bluradio.com/regiones/antioquia/en-antioquia-entregaron-mas-de-140-metros-cubicos-de-madera-para-obras-tras-terremoto-rg10",
+      "imagen": "http://www.bing.com/th?id=ONUT.0zCBR_uo7JAp-cSlYMEpnA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-27T09:20:00.000Z",
+      "depto": "Antioquia",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "Corte Constitucional puso freno parcial a la emergencia declarada por Abelardo de la Espriella tras terremoto del 10 de agosto: anul&#243; varios decretos",
@@ -674,6 +683,14 @@
       "medio": "Portafolio.co",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1h0aF9MUk01d0FFZEV0N3d2YWtGa1Q4a2lvaGRibVozdnYzZW1iUWh1dFBaNGhRMkFMYnNFYVk5WHI1TE5lOU1qUFVta0hQNWdGN1c1NTVjMHVxVjBGbVVzaFg1RmlnZWZ1cEN4YktIbFRkYlB1RXZtZnE1Q2piZWlaYXBoTmlvNUZVZlpGYWo1Vi1QYktNc3U4enpiekpFQndlVnBzM3phT2NwY0NLOTBvVW5odmtsZmlVemo3dWJtbWhpOFNibkRXdmHSAdIBQVVfeXFMUHI2WlZTS2FZWUpPeDhMY1V6WXkzajJvWmJPemxRaTdfNXBGRk13YnVoTGczNnBNdFpmMXNKVVN0c2xiVnp1a2k2bkxwYnU4NWZHbU9mbE1KWk9GMkZQbTVIMFZOS0dwa2FOcFllYUxqZnBKZzFOTkVqc3A0c2dnWTZValZpWTV5RHFIeWw0NHhEOEVualNfTElHRk82OU5BdDY4a2xZSk5lTDJERVpIRVNETF9Pbm1ScFR3RnpVNnR4U0J5dTF1QWU2UjZOYkJYSUl3?oc=5",
       "fecha": "2026-12-24T17:34:43.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "¡El Fondo Milagro no se salvo!: Procuraduría le pone la lupa por contrato millonario a empresa cuestionada por falta de experiencia en demoliciones",
+      "medio": "Al Punto",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSlBLa2UyUjNlZEY1R3hncUJFZmh5OGZjMG93RVA3aXBuVTh5Z0dKNDdrd0V4Smd5MW1hWlRYZVg1aVVneG5jTWJmTlhhd3Z6U19fWVVQV05NWWc3anJlLTk5dXVqaFJtdXBsNkFnZFZpWEkzY0l3Q3hBXy1NaGhfWEhDVGhaUWtwWm5yZGQ1clJ2WUFXWXJlaEJjUl96b2QtM3BTLTQyZGZlSmNqSzk2NTA5Tndza0ZJekliMWtmUEE2LS15ZzhfOUc2aXZ4M2tfT183a3dDRGRhU0RDQUw3MHJ3WnNlUy1fZnpjeENGWElmVUlFWFJrZWI5TFA?oc=5",
+      "fecha": "2026-12-24T17:18:56.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
     },
@@ -1699,22 +1716,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ0lKTU5OdkxGejZwUkl0akI5NFV5ZDg3ZzhsVk4zWnpwVTA1cnNWY01NZDg4OU51X0FtYzFzRHQ0UzNQMktFU1Ficlg3eklqTGVJSk41MEVFTFo1TUM0WGtjYkZhNG14TXdrNy1xV0YtUTd3dVFUNEc2SUxUMnRCa2tPeVR6b3MwNC1yYVFyZVNUSG15RUcyamV0b2lCYnIwSGpQNGowQzVIUU0?oc=5",
       "fecha": "2026-12-22T20:46:40.000Z",
       "depto": "Risaralda",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Subsidios de vivienda para damnificados del terremoto",
-      "medio": "Diario Occidente",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUm04cl93Q096MGhTX2dJZ2tBSUNJRTdnOFRSS0g5T1R1V3VrZW5PUnFkY0dESGxNYkplYU5HZXZwWDMwVmQwbzk4NkxSTnBfWmMwV2lfYVNCYjhqVDhpbUJFYkhzdGRmbmtnU1hDYk1lbVVSM19xTzk5THpCaW44WVByWmItaVdHbGQzeUsyODVJcklKTTdJVkwxMGFwUdIBqAFBVV95cUxPMjg0bkNpU2E4OFphNTZYZkM5MmJPNmRpUzE0dGVWMkFWWlFKYnRSejNhb2NHdUN2Vjk2bG1YOEtYQk40bjVKYVFSWWVEdHRfWnQ5cVg5MmNoOFQ3SmNyZVZhZUh5NF9tams5dFFvQ3J1UHRpNVQ3cElkc0RGcEREa0JHaVRtQkxHNE8wOE9Udi1tYkFGaWxNNmhqamFSVE5lek9hNFNhWFA?oc=5",
-      "fecha": "2026-12-22T20:34:00.000Z",
-      "depto": "Nacional",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "#Noti90 Cerca de 600 viviendas fueron destruidas tras el terremoto del pasado 10 de agosto en el municipio de Dagua, Valle del Cauca. En medio de esta situación, una de las familias de la vereda San Vicente recibió una nueva vivienda gracias a una iniciativa de la comunidad.",
-      "medio": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcWswYzBFQnNRbmtxUHF1UFhmSTJhQlI0ZFdXYmJIUU9BeVZsMVJiUGlreXpwVkcxcmIyeC05WHhaNVBZSXo1ZHdJYzV3T3BmbzBUYml2Ny1DMS15c0t3RFo0dXFCWmZacFptMm9aUGdxbkMweEd2bVQxX2pSVzk3QUFIUE0yUmdCbEE4RGdXWTZGeEYxZWxpSVRLa2FENUZ5clB3VWdIVGNLbGFWMUM5RlhMSVVuMEJ6azRwdHJaQUktNU9UVzBMNzZKT2tSUnFvWUtkNmpFbXFRVzJTREw2WnNiNA?oc=5",
-      "fecha": "2026-12-22T20:11:50.000Z",
-      "depto": "Valle del Cauca",
       "consulta": "viviendas damnificados terremoto Colombia"
     }
   ]
