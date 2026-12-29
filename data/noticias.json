@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-29T13:15:29-05:00",
+  "actualizado": "2026-12-29T18:51:53-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Sin esperar al Fondo Milagro, Armenia invertirá $32.000 millones en mejoramiento de viviendas",
+      "medio": "El Cronista",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY2ZxYnhaQlBpbE9OZ2MzdWRjZTBJLUNZSldTRDZqZURJc1JMUU9OS19XcjdqT1ZYd3JzV1pLREJsVU02c191ODh0TW4yS3A1b0xqZUluQy02bGp0QTY0MTZqZW9oZ3NqQ0wzRUhiRklPck9qdUpmUVhfRFd5UFFycGdmMk1OT0ZyanQ2MU1QdTlNNXhONEhfVzg5cTZGWUpQMnV1RTdISklGQTYtSC05MVFiN0Y3RnlYbW0xN29MYlZqQQ?oc=5",
+      "fecha": "2026-12-29T18:48:28.000Z",
+      "depto": "Quindío",
+      "consulta": "\"Fondo Milagro\""
+    },
     {
       "titulo": "Así avanza la recuperación turística del Valle del Cauca tras el terremoto de agosto",
       "medio": "Blu Radio",
@@ -9,6 +17,33 @@
       "fecha": "2026-12-29T17:18:35.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Gobierno alista entrega de cerca de 3.000 viviendas a damnificados por el terremoto y busca aliviar gastos de escrituraci&#243;n",
+      "medio": "El Tiempo on MSN",
+      "url": "https://www.msn.com/es-co/noticias/otras/gobierno-alista-entrega-de-cerca-de-3000-viviendas-a-damnificados-por-el-terremoto-y-busca-aliviar-gastos-de-escrituraci%C3%B3n/ar-AA2kzxIg",
+      "imagen": "http://www.bing.com/th?id=ONUT.ZPXwhXgiuBTH8VLnpuJk_A&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-29T14:39:39.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Gobierno entregar&#225; viviendas a damnificados por terremoto",
+      "medio": "estrelladigital.com.co",
+      "url": "https://estrelladigital.com.co/economia/viviendas-damnificados-terremoto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.21w_iqbiNZsWJBpdQ4-sOg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-29T14:39:00.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "En pausa ayuda tras sismo en Colombia",
+      "medio": "Mass Informaci&#243;n",
+      "url": "https://massinformacion.com.mx/en-pausa-ayuda-tras-sismo-en-colombia/",
+      "imagen": "http://www.bing.com/th?id=ONUT.460hkKPBsTxz_OtRYU0ttQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-29T14:38:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "Cali entregó el primer apartamento transitorio para damnificados del terremoto: serán 21 en total",
@@ -272,6 +307,14 @@
       "fecha": "2026-12-27T11:46:32.000Z",
       "depto": "Nacional",
       "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Shakira y CAF invertirán US$1,35 millones para reconstruir escuelas en el Chocó tras los terremotos",
+      "medio": "Tolima Online",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSnRRN0t5YmZObFVNeUc0UjFZbFJIWkkzdmhDWmYyQ0RkYktjQUxwLWRydFdPbGNrZ0xFcTZDUTh3VWJyOE5ZYmZqWmhWNmI4NFJUNGsydDN3aHlERnVDRXNyWHBKYzZ4d3VhbEpFVk5PeThIMGlEVTNYUTByaFBVWkxCU2hCdi0xSXdwSllxZUV3cUNzb1ZGWWhyLTB4QlJVM0FKSlpNaEZTS1k3dFlMUjNZdDdyWFJXcUx5Q3I4Y0c?oc=5",
+      "fecha": "2026-12-27T11:12:44.000Z",
+      "depto": "Chocó",
+      "consulta": "terremoto Chocó reconstrucción"
     },
     {
       "titulo": "Terremoto en Colombia: entregaron madera incautada para reparar casas da&#241;adas en cinco municipios",
@@ -1657,47 +1700,6 @@
       "fecha": "2026-12-23T17:07:06.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Empresa sin experiencia se habría quedado con multimillonario contrato del Fondo Milagro: se encargaría de vigilar las demoliciones de edificios afectados por el terremoto",
-      "medio": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNakpQWEpEYS1SOGpQZ3Q0VDJfb0w1SFdXVEVZWEFhOVEzbHEzMHZlYXRlODQ4S2hlOUNfTmgzUFdWeXJHYmtqMUxHSll3QU1tSjJOd1NzdlFkZTU0eHhwaVR2ZmRhcldnTVQ4Rno2N2ZSQ3ZnRmowZmhxLXdhUjVXNDhNQTZGRWtuMms4X1NtQzFKc3YwQ1R2WlZJdVJPR1hab1NWTnQwbVlJSm5WTjlhcXpsSGFPdTcxLUlNcnBsNVktMUdhaWxWU28yTUFQbHFMRThlVVlLbF9YM3ExdkZOdXJpZGpuNUY2dTBfSVVHTDVIVS1UZmpsZlZQaWwyNk1qVGo2Y2Vha0VDZDNCbWN3djQ1R1dJaThBbEE4bFpJZ0w3eEJwLVZqSVJ2T3dDRDNlSHg4UFlfV19KMkHSAdYCQVVfeXFMTjVZS1AzR2FQTGdwblN2eTloUTJfcUM4bEpBTy1mWTh5YjlhcF9mRnVDQkxTWHBkbUVMVkk2dEJFbFl3RE9zVUdweU1vNjU0aWdla2ZRT1JrVWphaEJ5Wkxvcy0yTTctT0dsQS04cG05aUtoMUlxemloLVFWQWZUQzhmVUhtNG9ING1hT3J1Z2tpVnV3VTMxcmVscjFlVUgwb3FmV2lHT0hYS1RlelltN05WQ3ltaFVzeHRPMlRuTXBXdmltWUdxcGtNelFhSEZqSHd0UjQ2Q0FnVUNZYlZScldQaXZZNXJ0MGZCYkk4RlA4Y3V2OGJnZGNrUHpIUkxpT2ZGbFlJWFlXdTJvd3Bnb2s5UGlqWGxrUW5OV0lUSGdiVWdCQ2dSQzljTXJhdjNtd25vczZRYllPWlFYNHFaV0E5ZzJlQkhPQzdXVnQyRm5rcFI5Wk5R?oc=5",
-      "fecha": "2026-12-23T16:49:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Colombia construirá un colegio único en el país: podrá funcionar como refugio ante terremotos",
-      "medio": "AS Colombia",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdGh4bGU5YW9BU0R5cnBYRWJLS0Ricy1MMzRoMjczdF9td2ZRcENFOFpMN0lzaFFBOFhXc0lLYnpTTFRpb1k2bS1GTVVkRDJyZ01KdUc0bjM0RksyZ25TVDNRNGRvaU40QTh1cDk5enlacU1YcXQtSXp1VTZxRHExMVNWZ1BRNlpwajRrRDlRc2lEVy0wTi1UMkpXRGV5QWpRcEtqRENsUjJmdjNqWXhvd1N5Q3Y4OGZDR3lzNjRHZDNWTjM2SXBpeFhJLUNOeVN3QWUwaNIB6AFBVV95cUxQeVFiZVRoN3h6YkpIVk9GbVlXa3dxR2JtY25iTWF1bkh6QzVvQmx6U0QxaHVVdkljRHAzVnpySmppdTZrdEpCYjc1ZWM2a1ptUXc4VVFUVzRvVU5iZFVDVndYd3BtSDQtSFVrOGsxajNZWWJmRXVrLXlUS0lERnVsUkxhTl81MGlxRUhycUEtaWxZVTRMOE15WUJSTDg2a20zSUp4dkVFVGFucWszcWd5QThYT1pDN0pZdHR1bkpZcDdueGhvRzJzcGp4eHFqZl83ZHFzVTE2M1JTQzVNYXV0ZUdxUWE1emdy?oc=5",
-      "fecha": "2026-12-23T16:37:16.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Gobierno de De la Espriella reglamenta reconstrucci&#243;n de viviendas afectadas por el terremoto del 10 de agosto",
-      "medio": "CRprensa.com",
-      "url": "https://crprensa.com/mundo/gobierno-de-de-la-espriella-reglamenta-recons/",
-      "imagen": "http://www.bing.com/th?id=ONUT.aZL4jVobo6177vyDQ7DIOQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-23T16:00:00.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "“No puede haber ni una mancha”: gerente del Fondo Milagro responde a denuncia sobre firma asesora",
-      "medio": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa1FBaGoydjdmQXRjcFQxelMtcDAtQk1mbnBXaURhRlMwend2TWZKVDFHaDlYZHIya0JPMEJWQ1FZV1hIZV9pcEJFRTE0UDZFY3BGX0M5anJJY2RsSGgtSURTZWVncHZnNUhhQlBKeVNtczk5dUR0SE1nZWRtM1BHa21UNFdSRk9ORkh5REg3MzQ4eWdJQzNiYms0VVNIcnlOTDlKYmNkNmVySlZONWhLdkJmek9OX0pvSUEwVUVod0ZvTElNNEdvUtIB3AFBVV95cUxPSHNwOExWVWRrYzdLM3JoUU4wOG5SYUw2X2pDOGtiRGlGVWJRekpEaDFEYmZReWZsS3pjVTU3aDExdDZjeWxRQkdsMHdKUjhwMWhra0NPT0NwOHJQNzBXaVZFSHN1UUlaWUh4Y0REbmluOFlaSFExcWZxQnNkbXUxc2RDZWFNZTV0YVdlTXB6QzFDRGZLMVBQdzV2dkxQQy02SkhMNFphMXBsS2JTVjJZckZoOW9rSEtCRHc3Zk56N1hBYVNIbFBSRTJ4elhYZW8tM0puWlFMUnc1WVd4?oc=5",
-      "fecha": "2026-12-23T15:22:23.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Emprendedores, salud y servicios afectados por el sismo en Cali: acciones oficiales, avances y retos en la recuperación",
-      "medio": "Pulzo",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV2FiaU1rbU1SVjJaN1dDaHRWeGtPQ09rcXJwSVRHZW53blN5RjYwc25nM2hNUDR3NjgyamQ5bmFkQmhDSWRneHRuT1lJbFJJdzF1N2JINzA2Z2dsQmNKdDVFQTFTZUtQZ2V4anFRWDI2dl84UVI2eUUzYmNFWjBQUmQ4c0wzUEtxSXhTUEJSR3gycVJITHJZZnM5RWI2Z3Zzcm9ndGZiR0FQaW5yXzZoOG01d1lmNUdjcUkycmljWDUwQdIBxwFBVV95cUxQQXMyREoyVElndXJVenQyMEpvV1hZSFJWVlNDRjl5anJQUDMxM1ZqNFg5SjF3bXhPT20wbE8zQUJqaXloRmd1MHFtTXNuMC1JbGREaVNqQUdBeXhhR3VTajJWU1FCOHNsbzlqSGdFQmFmTHE2bE82RUZBZU10dHpWbEpibkU0OEROakNkSmJqLWlDVWRObTJZdzJRY1JRM2RPOFhkQm5SZmxRTEJOMS1kZHdubWNFZjFaZldaUjdraDdBM05QX3BZ?oc=5",
-      "fecha": "2026-12-23T14:41:18.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
     }
   ]
 }
