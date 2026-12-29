@@ -1,7 +1,58 @@
 {
-  "actualizado": "2026-12-29T05:29:18-05:00",
+  "actualizado": "2026-12-29T13:15:29-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Así avanza la recuperación turística del Valle del Cauca tras el terremoto de agosto",
+      "medio": "Blu Radio",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTHp1RU1vN2VlYkVraHNaMUhTTk9Hcy1JcXU2MFVFeE5vaVRYWmN4eEgwaFZSZE9mNjBGMkFNV2FGQUFLZm1BaEFaMzJDWXhaYlgwR1ZwYlYwVmRtNzNMcWJleE10NUl1X3hXSzhVbHpuSG42dkI2eWI1eURCYXRzcE9XWHJsSHlOY2R3Z085QVI0SUY4VHdHNVF1YkZXMTE4cXZ2anB2V3dqNE02bkJvTmpyd25CMTVMZE5GNkZvdThXM3N3azFyeU5WWDDSAdoBQVVfeXFMTVhCVnlYSEVCcDZFaEVTTUkxbXhGZVhLSld1bFhZWnp2NThqY3IteDh4S1V3Q2lRR3M5ek85WUpjNER3V1VXd0RLNThMUHpEWmVvWXhUYnRmN0NTdURwcW54ZjRrcW9PZUphOEhxSEhuNzhpMVFYZ2Y5LUs4RWtnX05qb2hjQkNTWXRDaC0xX2NaT09OeElyUDhOYzRxWEd6UnhtbGkxRFFGbUY3RHFTbVJ0YUN2MFFfcENSSjlIc3Z3dEpvTDhoc19uRUFZNnhHVnNVXzYwWTIwcFE?oc=5",
+      "fecha": "2026-12-29T17:18:35.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Cali entregó el primer apartamento transitorio para damnificados del terremoto: serán 21 en total",
+      "medio": "Minuto30",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbEVTMnhKQ0dvbjQwRTVpejRMYXZleFEwd2xaUWhJLVM1SU9teFpGM0FocnNqcERISXFXalZKM3A5YUNVWDZJc2dBd3dCa0FOMU0zd3Rha1EtZFlFWk1HVHM2QS1nZE5QY2RLTUJLNG1hQ1YxQ1AyRDExR29DSmEtaXltWWtVbXVCbVUzZHdlMVA0N0xrc2o0?oc=5",
+      "fecha": "2026-12-29T13:15:15.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Manizales aumentó sus ocupados tras el sismo, impulsada por la construcción y el trabajo por cuenta propia",
+      "medio": "BC Noticias Manizales",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNG8wTlRCWFpabUFEVFJyMHB2UTlNdnZTOFhMbDdUeERMdVBhTHBORmdfYjJHQmQ4RGdYU0I3bVZuUnNfSWhmajE4YXJZS1hIZUpld1RuMEdoUm5tWWxxUHd5TEhiclFZa1hQY21KOVhNMnp3b204U1Vmak1UeHdwQVNrb19Cc0lDSTJsSU9NQkpBNF80NjRZQ3lReWgyYklzZkRSaVlxdUw4U2l0MXdYVnZESFVkQTRIcEdtdTNCcFpGSDc0aWNxR2oxUy1EMFJSMWc?oc=5",
+      "fecha": "2026-12-29T12:31:33.000Z",
+      "depto": "Caldas",
+      "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Noticias de Cali y el Valle: Cali Viejo, viviendas para damnificados y descuento vehicular",
+      "medio": "Noticiero 90 Minutos",
+      "url": "https://90minutos.co/cali/noticias-cali-viviendas-damnificados-descuento-vehicular-29-12-2026/",
+      "imagen": "https://90minutos.co/wp-content/uploads/2026/01/90-al-dia-20250102.jpeg",
+      "fecha": "2026-12-29T06:03:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Damnificados por el terremoto en Cali acceder&#225;n a apartamentos temporales tras casi cinco meses de la emergencia",
+      "medio": "Pulzo",
+      "url": "https://www.pulzo.com/nacion/apartamentos-temporales-en-cali-solucion-para-damnificados-del-terremoto-de-agosto-2023-PP5390095A",
+      "imagen": "http://www.bing.com/th?id=ONUT.4lcmE3d8qTZm1TqBPFtf5A&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-29T05:51:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Cali entreg&#243; el primer apartamento transitorio para damnificados del terremoto: ser&#225;n 21 en total",
+      "medio": "Minuto30",
+      "url": "https://www.minuto30.com/cali-primer-apartamento-transitorio-damnificados-terremoto/2466872/",
+      "imagen": "http://www.bing.com/th?id=ONUT.K2Eb4hlyn3y_tIq1BO045g&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-29T05:15:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
     {
       "titulo": "Alcaldía de Cali inició la entrega de 21 viviendas temporales a familias damnificadas por el terremoto de agosto",
       "medio": "Infobae",
@@ -9,6 +60,15 @@
       "fecha": "2026-12-29T04:09:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Pereira cierra el &#250;ltimo alojamiento temporal para damnificados, cuatro meses despu&#233;s del terremoto",
+      "medio": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/29/pereira-cierra-el-ultimo-alojamiento-temporal-para-damnificados-cuatro-meses-despues-del-terremoto/",
+      "imagen": "http://www.bing.com/th?id=ONUT.hKPtgEea17IjP6kMvei7Gg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-29T01:19:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "terremoto Pereira reconstrucción"
     },
     {
       "titulo": "Antioquia aportará $20.000 millones para reconstruir viviendas afectadas por el terremoto en Risaralda",
@@ -194,6 +254,14 @@
       "url": "https://crprensa.com/mundo/cali-entrega-21-viviendas-temporales-a-famili/",
       "imagen": "http://www.bing.com/th?id=ONUT.Qc4tc5Vx5Lad54Lh0YZVyw&pid=News&w=640&h=360&c=7",
       "fecha": "2026-12-27T16:00:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Regreso a clases en Cali tras el terremoto alcanza el 95%",
+      "medio": "Diario Occidente",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaEdWaFlXOHcwbmdVWm1JYTJ4QWQ0bkJQa3RJMjlsRnpxa2lydFhuVVlDUnJYMXpXaGJLYUtsUTNFRnRTZ0MyanRBTzkzdW9PeUlmdmU5a3pma1pQU0RDSHBtXzQ0YWlEYzNoazZIUVJNRndsSW9PYmVtVFJiNjFQallVRXVNTWI2S29jenhsWHNaMllEOXN2d3M4WTN3WkXSAaoBQVVfeXFMTWRhcU50NlpNSzc5YkxHenk5T3E2TFR4MVF2NXpIeW5ZRF9jeGZyVkdkcmsyTEQ3Wnc3blZacmN5MFZ4UUpQS0tfNnlacEtyd01KVVZjY2pKUV94UlBSaDdWSFRxaERoOFpOazlSNlRLc1pMZ3IyQTcxUHhLZFVJMVJ0RGo4dGlVMnBkbjRxdzRiN3VCNXRWQ2xmWjgwcTAzWGtZRmVwMXhmSnc?oc=5",
+      "fecha": "2026-12-27T13:00:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
     },
@@ -389,6 +457,14 @@
       "titulo": "Alcaldía de Cali asumirá la reconstrucción de las torres de Chiminangos afectadas por el terremoto",
       "medio": "Diario Occidente",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xTlg3MExOUDZNU014QVdmeWVkSWpBMVItTTFGV0t2dFIxOG5tOFdNNXloZVB6dVRXd1pnbjNuUUZEeER2eWJjWkE3dEFLa1k0QzBQTEpfRTE1V2Ywc0FXMzljRE1XeGJzdFdYQjJ5dV9jaHAwNDBaZzhrWV9mWmfSAYoBQVVfeXFMT2x4VXpEQ05qazZYeWFsSUVnWjZCVjFnRXE5UUFVckVmSjBvZHdDR1AwcjV1bVlzT2l6TzJ1QTd1azU2OXZNYVdxY0Jab2l4dnVKa1JFeVpDYlI5ejRrLUpIRVFrNlBuYklKUmlSRm1qRk4xQ0UxWS1QWWVsaDBqX3NJdjJaWU1FY2hn?oc=5",
+      "fecha": "2026-12-26T08:30:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Reconstrucción de la red de salud en Cali: proyectos e inversión",
+      "medio": "Diario Occidente",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaUZGNUt4TUQ3OE5PTE14V1p0YmtVbEFDcmdKdm8yNU1JYWtHR3dHd2ZfdTNjVlg4QmdKX0NYTWZqV2lUTFF2MTZQTW01TDUwbUpQcUdtZ1Eza09hcjh4Q0sxQVMyajNQSEREYnVtREFGb0dxX2c0ZXZsLWdSaC1tbXl0ZDR2MFpIdnp6UVFzbC1JLWR5VC1rVG9jbXhIeElOZlR0aXBuTFRwNk1GbXpFSGtESVhVM1VZdlhQNDlYMTNxVE41N2JLa2RKbUZyZ9IB2AFBVV95cUxPbDRCaGZ1UnVtWlVhQnJKVWhkdzl5eEdkNXRRUUFkNFBNR2FWRVUzWlZCRDZtdVNMSWtMc243X284dEJPODgxUWs4T180dUNUN2lxbG5PS3hmZXdkY0xMVUZXaVgxTVcxUTBnQkl5Vk5IR0NoanE3WnV1UlBvbjg4NWpITm5XaWtyYXNKeDAtOEtkRDJZeXI1N2M3UnNzTjBBaER3Y19IeGw3b2VWZHE3Q0RyTE1kOXp3UWEtSTV5dUF1UVRrYU9Wdm9sWVN5WmJzWWJ1Ym12dHY?oc=5",
       "fecha": "2026-12-26T08:30:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
@@ -1622,86 +1698,6 @@
       "fecha": "2026-12-23T14:41:18.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Reconstrucci&#243;n tras el terremoto: empresas han movilizado $222.894 millones y aseguradoras pagaron $3,11 billones",
-      "medio": "El Tiempo on MSN",
-      "url": "https://www.msn.com/es-co/dinero/econom%C3%ADa/reconstrucci%C3%B3n-tras-el-terremoto-empresas-han-movilizado-222-894-millones-y-aseguradoras-pagaron-3-11-billones/ar-AA2keooq",
-      "imagen": "http://www.bing.com/th?id=ONUT.qKGaSt4K2d0M9LxB7Fazng&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-23T14:25:57.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Reconstrucci&#243;n por terremoto moviliza billones de pesos",
-      "medio": "estrelladigital.com.co",
-      "url": "https://estrelladigital.com.co/economia/reconstruccion-terremoto-empresas-aseguradoras/",
-      "imagen": "http://www.bing.com/th?id=ONUT.Z_yJdEL7eNtiAsyVqLY3jw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-23T14:25:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Denuncian que empresa que contrat&#243; el Fondo Milagro para vigilar demoliciones no tiene esa experiencia, &#191;qu&#233; responde el gerente?",
-      "medio": "El Colombiano on MSN",
-      "url": "https://www.msn.com/es-co/noticias/other/denuncian-que-empresa-que-contrat%C3%B3-el-fondo-milagro-para-vigilar-demoliciones-no-tiene-esa-experiencia-qu%C3%A9-responde-el-gerente/ar-AA2kevvx",
-      "imagen": "http://www.bing.com/th?id=ONUT.ves3TSZKl-wiHncmkEKIwA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-23T14:07:55.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Damnificados del terremoto en Pereira exigen respuestas: «Hagamos escuchar nuestra voz»",
-      "medio": "Minuto30",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMlNYOHlPN3NnSVYtVFZFZVdsaGdUN08tVGloUllnRXBqQzF5c1Z2ZkFDckZmdlIxYTV1Zmt1NUtrdHZQOUdIN1N0TTFlaFEtaFdEcWxRZEtURzFWQ3hHQ3ZqV21qRGxIaEtxLWVuMW4xUnU5UU5RRHEtM1A0eTdkX3I0clRCX3ByVlE?oc=5",
-      "fecha": "2026-12-23T14:00:17.000Z",
-      "depto": "Risaralda",
-      "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "El polémico contrato del Fondo Milagro: una empresa sin experiencia vigila las demoliciones",
-      "medio": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUGt1MVlTMWRHNzE2aVRlRWdPMFo3d1F2MVdvVjlucktRMFR3SVRJNGQ3bTRUdW5LV2c4S2JnZWJacVhlbFZuQS1tZmFwQ2o1ZTZHRmdmbUd0Ukp2bWRWS3M0dWY5WjN5MTFoaVU4SmlBS2pnZ3FlSy10Rk1peWpUSVBLWld2R2o5Z1VRMS1hZE1YRXVCLUJCaEh4NFd1QmpiaEl3TndUZHVmUnF0SWZBSWc2d1pBdkJXMjZ3NjB6VDF1bDZFN0HSAdoBQVVfeXFMUEhwdFd2V3lGOWVjMTlaYnFhUmFtbTRhQ2Z3a3NFbTc1NGFFX19VbGdGSUV6Sno5RVJxSEpPcWlsZUtMTjRHMFpqVXkwdmpCQ0ZIa0x2ZDFVeUgyeW1EcDF4UUNPQk5CRm90Q1VNVG95dTdqeU5SMmdsem5mZ3R0LVZ2bDVxWWltb3hSMmhTM1Rmdjc1WEZKNmtSeXFpSVE0VEdZTGNSQm9iUUtYMWE3TUg3dndCLV9iT3h4ZFhuUHNZbTR0eVYxRy1uazF0aU1MS2pVUHNxb21xUGc?oc=5",
-      "fecha": "2026-12-23T13:43:18.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Colombia busca recuperar el turismo tras el terremoto: los 3 destinos que esperan m&#225;s viajeros",
-      "medio": "Radio Mitre",
-      "url": "https://radiomitre.cienradios.com/internacionales/colombia-busca-recuperar-el-turismo-tras-el-terremoto-los-3-destinos-que-esperan-mas-viajeros/",
-      "imagen": "http://www.bing.com/th?id=ONUT.XCLI8eMVIZhMcFHm9K3tYQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-23T13:28:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Reconstrucci&#243;n tras el terremoto: empresas han movilizado $222.894 millones",
-      "medio": "El Tiempo",
-      "url": "https://www.eltiempo.com/economia/empresas/reconstruccion-tras-el-terremoto-empresas-han-movilizado-222-894-millones-y-aseguradoras-pagaron-3-11-billones-3611593",
-      "imagen": "http://www.bing.com/th?id=ONUT.qKGaSt4K2d0M9LxB7Fazng&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-23T12:54:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "El exgerente del Fondo Milagro deja atornillada a una empresa que recibe el 10% de cada demolici&#243;n que acompa&#241;a",
-      "medio": "EL PA&#205;S",
-      "url": "https://elpais.com/america-colombia/2026-12-23/el-exgerente-del-fondo-milagro-deja-atornillada-a-una-empresa-que-recibe-el-10-de-cada-demolicion-que-acompana.html",
-      "imagen": "",
-      "fecha": "2026-12-23T12:44:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\"",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Esta es la gente que meti&#243; el hombro para alegrarle la Navidad a los afectados por el terremoto",
-      "medio": "El Colombiano",
-      "url": "https://www.elcolombiano.com/especiales/especial-de-navidad-2026/esta-es-la-gente-que-metio-el-hombro-para-alegrarle-la-navidad-a-los-afectados-por-el-terremoto-HA45236427",
-      "imagen": "http://www.bing.com/th?id=ONUT.btlUaC5k00yfGdo2fYZztQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-23T12:42:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
     }
   ]
 }
