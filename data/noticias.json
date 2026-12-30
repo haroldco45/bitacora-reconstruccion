@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T00:10:11-05:00",
+  "actualizado": "2026-12-30T08:01:40-05:00",
   "total": 200,
   "noticias": [
     {
@@ -13,12 +13,29 @@
       "urlDirecta": "https://ifmnoticias.com/gobierno/fondo-milagro-reporta-cerca-de-3-000-viviendas-terminadas-para-damnificados-del-/"
     },
     {
+      "titulo": "Risaralda reporta 85 % de efectividad en entrega de subsidios de arrendamiento a damnificados",
+      "medio": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/30/risaralda-reporta-85-de-efectividad-en-entrega-de-subsidios-de-arrendamiento-a-damnificados/",
+      "imagen": "http://www.bing.com/th?id=ONUT.mK7t4Byvb2Jw_Qv0gOdg7Q&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-29T23:03:00.000Z",
+      "depto": "Risaralda",
+      "consulta": "damnificados terremoto UNGRD"
+    },
+    {
       "titulo": "Gobierno entregará viviendas a damnificados por terremoto",
       "medio": "Estrella Digital Colombia",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82eWNUQW5NV3hsZnF4a3FOeGk4QUoyMGZyRF9hcU1na2JVMF9halNDNDgwLWI5OGpOMmtIWmUtM1BjS1gtSWdKTTBZMGhZcFBtbHk2THF6SkN5cWY2U1l1Vzg4MXhWNHpPOHFaWE5CVExWcUR0TW1KeWp1THY3UQ?oc=5",
       "fecha": "2026-12-29T22:39:39.000Z",
       "depto": "Nacional",
       "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Alcalde de ciudad afectada por el terremoto se cansó de esperar ayudas del Fondo",
+      "medio": "El Nuevo Dia (Colombia)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXNZWE5BTldCeXRJdURGejBfU3B4Qkc4S3E2MXB2dTFLYmF5c2U0TGl4bTlKV3ROU1JGeml3eGVvUFZNRTdwRlVYM05OWHVHVEtDMkxORF9hOEVYMVdBX1oyclBsN2g1R2hVTlhLOFNMdlNJdjE5Ylk4NjUtTDhIbEJoMFE1eDZqUVNFdmprdFYtNGY5UHU1a05WX1BLU2Q1NUt4d3J4T1AwSVYxc1dvYTB3?oc=5",
+      "fecha": "2026-12-29T20:02:42.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
     },
     {
       "titulo": "Sin esperar al Fondo Milagro, Armenia invertirá $32.000 millones en mejoramiento de viviendas",
@@ -1687,23 +1704,6 @@
       "fecha": "2026-12-23T19:21:50.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Cuestionan contratos del Fondo Milagro a firma que asesora demoliciones tras terremoto pese a falta de experiencia acreditada",
-      "medio": "Diario La Libertad",
-      "url": "https://diariolalibertad.com/2026/12/23/cuestionan-contratos-del-fondo-milagro-a-firma-que-asesora-demoliciones-tras-terremoto-pese-a-falta-de-experiencia-acreditada/",
-      "imagen": "http://www.bing.com/th?id=ONUT.dsQpCoEFONGjvbbjbxAy-w&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-23T18:47:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Inicia la reconstrucción de las IPS públicas tras el terremoto en Cali",
-      "medio": "Noticiero 90 Minutos",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaVRTaGx2MjRfS20yTVJYTmZnSVhrWVNwVWtfa253R21XN1VxTEhXcFpXVGxkZkROUG92cjdvT01WY0NjcG5CUW9PeVFoU2FETUdwTVhUMHZPMFNtcHozRm0yYUhNeXhtTlhMQzAzc2NLUzZsaG5rNENvSllsLWxuZHpEMi00ak1CaWVqRnN4cULSAZYBQVVfeXFMTlRPeTlRb0YxSFNtc2drdEpNY2l5S3hwQ1J6ZVNHQjBjZWZ2Y3l2SDY0RDQ3XzhTdmljRzlfUGV0QXVmUHVHRVlMYUtkbFhuNnZDZ0pVR09hLTZSdDlGZVdRR1FhMGtlNnFjSC13cC1VQjFseldYWHZJN0xYd0RvX1dmRTlZblpGYmRCT1MzS3hmZlBMVDdR?oc=5",
-      "fecha": "2026-12-23T18:42:18.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
     }
   ]
 }
