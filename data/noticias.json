@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-29T18:51:53-05:00",
+  "actualizado": "2026-12-30T00:10:11-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Fondo Milagro reporta cerca de 3.000 viviendas terminadas para damnificados del terremoto y espera decreto que exima de gastos notariales",
+      "medio": "IFM Noticias",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYVhFSjczRFBmTUFEMG95a2FtYld2Q2Q5enNsa1NZX09ieGx4OFdZRzhKaXV2VFhlWkJjcjVIZHk5V3BrRFFsTUtwc0xKcVAxVnJlb1ZDb1hFQVVlUGRZejRyR0JBV3RQZy1USFlmUzJ5ZnI4TlVuVXNlVG41TGNlY3dQY3gyY2lMUVFvYldmdUhsV1V3dDlxaG9qQnNXaG40VDdlNE53M3NfMXZHY2VXMkdzdTk?oc=5",
+      "fecha": "2026-12-30T02:02:50.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\"",
+      "imagen": "http://www.bing.com/th?id=ONUT.SlVEEKOYpUSiNckVLih0Qg&pid=News&w=640&h=360&c=7",
+      "urlDirecta": "https://ifmnoticias.com/gobierno/fondo-milagro-reporta-cerca-de-3-000-viviendas-terminadas-para-damnificados-del-/"
+    },
+    {
+      "titulo": "Gobierno entregará viviendas a damnificados por terremoto",
+      "medio": "Estrella Digital Colombia",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82eWNUQW5NV3hsZnF4a3FOeGk4QUoyMGZyRF9hcU1na2JVMF9halNDNDgwLWI5OGpOMmtIWmUtM1BjS1gtSWdKTTBZMGhZcFBtbHk2THF6SkN5cWY2U1l1Vzg4MXhWNHpPOHFaWE5CVExWcUR0TW1KeWp1THY3UQ?oc=5",
+      "fecha": "2026-12-29T22:39:39.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
     {
       "titulo": "Sin esperar al Fondo Milagro, Armenia invertirá $32.000 millones en mejoramiento de viviendas",
       "medio": "El Cronista",
@@ -16,6 +34,15 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTHp1RU1vN2VlYkVraHNaMUhTTk9Hcy1JcXU2MFVFeE5vaVRYWmN4eEgwaFZSZE9mNjBGMkFNV2FGQUFLZm1BaEFaMzJDWXhaYlgwR1ZwYlYwVmRtNzNMcWJleE10NUl1X3hXSzhVbHpuSG42dkI2eWI1eURCYXRzcE9XWHJsSHlOY2R3Z085QVI0SUY4VHdHNVF1YkZXMTE4cXZ2anB2V3dqNE02bkJvTmpyd25CMTVMZE5GNkZvdThXM3N3azFyeU5WWDDSAdoBQVVfeXFMTVhCVnlYSEVCcDZFaEVTTUkxbXhGZVhLSld1bFhZWnp2NThqY3IteDh4S1V3Q2lRR3M5ek85WUpjNER3V1VXd0RLNThMUHpEWmVvWXhUYnRmN0NTdURwcW54ZjRrcW9PZUphOEhxSEhuNzhpMVFYZ2Y5LUs4RWtnX05qb2hjQkNTWXRDaC0xX2NaT09OeElyUDhOYzRxWEd6UnhtbGkxRFFGbUY3RHFTbVJ0YUN2MFFfcENSSjlIc3Z3dEpvTDhoc19uRUFZNnhHVnNVXzYwWTIwcFE?oc=5",
       "fecha": "2026-12-29T17:18:35.000Z",
       "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Terremoto en Colombia: hay casi 3.000 viviendas terminadas para damnificados y falta escriturarlas",
+      "medio": "Radio Mitre",
+      "url": "https://radiomitre.cienradios.com/internacionales/terremoto-en-colombia-hay-casi-3000-viviendas-terminadas-para-damnificados-y-falta-escriturarlas/",
+      "imagen": "http://www.bing.com/th?id=ONUT.QAadC5_1sYqsCbkTU8zkTQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-29T16:00:00.000Z",
+      "depto": "Nacional",
       "consulta": "terremoto Cali reconstrucción"
     },
     {
@@ -60,6 +87,15 @@
       "fecha": "2026-12-29T12:31:33.000Z",
       "depto": "Caldas",
       "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Gobierno alista entrega de cerca de 3.000 viviendas a damnificados por el terremoto",
+      "medio": "El Tiempo",
+      "url": "https://www.eltiempo.com/economia/sectores/gobierno-alista-entrega-de-cerca-de-3-000-viviendas-a-damnificados-por-el-terremoto-y-busca-aliviar-gastos-de-escrituracion-3612628",
+      "imagen": "http://www.bing.com/th?id=ONUT.1z8BQNj9SPnQN5kYvSQbAA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-29T10:21:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Cali reconstrucción"
     },
     {
       "titulo": "Noticias de Cali y el Valle: Cali Viejo, viviendas para damnificados y descuento vehicular",
@@ -1668,38 +1704,6 @@
       "fecha": "2026-12-23T18:42:18.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Cali inicia recuperación de su red pública de salud tras el terremoto con intervención a IPS y hospitales clave",
-      "medio": "Pulzo",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVzhsYjUxREZsSGRxeTl4QWFOSGdLS2NzdnFJbU90Y21lU2Z2MGxjN0VvMUNtREtmZUdSYXNXaHQteERYcUtKdmRGdTNSenBZRGNGZkdablQ1US1BZk9xNExJcDdJeFdhX0tBNFk4OGNOcE1WSVI5WjljSXhVUlNTamNCcG9JbHRXLVJ4RWwyLXl1ZlRDc3RWaVhCcU83U0VGakxWSHFQTzF3eUxZdTVLYkxFUXFteTBwNFFTN1Yyc0tzeXfSAcgBQVVfeXFMTlN1eTkzZW1yZm5nSVJsWFBmNHF4b05NcVhyN0VOeWVvZnJzX3lwRnNpY1kyZ0VrcEJsc0pJTnktdHliOTR2WUpqaElhcHI5ZHF0SHdDanhPMF9hVGdxVllXdjJUS3oxekZaMnFZNUpDbkQxQWVpTmFyUHFkZC1mVHBLTlpIemttaVd5LXJ2NTUxYmpjU3BsYUNmTXhnWDBsVHpZWU5zbmMyT05IRURCTGZYODExeW41cTVxZjJFZlhjNHloNUxuUnU?oc=5",
-      "fecha": "2026-12-23T18:41:11.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "La campaña que busca reconstruir la Colombia afectada por el terremoto en Navidad",
-      "medio": "El Espectador",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQWM1eUdadVBKSTRRRkVqbFFuVndyM2pkNTd3V25vNFJYS29DcmNTekhyMmE2RjRieHNIR2p2UmpIbUZGVXpPTEZuNTRodkpkek1CYnpwNjd4Rkp4TUNzTFVhcVVyeVp4QTV2cFBwVnh2UGZjVWt5emdESURTQ1FWMnlub2RCYl9YZW5qY1cyYzZRWEpPTEtaZDM5U2RPU3FtZy10OG1tZ2s1dUlDdWdQWHV1YmNxVHJyWkxKT21EeG5YeFJGdE0zT3BZbWRaaVdVM1VrS1RNeUcxd0lrcEZ3N2JGT0J1d9IB-gFBVV95cUxPT2ZkZC1KRkZzcVU5LXpuSDZKcnZuTWplNXVmZFBqX3NCZ0RFb1hDQ0ZRc1FZd0hTNDNxVFlTbTEtZm5Ib3ZlQldiZ01HTDFTVmtCbjlENEhoaUhLUVVncC1uNEpwdndwWWhkRlNWakxla1c4N0ljMEE2UEV2RVJ6cDQ2X2FmaGNvUnBRSjZWWGZra3MyNDJ1Wk1KdWNDUHI5QWQ3ZFdwV2pNbnNCRFRtTjRRVlNZalRKYlNXb05tM0FGVU5yUlE3dldQUTROSEF6eHhMNTZoRFlOWnlUbnJJT0ZRQ2Rhd1B1eVdPWUpHbWNlV0V2NE9CMzhn?oc=5",
-      "fecha": "2026-12-23T18:37:24.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Procuraduría abre proceso tras irregularidades en contrato de empresa asesora del Fondo Milagro",
-      "medio": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOTlqYUhxZmM0XzhVSDhhMmRUdmJsYmJqYm9ta0k1T1pGZVRTb2RIRkZxVm4teUZOd1BhQzNuWWRBYTF6azlPMnNsdk4xOHU1RjBvNlJTOFFKS1dhQ19uampOcjNUU2daMUVaWWxSQmdBUk5IYktrQjlmRy1fVnQyUVI4Z0VTdmJMbGdFQXhVbjlqLVgzOWNqSjV6SXhMRGFvX2tqMXgxZUl1UFBmbjRvVWNUTzVMZUM2SU5NMDJOaFB5Z9IB1gFBVV95cUxPblA0ZnlOMEloVHFzdlpOTEsteVctXzY3ZzRzaGM1VzhxdGE4aGFOZVgwWVhZQ09zLTNQRGFlQmVQWWJURDRRek5OV1puLXplc1hjcUdjQXJvdXpBUE1JMW55ZHdYOUJCYU12YnA1OTZiZkpSRHFrYnltcEkxMHBZeVlBYzlNTE1Ob0pJQ1pZZHBSYnFCWlJUQUk1XzY5N3NRb0NRaVNRT2xPaERzRVpabnNLU2JWa3RWdDNUUUtxNGhGdnlRaGdwRE5Ka25zS1lxVFE1Z0F3?oc=5",
-      "fecha": "2026-12-23T17:14:12.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Empresa asesora del Fondo Milagro no tiene experiencia en demolición",
-      "medio": "La Silla Vacía",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLVdEaU1fU29IdUE3WVVFN0ZON05ZM2tobE5wMjlyZlFhYk54ZGRvX0lNTTVaS3ZVSVRsZkxtZWFqRTZjclV4NTNBdlVrZFh2MUpid192RkZyNmN3UkRrLTlWVWlqMGdKclBHSlJjUWx5bVpHQktPX1pvSDJlNHBkcS1fZUVDbTlycVRpUGJGbFI2aVZ3V3MwcnprU0xJUFAyeHMtcFRIMkVGQQ?oc=5",
-      "fecha": "2026-12-23T17:07:06.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
     }
   ]
 }
