@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T20:13:42-05:00",
+  "actualizado": "2026-12-31T03:22:07-05:00",
   "total": 200,
   "noticias": [
     {
@@ -84,6 +84,15 @@
       "consulta": "viviendas damnificados terremoto Colombia"
     },
     {
+      "titulo": "Lo que pas&#243; en el 2026: elecciones, movidas econ&#243;micas, terremotos, Mundial, negocios y deuda hist&#243;rica",
+      "medio": "Portafolio on MSN",
+      "url": "https://www.msn.com/es-co/noticias/otras/lo-que-pas%C3%B3-en-el-2026-elecciones-movidas-econ%C3%B3micas-terremotos-mundial-negocios-y-deuda-hist%C3%B3rica/ar-AA2kD2xS",
+      "imagen": "http://www.bing.com/th?id=ONUT.QkD3Hov4A4Q4tFaz7wTRyA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-30T12:30:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
       "titulo": "Terremoto en Colombia: acuerdan un plan para reconstruir colegios da&#241;ados en 480 municipios",
       "medio": "Radio Mitre",
       "url": "https://radiomitre.cienradios.com/internacionales/terremoto-en-colombia-acuerdan-un-plan-para-reconstruir-colegios-danados-en-480-municipios/",
@@ -144,6 +153,14 @@
       "fecha": "2026-12-30T05:41:00.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Denuncia penal contra gerentes del Fondo Milagro de Quindío y Risaralda",
+      "medio": "El Quindiano",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUlNxa0l3czFBN3pYaURSQi1vRzhTbDQ3ODVDSTcwcGkteHVpMEtwOWlEdWlXQkFVNGlZbFBOeTItcDZINVU1WU5fSGZ1NE5kRy0tLW4tcWZoclFUV0xiTmxXdVk1QkF0VmtqX015QUVwZk1GbE9KMmw4LWMtM0t1TE9yc2R5ZlRXcFREQXA3d1VCRkFHU3pZcW91RGJ1aGxXRVYwa2pnUVdPNktxX2ttMw?oc=5",
+      "fecha": "2026-12-30T04:44:38.000Z",
+      "depto": "Risaralda",
+      "consulta": "\"Fondo Milagro\""
     },
     {
       "titulo": "Balance del Fondo Milagro del Gobierno De La Espriella: &#191;ha cumplido?",
@@ -1687,24 +1704,6 @@
       "fecha": "2026-12-24T06:26:00.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Construir m&#225;s en el mismo predio, la f&#243;rmula del Gobierno para financiar la reconstrucci&#243;n tras el terremoto",
-      "medio": "Portafolio on MSN",
-      "url": "https://www.msn.com/es-co/noticias/other/construir-m%C3%A1s-en-el-mismo-predio-la-f%C3%B3rmula-del-gobierno-para-financiar-la-reconstrucci%C3%B3n-tras-el-terremoto/ar-AA2kh0nP",
-      "imagen": "http://www.bing.com/th?id=ONUT.kURElXlognvwSomSGL1y-A&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T06:20:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Una Navidad entre carpas: la esperanza resiste entre los damnificados del terremoto en Cali",
-      "medio": "Blu Radio",
-      "url": "https://www.bluradio.com/regiones/pacifico/una-navidad-entre-carpas-la-esperanza-resiste-entre-los-damnificados-del-terremoto-en-cali-cb20",
-      "imagen": "http://www.bing.com/th?id=ONUT.lgrgKVR8805FKgvd7ZAcow&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T05:51:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
     }
   ]
 }
