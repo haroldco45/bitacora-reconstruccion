@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-30T15:22:33-05:00",
+  "actualizado": "2026-12-30T20:13:42-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Gobierno avanza en entrega y escrituración de cerca de 3.000 viviendas para familias afectadas por el terremoto en Risaralda y Valle del Cauca",
+      "medio": "Pulzo",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZm5DbVlsQ2NkakhrZ1dObnhuZlpkTm5QNnpDUUsxUWl0V0k5aUFtcGhkZVQ1cmlkZ2FFczlhMUVOMmJRVDRfb0RoWHZKQTJXd24xRGxHMk1fcDRIZnBlTGVfWW10ZVRUX3pjSlAtNmJ4TEtGVExKNTMzc0FEZ1pMd29TcVNpZkJETWZfR2ZuQjNteGd4LTlhS1haTjVaMHgxSkVGblJpUmZ1ZVZHQk5ib0lSd3VoZFAwOEVJbnRuajllMU1tUTBIUnV1MFdKMGZZbjA2TktOeEFrenBHTjl0bHU4MGZwX2F4MEd4TnFnVdIB9AFBVV95cUxPeGpTajdfUjVCaHdYbHhBS3Y5OFc2MG4yOG5TUVNfbGRHWlZnRzRJaWpYdVZXbjlmcmxqa3BnQ1ZNQnRfRWJ3YlZwaGVVVjFrLVBTWHdXR0I0WkpqU0UxX2Z5U00zRl9fNklZNnFKN05lUDVVemRfU2wzZmpQdTRkUDdkM05WbmJPSk43UW8wNlhObk8xWkhLMWlQcElZU1I1X3MyX0tkMG1ZT1E4akItcnhweS0yaVNQU21CM29TYTZVR1hpMzlSaG5YcU04TjI5M3FXYnN1YmpwbWNPS1JlQ3RoeFA3QXRIaEhOU21sYzFVYmpf?oc=5",
+      "fecha": "2026-12-30T21:46:25.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Reconstrucción de Cali tras el sismo: metas para 2027",
+      "medio": "Diario Occidente",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0hKbUk1QlFiLVNiRkhFRWVMMk9jVHBkUXhjdnZsUmFMVW9SU3J5QVNsc0FMVi1ORlZLZFpKNGlxQ3FObWRtZ29fVTMwLWU5bzVTcHJYa0RyRGhGZm9Mbk1YOTN5TVpkTUJNbURQT2g1c3RQVlhVSjlQVlJob1NaRWdQRzFrLWZXaUhUU0hSdHF0X2phVldHTdIBowFBVV95cUxOLThqYUlWcml2UGpwblBpLWpGVm52cnozZVlIb2ZnNDAwNFlrVmdTdzZTNGQ4elVIUnZYVWRaWFEwM2FsNUoycFRDcGwzSklHZ09EVHR1azBYLXNwaURmSWR2eHRYOHdaNG9wdXZQa21zVF9JTjVCU0NtVDZNSHo3MGMxZzNjbXNNSGg2ZklHb1o4MWRMTVRoOUxsSGotUFVrakdF?oc=5",
+      "fecha": "2026-12-30T21:05:09.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "terremoto Cali reconstrucción"
+    },
     {
       "titulo": "Terremoto en Colombia: acuerdan un plan para reconstruir colegios dañados en 480 municipios",
       "medio": "Radio Mitre",
@@ -49,6 +65,15 @@
       "fecha": "2026-12-30T14:00:59.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Gobierno avanza en entrega y escrituraci&#243;n de cerca de 3.000 viviendas para familias afectadas por el terremoto en Risaralda y Valle del Cauca",
+      "medio": "Pulzo",
+      "url": "https://www.pulzo.com/economia/vivienda/viviendas-para-damnificados-del-terremoto-en-risaralda-y-valle-del-cauca-avances-y-alivios-en-escrituracion-PP5391218A",
+      "imagen": "http://www.bing.com/th?id=ONUT.87Xu1jiCyHjo1CnZCyOvgg&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-30T13:46:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "viviendas damnificados terremoto Colombia"
     },
     {
       "titulo": "Casi 3.000 viviendas para damnificados del terremoto están listas y el Gobierno busca cubrir los gastos de escrituración",
@@ -127,6 +152,15 @@
       "imagen": "http://www.bing.com/th?id=ONUT.fizdX5oycxRnZWXwteBVWg&pid=News&w=640&h=360&c=7",
       "fecha": "2026-12-30T04:22:00.000Z",
       "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "Exclusivo: el Fondo Milagro escogi&#243; a una f&#225;brica de zapatos para demoler casas en Cali y ahora fren&#243; el contrato",
+      "medio": "cambiocolombia",
+      "url": "https://cambiocolombia.com/poder/articulo/2026/12/contratista-fondo-milagro-s-824-cambio-calzado-ingenieria-demoliciones-cali",
+      "imagen": "https://d1x0qnenkl91hi.cloudfront.net/uploads/crops/full-width/Quibdo_pablo_david_2_a99359bfcf_full-width.webp",
+      "fecha": "2026-12-30T02:44:00.000Z",
+      "depto": "Valle del Cauca",
       "consulta": "\"Fondo Milagro\""
     },
     {
@@ -751,6 +785,14 @@
       "fecha": "2026-12-25T20:30:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Reconstrucción tras el terremoto: empresas han movilizado $ 222.894 millones y aseguradoras pagaron $ 3,11 billones",
+      "medio": "El Tiempo",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbVpnZHBTZ0FhNkJnUzJodV9jdnB2MDc5NFNlQ3Jub3doQzd5N3BQNW82Z0xyODgtbUk4V19RWlV6U3ZvN1NYMGR1MzQ1Z2l4MmpRM1ZHYm1OdFZyREdrQ2ZIc3F0aDdKWWo1b25jUEROeTdvbWU4MzI3X296MU8xX1BBaWRzR1pieXgxMVZxZFlOWnhsTW1IRGdleHBMekkyVWwtREhhM0UzWVNjUWlGaFVVb09sRFQ4SV8wbUs3Q09fdXJoSjNkbkpfeUdVYnRZMHhHYVZWTTVob2ZveFpXTTNNSmFGYmNuOGVGeFpaRVdMaGfSAfgBQVVfeXFMTzduRUphcXFxckJ5djBMbGZEMEZmc0ZNLVhWOWIyT1ZGbHRxTHk4ODVheVRseVVzNk9DZm0ydTg4QmZJMW5uc2hDTm85cXV5SFZ5ZzhFbjZndGQ1dDd6R0VLTlE5N0dHbElWMUdZY2EzZ0c1VDBMM1NHR3BuN3hIYjJmcVdOLWtoWV9DckVHdnFhelpuMDdEbU8xSXJKVnFrV1lJNzlyNDdkNTlNU0VFbVpOUG54UEY4MXdRLWFRa1BNM0hIOU5jdERrdGhnS3hGak8zZlJLZ1FpYnowdUNBOXI2alpNWThiaXM1a21iTkIxdnVkZHF1b1E?oc=5",
+      "fecha": "2026-12-25T20:03:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "Procuraduría solicita al Fondo Milagro frenar contratos a firma de demoliciones",
@@ -1663,49 +1705,6 @@
       "fecha": "2026-12-24T05:51:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Damnificados del terremoto en Cali celebran Navidad entre carpas",
-      "medio": "Diario El Mundo",
-      "url": "https://diario.elmundo.sv/el-mundo/damnificados-del-terremoto-en-cali-celebran-navidad-entre-carpas",
-      "imagen": "http://www.bing.com/th?id=ONUT.5TbCJkD8rATiHEpXTr1Ksg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T05:49:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Fondo Milagro contrat&#243; firma de demoliciones usando experiencia de socio fallecido",
-      "medio": "uruguayaldia.com.uy",
-      "url": "https://uruguayaldia.com.uy/fondo-milagro-contrato-firma-de-demoliciones-usando-experiencia-de-socio-fallecido/",
-      "imagen": "http://www.bing.com/th?id=ONUT.WqQ3Iqs-zAo23br7Op0o5g&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T05:10:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Denuncia penal contra gerentes del Fondo Milagro de Quindío y Risaralda",
-      "medio": "El Quindiano",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUlNxa0l3czFBN3pYaURSQi1vRzhTbDQ3ODVDSTcwcGkteHVpMEtwOWlEdWlXQkFVNGlZbFBOeTItcDZINVU1WU5fSGZ1NE5kRy0tLW4tcWZoclFUV0xiTmxXdVk1QkF0VmtqX015QUVwZk1GbE9KMmw4LWMtM0t1TE9yc2R5ZlRXcFREQXA3d1VCRkFHU3pZcW91RGJ1aGxXRVYwa2pnUVdPNktxX2ttMw?oc=5",
-      "fecha": "2026-12-24T05:04:02.000Z",
-      "depto": "Risaralda",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "As&#237; se habr&#237;a gestado el contrato entre el Fondo Milagro y la firma para vigilar demoliciones tras el terremoto: habr&#237;an usado experiencia de un socio fallecido en 2021",
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/colombia/2026/12/24/asi-se-habria-gestado-el-contrato-entre-el-fondo-milagro-y-la-firma-para-vigilar-demoliciones-tras-el-terremoto-habrian-usado-experiencia-de-un-socio-fallecido-en-2021/",
-      "imagen": "http://www.bing.com/th?id=ONUT.Sd0FMdJ12bU3o3GOnQUopw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T05:03:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Gerenciar presenta al Fondo Milagro una oferta de cerca de 12.000 viviendas para la reconstrucción",
-      "medio": "El Diario - Noticias Pereira, Colombia y el Mundo",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaVlFZFM4ekF6V3JsSVdfTnlnVFZDUUFwb2Exd0F4TkNfcDJDM0xBTjdKOE1TSUJ5bHNmNG5YSEhOYU5Cc0tMVnpROFpuM1lDaTNjM19Hb0pCVVdHWnlXZHI3X1YwREN4Qk5FZWw3V3ZiR1BwS1FJQUdVUm0zLVJ5Y1VPcWlJYlN6bzFUUDhqcTlFWE9BVDBZeXQ1RUZGSEpEeFU4c0hwMFNQUWJkZ1NQb3g4M2kyaG1NdUVkcGV3UTVyQ2EtOUYzYjZDSWxGbEJwcUE?oc=5",
-      "fecha": "2026-12-24T05:00:51.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
     }
   ]
 }
