@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T11:38:34-05:00",
+  "actualizado": "2026-12-31T17:29:07-05:00",
   "total": 200,
   "noticias": [
     {
@@ -16,6 +16,24 @@
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQYmUwRkZBeDg2cWVWVER2azhQckc0eERVaVhkdEhTbktpLS1WZ29LeGFpWjRkZFpfWXAwa1o4M1RXRk50MU9PWEtsSVV3VzVFdWE5ZUxfU3llYmFJbHEzLVlIdXlmRFR6YTFYOG13M0hrVkxsYzRUOGlIWHZSY3hUQXVtTTB0aVdibk5xdEJtN0lDdWM4R1FyWHJ3UnViNkh6LVdkWXNzaEcxSkRmbFVmenUzZDNlUjhpbm1FVEtjUEtDVVJfb2RIMmo3ZmI3U1MtekVLX09nbXpjUERLaVhUbk13RlRLaU1EU1hhZ3pnUnpIMThtck1nYVJ5Vm1TaGhiSWY5bU5KMHhiU3V5c1JxVQ?oc=5",
       "fecha": "2026-12-31T13:09:00.000Z",
       "depto": "Chocó",
+      "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "MinVivienda avanza con 24.755 soluciones habitacionales para reconstrucci&#243;n tras terremoto y dinamiza oportunidades para constructores",
+      "medio": "BusinessCol",
+      "url": "https://www.businesscol.com/minvivienda-avanza-con-24-755-soluciones-habitacionales-para-reconstruccion-tras-terremoto-y-dinamiza-oportunidades-para-constructores/",
+      "imagen": "http://www.bing.com/th?id=ONUT.7cVNjqEcz-6B8H3QzHUBEQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-31T13:02:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Terremoto en Choc&#243; y enjambre s&#237;smico en Chaparral, Tolima: el impacto de los sismos en Colombia durante 2026",
+      "medio": "Pulzo",
+      "url": "https://www.pulzo.com/nacion/terremoto-en-choco-y-enjambre-sismico-en-chaparral-tolima-analisis-sgc-colombia-2026-PP5391913A",
+      "imagen": "http://www.bing.com/th?id=ONUT.-RJ2uZWTaohmkf1UdL6fUA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-31T12:41:00.000Z",
+      "depto": "Nacional",
       "consulta": "terremoto Chocó reconstrucción"
     },
     {
@@ -1682,24 +1700,6 @@
       "fecha": "2026-12-24T08:42:00.000Z",
       "depto": "Valle del Cauca",
       "consulta": "viviendas damnificados terremoto Colombia"
-    },
-    {
-      "titulo": "Procuradur&#237;a pide al Fondo Milagro suspender nuevos contratos con firma que asesora demoliciones del terremoto",
-      "medio": "focusnoticias",
-      "url": "https://focusnoticias.com/contratos-fondo-milagro-terremoto/",
-      "imagen": "http://www.bing.com/th?id=ONUT.wJ6QGbPK2ylpdKNK_9wz2g&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T08:28:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Cali: un cine cerrado por el terremoto en Colombia reabre en Navidad tras m&#225;s de cuatro meses",
-      "medio": "Radio Mitre",
-      "url": "https://radiomitre.cienradios.com/internacionales/cali-un-cine-cerrado-por-el-terremoto-en-colombia-reabre-en-navidad-tras-mas-de-cuatro-meses/",
-      "imagen": "http://www.bing.com/th?id=ONUT.KCNyxM62Pkae95tnszBvMg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T08:26:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "reconstrucción terremoto Colombia"
     }
   ]
 }
