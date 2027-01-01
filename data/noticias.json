@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T17:29:07-05:00",
+  "actualizado": "2026-12-31T22:06:51-05:00",
   "total": 200,
   "noticias": [
     {
@@ -9,6 +9,24 @@
       "fecha": "2026-12-31T16:01:10.000Z",
       "depto": "Quindío",
       "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Reconstruir el tejido empresarial de Cali tras el terremoto y elevar su competitividad en 2027",
+      "medio": "360 Radio",
+      "url": "https://360radio.com.co/reconstruir-el-tejido-empresarial-de-cali-tras-el-terremoto-y-elevar-su-competitividad-en-2027/238214/",
+      "imagen": "http://www.bing.com/th?id=ONUT.z5Eosqcs1SX6R4RxJIX8oQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-31T15:51:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Terremoto en Colombia: desmontar&#225;n la torre inclinada de la Catedral de Manizales desde el 5 de enero",
+      "medio": "Radio Mitre",
+      "url": "https://radiomitre.cienradios.com/internacionales/terremoto-en-colombia-desmontaran-la-torre-inclinada-de-la-catedral-de-manizales-desde-el-5-de-enero/",
+      "imagen": "http://www.bing.com/th?id=ONUT.0SFWSCld0Y0Kaup_VpRqDA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-31T15:03:00.000Z",
+      "depto": "Caldas",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "(ESPECIALES) Nubia Carolina Córdoba la gobernadora políglota que hizo historia en el Chocó y enfrentó el desafío de la reconstrucción tras el terremoto",
@@ -35,6 +53,14 @@
       "fecha": "2026-12-31T12:41:00.000Z",
       "depto": "Nacional",
       "consulta": "terremoto Chocó reconstrucción"
+    },
+    {
+      "titulo": "“Pensé que moriríamos”: historias de sobrevivientes al terremoto y lo que piden | El Colombiano",
+      "medio": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3lNWTZ2NnBWeVY2WWhNb3NUU0UyNkd3NFlHLXVFSkRQVUlXRnNETmhPNWtDZWZwc04tOTBLWHl1dE1sTkh0OHpwaHRTcTNIeURCeDVZZXZ4MXNIQ3d2M3d4a09HdjZTLUZtNk5Fd2EzZjJkRjRsa2w3d094dXVvNTBNMXBSYU5WRmlRdWVyTlQxMXlQbDBpZTNjRTRjLWpYWkZCbnJpVVg1eTJmWEhaZlZKUlRzUUx4dFNjcG1icnp3N293aEp0Nkc0bW5lekVrTzdEdlJreWNHcWdfQ3RWYkZqTTRlQdIB6wFBVV95cUxNSEtpQkp5SzVSaDJMRGlpalJjaXpxalZWdmMtbjhfdU5IY0t6Mm1hQ0tpVVp3SzRwRW1nLTZuOE9jRnBNUXY2TEdJRlVrbFpaTTR6cHZ3ZGcyalgzcmpXdnlOa0ljeFp6NUdRWmtfblpDUmdmSWRpVE83cC1QNlIxQ3B4NV9vV0o0dGNSY0ZpQW9zam9yOU4xbDVmRlVMemhMV212cnNwWWI1aDFxZmtzWVZ5NDRpUmpxNDNLN0g4WlBSMjJLRWVwdi1IN0VRcVd5TlZQNm53UmUtVnM1UnJPODdUT1lGSHFVN1hB?oc=5",
+      "fecha": "2026-12-31T11:42:34.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
     },
     {
       "titulo": "El terremoto pas&#243;, la tragedia contin&#250;a",
@@ -1673,33 +1699,6 @@
       "fecha": "2026-12-24T09:43:48.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Procuradur&#237;a pide frenar contratos del Fondo Milagro a firma cuestionada por su experiencia",
-      "medio": "El Espectador",
-      "url": "https://www.elespectador.com/judicial/procuraduria-pide-frenar-contratos-del-fondo-milagro-a-firma-cuestionada-por-su-experiencia/",
-      "imagen": "http://www.bing.com/th?id=ONUT.Qks5Pu5j-5Fo0uMyibXPQQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T09:11:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "“Daremos todas las explicaciones”: Luis Felipe Henao anunci&#243; revisi&#243;n a los contratos cuestionados en el Fondo Milagro",
-      "medio": "Semana",
-      "url": "https://www.semana.com/economia/macroeconomia/articulo/daremos-todas-las-explicaciones-luis-felipe-henao-anuncio-revision-a-los-contratos-cuestionados-en-el-fondo-milagro/202651/",
-      "imagen": "http://www.bing.com/th?id=ONUT.gHyTm2VlAp_VrFNvPIoP-g&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T09:06:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Navidad entre carpas: la esperanza resiste entre los damnificados de terremoto en Cali",
-      "medio": "Metro Puerto Rico",
-      "url": "https://www.metro.pr/noticias/2026/12/24/navidad-entre-carpas-la-esperanza-resiste-entre-los-damnificados-de-terremoto-en-cali/",
-      "imagen": "http://www.bing.com/th?id=ONUT.0TgxouW8OVavQ20LlpNH7w&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T08:42:00.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "viviendas damnificados terremoto Colombia"
     }
   ]
 }
