@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-31T22:06:51-05:00",
+  "actualizado": "2027-01-01T06:39:47-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "La reconstrucci&#243;n tras el terremoto, la econom&#237;a y la seguridad de Abelardo de la Espriella divide opiniones en Colombia",
+      "medio": "CNN en Espa&#241;ol on MSN",
+      "url": "https://www.msn.com/es-us/noticias/otras/la-reconstrucci%C3%B3n-tras-el-terremoto-la-econom%C3%ADa-y-la-seguridad-de-abelardo-de-la-espriella-divide-opiniones-en-colombia/vi-AA2kIMYJ",
+      "imagen": "http://www.bing.com/th?id=ONUT.cRaCKsMuC4Ve0mOxfi4XaQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2027-01-01T01:31:22.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Sismo en Colombia: cerca de 5.400 viviendas afectadas en Montenegro tendr&#225;n alivio de impuestos",
+      "medio": "Radio Mitre",
+      "url": "https://radiomitre.cienradios.com/internacionales/sismo-en-colombia-cerca-de-5400-viviendas-afectadas-en-montenegro-tendran-alivio-de-impuestos/",
+      "imagen": "http://www.bing.com/th?id=ONUT.O24Tp9EuB7OE5uKK3a04Rw&pid=News&w=640&h=360&c=7",
+      "fecha": "2027-01-01T01:10:00.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia"
+    },
     {
       "titulo": "Reconstrucción de colegios dañados por el terremoto arrancará en Armenia: el vocero Miller Soto detalló el acuerdo entre el Gobierno y Asocapitales",
       "medio": "IFM Noticias",
@@ -387,6 +405,14 @@
       "fecha": "2026-12-29T10:21:00.000Z",
       "depto": "Nacional",
       "consulta": "terremoto Cali reconstrucción"
+    },
+    {
+      "titulo": "Ayuda económica para damnificados del terremoto: consulte los pagos pendientes, fechas y el portal del RUD",
+      "medio": "Wintor ABC",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fUkhIbExZMEhUS3NDYWdLcmtqWEtFV0FsaTVDb0hVSEVkaVJsNGU1SUUwRnA0LW5pRUNvUktNalVJc3QzaWRwdHNWNkJtdkJpc1dHeTNwbTdUUEg0MXVIbTdKajNnemhkdHJ3SDBnMm1jeVF0Y214S1U3Tm4xVjA?oc=5",
+      "fecha": "2026-12-29T08:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "damnificados terremoto UNGRD"
     },
     {
       "titulo": "Noticias de Cali y el Valle: Cali Viejo, viviendas para damnificados y descuento vehicular",
@@ -1671,32 +1697,6 @@
       "url": "https://larazon.co/fondo-milagro-revisara-contrato-de-demoliciones-tras-cuestionamientos-a-la-firma-asesora/",
       "imagen": "http://www.bing.com/th?id=ONUT.7R6J6LcLdF6SJpq859XOnw&pid=News&w=640&h=360&c=7",
       "fecha": "2026-12-24T10:22:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "El Fondo Milagro ser&#225; el primero en ofrecer explicaciones: gerente sobre pol&#233;mico contrato",
-      "medio": "El Espectador on MSN",
-      "url": "https://www.msn.com/es-co/dinero/noticias/el-fondo-milagro-ser%C3%A1-el-primero-en-ofrecer-explicaciones-gerente-sobre-pol%C3%A9mico-contrato/ar-AA2khZWO",
-      "imagen": "http://www.bing.com/th?id=ONUT.n06-1oqGKuFoWoxPL8sb8w&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T09:59:24.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Reconstrucción por terremoto en Colombia recibe más de $222.000 millones del sector empresarial",
-      "medio": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcmpGZ2JSY2lDdW55eXlSMXgzXzFILXgtZzZJZmNDZG9VRlJtZEZTS1A1V2lZZHNobFY4em8zSDBETkh5ZkFRbUNJWW1JeXJOSUVvWGJRRXB1aU9kd243cTU3Mm1kTDhSaWJPM2RiLU45X2ZiQThXU3MtSVNIdUlNN3VpWWU5cHZOSTBKeklPV3NFRUNWcjQ4MmVVLWk1Nkw0UnV0dFFlVG85UVNXTDYtMW1mQWZ3UDNocGs3clRyc3h5THJpQm4zMVA3Z2dCQVFFV1FoStIB7wFBVV95cUxOblI5UEg2a0ZtNTZZdmpVZVJQVEdkcGx2UlNaNnRWdlduTjVOMHBuM3dPZGd4cXNxNm12ek1ZWjBkUzZjTVlYQUkzb1VqbFNwcFc3TmlxZjVFbXhlZUVtSTZwZjczX3lzMDQ3T0NZR19xQWpmN0VlTmwzSGdON0FDeDlON3E4V1pLeTZkemNJOHZYM1NNWUppdDB5Mjd3Nm1JblJ2NXRFakJQc0J6RVpfWkZ6RUE4QXd2ZEZ3b3B4NE5fUWJyR0dJSlZaUVVXdWhfWDJMRkowclFvRGd2V0dSYk4tQ1c5ZnkxU0Fmam9DQQ?oc=5",
-      "fecha": "2026-12-24T09:44:00.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Procuradur&#237;a pide al Fondo Milagro evaluar la suspensi&#243;n de nuevos contratos con su firma asesora en demoliciones",
-      "medio": "Portafolio on MSN",
-      "url": "https://www.msn.com/es-co/noticias/otras/procuradur%C3%ADa-pide-al-fondo-milagro-evaluar-la-suspensi%C3%B3n-de-nuevos-contratos-con-su-firma-asesora-en-demoliciones/ar-AA2khgFi",
-      "imagen": "http://www.bing.com/th?id=ONUT.ukGI56S1kncUskqFBXoHXQ&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T09:43:48.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
     }
