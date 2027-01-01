@@ -1,7 +1,25 @@
 {
-  "actualizado": "2027-01-01T06:39:47-05:00",
+  "actualizado": "2027-01-01T14:29:45-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Gobierno Nacional activa 9.302 cupos para acceder al subsidio de mejoramiento de vivienda para los damnificados por el terremoto: Estos son los requisitos",
+      "medio": "Newsroom RCN Radio",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPWWtFWl9nVXFhNjRTWXZQT3J5bmlrTGtZdDZBMklscnN3WDYwdF9XTWo2dnBpajl0NWdiQUpLaVFWZkdPdHRVWXpJQmFsRmszNzd0eWtfSzF0WU9BQk5ja1VhbURhbXZ6ZWNySk1zSkxtS0ZDNlRQc0VxekhKOUItbnlhZm9jS3pZQkhjbVc5b3VkY2JkVFc1TU5EUUFfSFJpcnZIQzI2c1BZZG83bHdfazdoZXlRUFNxa3dlN1kzSEZ1R29Fc0twU3J6SFpoNVlZVGctSF9uWWJCeFhNdUlWWXZCLVBtbVNqaUtfM3NjNXNNYTVCSUxmNkFhU0VHWDEzaU1mcDVzdFZjSWlnY01ic2ZqUU1Uc2FubHIzZw?oc=5",
+      "fecha": "2027-01-01T17:04:22.000Z",
+      "depto": "Nacional",
+      "consulta": "viviendas damnificados terremoto Colombia",
+      "imagen": "http://www.bing.com/th?id=ONUT.embSYl75RAlN-5bpoFzNqg&pid=News&w=640&h=360&c=7",
+      "urlDirecta": "https://newsroom.rcnradio.com/colombia/gobierno-nacional-activa-9-302-cupos-para-acceder-al-subsidio-de-mejoramiento-de-vivienda-para-los-damnificados-por-el-terremoto-estos-son-los-requisitos"
+    },
+    {
+      "titulo": "La reconstrucción tras el terremoto, la economía y la seguridad de Abelardo de la Espriella divide opiniones en Colombia",
+      "medio": "CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUkdwWmtPck41bG5OSkhpRmFFTTVQNk5nNkNESVFtRjl3X293dU45MEw3QTBQcUVGUVJ3aXgtOGJlSjJxWGlRd2daejh1cHoyZEV5bGx1TzRBb29XTjZkdnZVcmtjbFJwOFFBbDVuQ29KVGlpTmYzdklIVWR0N1RvcUJjdi1ZUnZqRV90d180cEItaHo1UXR0TGM3OWV4T2pURVp6Uk8zQ3VVeGhqNnc?oc=5",
+      "fecha": "2027-01-01T09:21:58.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
     {
       "titulo": "La reconstrucci&#243;n tras el terremoto, la econom&#237;a y la seguridad de Abelardo de la Espriella divide opiniones en Colombia",
       "medio": "CNN en Espa&#241;ol on MSN",
@@ -90,6 +108,22 @@
       "consulta": "damnificados terremoto UNGRD"
     },
     {
+      "titulo": "Luz Clemencia Mejía designada gerente del Fondo Milagro en el Quindío",
+      "medio": "El Quindiano",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdHprMDZSelhYaUxNM1MtRnpOTldjcmpNdVpteDJaeFJ4SW1MUmdTSHBZaXBzZ2dKRFh1c2g2Z29wS3hyUUY2Vk9oSVdfUllWeXZZb2E4QjZmbHVLREhXTDk1aEw3NzJLN0hBRXh2Q3JsaHd2RTQyUlpwWHQ2TUR5bGRDNjZyWEIxS05fMEtDbExJeWFBVm51ckh6cTVXYjNMVGVubTM5alZKemNGZ0E?oc=5",
+      "fecha": "2026-12-31T05:24:53.000Z",
+      "depto": "Quindío",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
+      "titulo": "En $2,1 billones de pesos se consideran los daños del terremoto en el Quindío",
+      "medio": "El Quindiano",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd2NoOHRCV0w2MmZsNkI2S0w3ZURIRlFSem1VX3JxR1d6X1ZoWnZWTXlOdEVTTVNnSHEzYmpGRVczUG5tWWc5UUl0NklQYUJMRjNjYUlrR0tjS25HMHY0Q1lfdFl1bE5ieUFOdXNlSFIwS3NVaS1kS2pyX0ZJUmx0ak9aM0d0WlphVmdNbnh0cDQySVh6WHBwdFVVVlBLTm9teFhxaUxleXg4anpvTjBmTmIybHVYQQ?oc=5",
+      "fecha": "2026-12-31T05:10:42.000Z",
+      "depto": "Quindío",
+      "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
       "titulo": "Adopta un Hogar de Grupo Argos y Nicky Jam entrega quinta vivienda en Ciudad Bol&#237;var tras terremoto",
       "medio": "ABC Econom&#237;a",
       "url": "https://abceconomia.co/2026/12/31/adopta-un-hogar-antioquia-ciudad-bolivar-viviendas/",
@@ -105,6 +139,14 @@
       "fecha": "2026-12-30T21:46:25.000Z",
       "depto": "Valle del Cauca",
       "consulta": "viviendas damnificados terremoto Colombia"
+    },
+    {
+      "titulo": "Damnificados por el terremoto del pasado 10 de agosto",
+      "medio": "Diario Occidente",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV08xdnQwYzhFUzZ3bUw5bkpyRy1jUlRjTk1rV0EwM3REM2hSTDl1SG1WY3hZYWpIUWxHRnVsaDRwUVpDSXlXTExob3ptVWdWTTM0SU1LSlJOemVNeXFaVjZLcDh4MDZHMTJSa1F0eUlFSlZkUXRhRkZoOEhTOHM3aS15N004cUxxNlN2NW1DeDlESVdKSFBUbW5ZY0g5eF9Z0gGrAUFVX3lxTE5OWmpObTM2aXI5UFRmd19HQXRvUDlDcUtnS2NxS25ScFFDTy1KM00xdEFuWUVqUHhOZEEtTVJQSEpQS2JDMmJibThsaFFpbUZDcy0tbTlsU3NxUTVOT0U1Ymk5elQydWdXOFRzSm8xRUlkaEwzUy00RGRpODFZaG96NmRrVVo1OWFyQS1YNWpuVHdnYnFWcTRkVE05cHhWSm9KQnIyU1E1T0RTaw?oc=5",
+      "fecha": "2026-12-30T21:31:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Cali reconstrucción"
     },
     {
       "titulo": "Reconstrucción de Cali tras el sismo: metas para 2027",
@@ -1530,6 +1572,15 @@
       "consulta": "\"Fondo Milagro\""
     },
     {
+      "titulo": "Fondo Milagro revisar&#225; contrato de demoliciones tras cuestionamientos a la experiencia de la empresa contratista",
+      "medio": "HOY DIARIO DEL MAGDALENA",
+      "url": "https://hoydiariodelmagdalena.com.co/archivos/1317918/fondo-milagro-revisara-contrato-de-demoliciones-tras-cuestionamientos-a-la-experiencia-de-la-empresa-contratista/",
+      "imagen": "http://www.bing.com/th?id=ONUT.GnYbpf7kTdGl_Jmxm5iZWA&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-24T14:25:00.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
       "titulo": "Construir más en el mismo predio, la fórmula del Gobierno para financiar la reconstrucción tras el terremoto",
       "medio": "Portafolio.co",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU05KdjZsUm9VMW5jaWNMOVFaOS1QdFkyNzNMc280SGZBa0ltTlRYVlNTbFk3RS1ieUgwakhtNXZaQU5qbEZTUGNjRDNjWkl2UEI5NW9lS2MyR0ZCNHhCM2lCWUxIZm1CNmlYamlsa0VhLXBwSllNTDZ0RVpWQ1N2MWFSNEN0YXBFU0JOc3VkUkNrMlY2Ym8temctcWtlczlOcWZLR1pWSkRveUtlM2E1T3ZCbGZCa2szNmFobjNkZ0Q0aXdfUVJMblJ6NEJtRW96UWRseElhVTBBZlpMUE1mNm9lLWNZb3N3ZEU1T3g5NlZqU2hN0gH6AUFVX3lxTE1iNmJhcU5PelI0Mk8tZ2U5a2JrZlhTSW5peENGenRCTXlzMEpxeTNyYXh5OVRwZ1RxN2h3Si1qZ2c2ZXYwaWhDMkNvLUVLZzJfWl9JcHJRS2dUTHdMd1N4ZmxJLXFMdmt6bU1PWEpseUtCRnJSRjg2aVl2N1c1VEl2MmRYOFVjd1l5SE51Tm50TXZzR2VxZkYzSnEyV09vdWZCeW5QSktaMnUzRUh5ekxOMWVOcnhCWUd3V0RzcnBTbTNHNkhlOXlvMGxoOHB0dFBEcVRGY1Q5bXZSQngzTXM2YkxDWF9BcUFySTh3bUFBOWFlQ2hTRjFWTEE?oc=5",
@@ -1648,57 +1699,6 @@
       "fecha": "2026-12-24T11:34:28.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Sector empresarial ha movilizado $222.894 millones para reconstrucción tras terremoto en Colombia",
-      "medio": "CRprensa.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SVWs4LTBqNlJfR0IyTUo4amEwRzVfd1dvR3BQOFA1TWlWcXVSblhnZFlxVnNuU2JfWGVBbHdnYzVleHhqWXhNV2xTUklreUlFZzZpdndfXzNjcHpmSFZ1UDZWRlRsWE1TM0lObGk3cTZIUW5BV3hRTVFHYXFtUQ?oc=5",
-      "fecha": "2026-12-24T11:31:32.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
-    },
-    {
-      "titulo": "Fondo Milagro revisar&#225; contrato de asesor&#237;a para demoliciones tras alertas de la Procuradur&#237;a",
-      "medio": "Agencia de Periodismo Investigativo",
-      "url": "https://www.agenciapi.co/noticia/gobierno/fondo-milagro-revisara-contrato-de-asesoria-para-demoliciones-tras-alertas-de-la-procuraduria",
-      "imagen": "http://www.bing.com/th?id=ONUT.GizmrfbknoXY-F3AeARQNA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T11:15:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Presidente estará hoy en Cali con agenda centrada en la reconstrucción",
-      "medio": "El Tabloide",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZU9UVjdBNVpSUmpHRlUza0xkRXk1MmRZWGpza1R4czNCUnpJdlk0Ry1heUtndlpPb1lUeTNBVk9RUXdDd3VwUnRjQ1ZBN0dXdjBMUklFdW44Qk90SklEaHpuUThMOEJSVVMwMkpxRS1xOHNLRDBrLUVGZVJ5SklBLVB1RFo3MkN6Q01yWmFkSjJOTU1FWDJHR3ZRMnR3dw?oc=5",
-      "fecha": "2026-12-24T11:10:24.000Z",
-      "depto": "Valle del Cauca",
-      "consulta": "terremoto Cali reconstrucción"
-    },
-    {
-      "titulo": "Fondo Milagro revisar&#225; contrato de asesor&#237;a para demoliciones",
-      "medio": "Vanguardia",
-      "url": "https://www.vanguardia.com/colombia/2026/12/24/fondo-milagro-revisara-contrato-de-asesoria-para-demoliciones/",
-      "imagen": "http://www.bing.com/th?id=ONUT.IONx7vppoblVXsftLLsBww&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T10:49:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "“Cada aporte fue con el corazón”: así llegó la ayuda de la Fundación Bancolombia y la RedPro tras el terremoto | El Colombiano",
-      "medio": "El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3UzeXJQaDg1aHZxbDFkNDczbzlqN2c2MVhSd3RYdmZzVm5TYTR3RkpDYV9TNHlTSjZEeTR4VTBPQWtxVHBfdVpITG51Vk9HN243Z1EtS09QNmFfTTVONVoydW8tSVRLQnpwYlNObWtnYnZkdFdnOGZqZzAxX05JQnh0Y3k1QzA2c2xPNWM4YkpOb085eHNERzdYZFZNVE1qSlVhVGdNVnFqSTlmMnZCWXdtaUJzcGFyWE1qRzV2eEJpQ3dUcHlpOWVGQTR0ZGN3eEHSAdcBQVVfeXFMTTF5Rm1LSWpHUjlDVHZ2SUpjTjlxRmpEWkZaZlZSUEhNV2w0ZGhhY2JsREg3UjV3QnExam1HTUJ5SHBzN1V2bklTQll3bGJVdkNrN0lYUGgzRzZKTW52ZG1NOFRmVlp4Q1VRblNyZDNlTDdtdDFEbzQ0cjBJeGtZM2pIdnlkZTVMTlBjXzQzazFsQkJNcDJUQmI1U3ZyYk1ZVHdEejRtZ0NrSHZYdFZDa2o1TjZuaXhRaUVqSmM4YnlMWjRnbGN0bWVWdXJfZl9wT3ZWVzNCTVE?oc=5",
-      "fecha": "2026-12-24T10:22:22.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "Fondo Milagro revisar&#225; contrato de demoliciones tras cuestionamientos a la firma asesora",
-      "medio": "LA RAZON.CO",
-      "url": "https://larazon.co/fondo-milagro-revisara-contrato-de-demoliciones-tras-cuestionamientos-a-la-firma-asesora/",
-      "imagen": "http://www.bing.com/th?id=ONUT.7R6J6LcLdF6SJpq859XOnw&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T10:22:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
     }
   ]
 }
