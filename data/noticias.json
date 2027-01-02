@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T19:54:11-05:00",
+  "actualizado": "2027-01-02T02:32:30-05:00",
   "total": 200,
   "noticias": [
     {
@@ -273,6 +273,14 @@
       "fecha": "2026-12-30T09:22:00.000Z",
       "depto": "Nacional",
       "consulta": "reconstrucción terremoto Colombia"
+    },
+    {
+      "titulo": "Arrancar la reconstrucción de lo dañado por el terremoto, desafío de alto calado",
+      "medio": "El Nuevo Siglo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONklZdjd5d0YzeVVjOVFEVTBZekVIV0k2RE5JVFdaV0JZNkhna25yT2hyT09EUlNLQ0VxSmZoWGFTRHZDd2trSC1OVEQxbUlvUGVYdGpnVmp6R0lCa3dxV1psYWZZaHJ5S2ZrMEN3SzZPUHVwRWtQMnpnUl9FajFsa0pmS1lUX0J0RFVnaFNSSWRSTElhT1ozeVlJT3VybWg1c0tmbDNSZW5vT0hIX29oakgxY29odHozeWc?oc=5",
+      "fecha": "2026-12-30T08:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Pereira reconstrucción"
     },
     {
       "titulo": "Personero de Pereira alerta por retrasos en la reconstrucci&#243;n de la ciudad tras el terremoto del 10 de agosto",
@@ -1688,15 +1696,6 @@
       "fecha": "2026-12-24T12:43:49.000Z",
       "depto": "Risaralda",
       "consulta": "terremoto Pereira reconstrucción"
-    },
-    {
-      "titulo": "Reconstruir despu&#233;s del terremoto: lo que sigue para el Fondo Milagro",
-      "medio": "360 Radio",
-      "url": "https://360radio.com.co/reconstruir-despues-del-terremoto-lo-que-sigue-para-el-fondo-milagro/238443/",
-      "imagen": "http://www.bing.com/th?id=ONUT.R01aBu1gzYTcrY23-VOR3g&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T12:28:00.000Z",
-      "depto": "Nacional",
-      "consulta": "terremoto Chocó reconstrucción"
     }
   ]
 }
