@@ -1,7 +1,16 @@
 {
-  "actualizado": "2027-01-02T02:32:30-05:00",
+  "actualizado": "2027-01-02T10:07:25-05:00",
   "total": 200,
   "noticias": [
+    {
+      "titulo": "Colombia inicia 2027 con el primer proyecto viable de Obras por Impuestos para la Reconstrucci&#243;n en Dagua",
+      "medio": "ECOS INTERACTIVA",
+      "url": "https://www.ecosdelcombeima.com/index.php/nacional/nota-199805-colombia-inicia-2027-con-el-primer-proyecto-viable-de-obras-por-impuestos-para",
+      "imagen": "http://www.bing.com/th?id=ONUT.yPd6s6iBmjAbZLGR1YwqOg&pid=News&w=640&h=360&c=7",
+      "fecha": "2027-01-01T22:55:00.000Z",
+      "depto": "Nacional",
+      "consulta": "reconstrucción terremoto Colombia"
+    },
     {
       "titulo": "Gobierno Nacional activa 9.302 cupos para acceder al subsidio de mejoramiento de vivienda para los damnificados por el terremoto: Estos son los requisitos",
       "medio": "Newsroom RCN Radio",
@@ -11,6 +20,15 @@
       "consulta": "viviendas damnificados terremoto Colombia",
       "imagen": "http://www.bing.com/th?id=ONUT.embSYl75RAlN-5bpoFzNqg&pid=News&w=640&h=360&c=7",
       "urlDirecta": "https://newsroom.rcnradio.com/colombia/gobierno-nacional-activa-9-302-cupos-para-acceder-al-subsidio-de-mejoramiento-de-vivienda-para-los-damnificados-por-el-terremoto-estos-son-los-requisitos"
+    },
+    {
+      "titulo": "Los terremotos de Venezuela, Colombia y Per&#250; exponen los desaf&#237;os s&#237;smicos de Chile para 2027",
+      "medio": "El Mostrador",
+      "url": "https://www.elmostrador.cl/cultura/ciencia-cultura/2027/01/02/los-terremotos-de-venezuela-colombia-y-peru-exponen-los-desafios-sismicos-de-chile-para-2027/",
+      "imagen": "http://www.bing.com/th?id=ONUT.3tgOEWVE3GXKkRTVcES9Lg&pid=News&w=640&h=360&c=7",
+      "fecha": "2027-01-01T16:00:00.000Z",
+      "depto": "Nacional",
+      "consulta": "terremoto Chocó reconstrucción"
     },
     {
       "titulo": "La reconstrucción tras el terremoto, la economía y la seguridad de Abelardo de la Espriella divide opiniones en Colombia",
@@ -1679,23 +1697,6 @@
       "fecha": "2026-12-24T12:59:00.000Z",
       "depto": "Nacional",
       "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Fondo Milagro har&#225; revisi&#243;n integral del contrato para asesor&#237;a de demoliciones",
-      "medio": "HOY DIARIO DEL MAGDALENA",
-      "url": "https://hoydiariodelmagdalena.com.co/archivos/1317914/fondo-milagro-hara-revision-integral-del-contrato-para-asesoria-de-demoliciones/",
-      "imagen": "http://www.bing.com/th?id=ONUT.oE8A2bA6bdBs1a1f1rp37w&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T12:55:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Vivienda, reconstrucción y nuevos proyectos: los anuncios del Gobierno Nacional en Risaralda",
-      "medio": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbHRnYUpJVjN4VEpIZVQ0MmRYZG4zVUZmUjBsZWJiWDNrTDN2U1g4YWRxMzJuaHFWeDliY3N2UDlBR1pKUXVvSkFoS19EOVRySkpjUmMyNDhrRFpCVUZzRXFVcW5XVDUwTUUwTklYODdDcExBVzBjX25LalpfZ2ZYN3ctSkRvdU9VcjBDWThDM29ULVFfVWVmTDlaZnZ5QUlUNUNaZG02OC1kN1k3bUhtc0NOTjJZWGg2N0psQWlqNWdXc1HSAdcBQVVfeXFMTy05d1Z6Q2RQa0ctdE4tQUZ0dGx6TVo0c0RBRHpRd3h5c1Q3cFpWR09SMTFjR09scGttaEEydjl0cHhWdlRvY1RwS3dpMnEwVVFfaFFHUE52RmItZXJBbjV6OEdJQ195YTdZZ29RVUUyVFNUZUZnMXJFXzBBdm1kOXBtbzRMUFlIX1dfaERQUDRnWEp0SV9RLWlXdzBoZzRBcl9Icm5uS3NCSWN1bGZDSkhmNGYtbUFTeVl4MGNPTGZneHRZOTZwenVsN0FBb3BGWGVkX1IydDg?oc=5",
-      "fecha": "2026-12-24T12:43:49.000Z",
-      "depto": "Risaralda",
-      "consulta": "terremoto Pereira reconstrucción"
     }
   ]
 }
