@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T14:29:45-05:00",
+  "actualizado": "2027-01-01T19:54:11-05:00",
   "total": 200,
   "noticias": [
     {
@@ -45,6 +45,15 @@
       "fecha": "2026-12-31T16:01:10.000Z",
       "depto": "Quindío",
       "consulta": "terremoto Pereira reconstrucción"
+    },
+    {
+      "titulo": "Colombia inicia el 2027 con avances en Obras por Impuestos para la Reconstrucci&#243;n: $15.784 millones proyectados para 55 viviendas rurales en Dagua, Valle del Cauca",
+      "medio": "Minvivienda",
+      "url": "https://www.minvivienda.gov.co/sala-de-prensa/colombia-inicia-el-2027-con-avances-en-obras-por-impuestos-para-la-reconstruccion-15784-millones-proyectados-para-55-viviendas-rurales-en-dagua-valle",
+      "imagen": "http://www.bing.com/th?id=ONUT.kmPN7DZqAUUMq-7KI0VTtQ&pid=News&w=640&h=360&c=7",
+      "fecha": "2026-12-31T16:00:00.000Z",
+      "depto": "Valle del Cauca",
+      "consulta": "reconstrucción terremoto Colombia"
     },
     {
       "titulo": "Reconstruir el tejido empresarial de Cali tras el terremoto y elevar su competitividad en 2027",
@@ -991,6 +1000,14 @@
       "consulta": "viviendas damnificados terremoto Colombia"
     },
     {
+      "titulo": "Procuraduría pone la lupa sobre el contrato del Fondo Milagro con la firma que asesora las demoliciones tras el terremoto",
+      "medio": "IFM Noticias",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWTY4dUZEbDV5VHhEU3ZrYXVDS1Btc08xWEh2akZZTzE1eWZaeWVPTXVLbW5QaGRZMHk5MHVrYi11T0kwaklyemVXMnh4QzRFWFpVMTdkdkpVcmZSU2YyTDU0OXBxY2hKLUlyeC1ybHN2aFVCdURocmZ4bHdtUnpXRHBacThCU3ROOTNhbEtUYWFVd19xQnVUdlVmTlNnaF9JRnhCLWNscGFpR1FRQnBJbFJrQzI?oc=5",
+      "fecha": "2026-12-25T18:28:00.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
+    },
+    {
       "titulo": "Las cat&#225;strofes naturales que marcaron el 2026: desde terremotos hasta riada",
       "medio": "Blu Radio",
       "url": "https://www.bluradio.com/mundo/las-catastrofes-naturales-que-marcaron-el-2026-desde-terremotos-hasta-riada-cb20",
@@ -1330,6 +1347,14 @@
       "consulta": "\"Fondo Milagro\"",
       "imagen": "http://www.bing.com/th?id=ONUT.xhHAWbvaJaiji7Uokj4nLQ&pid=News&w=640&h=360&c=7",
       "urlDirecta": "https://www.msn.com/es-co/dinero/econom%C3%ADa/dos-contratos-por-163-millones-la-experiencia-de-la-cuestionada-empresa-asesora-en-demoliciones-del-fondo-milagro/ar-AA2kikpO"
+    },
+    {
+      "titulo": "Reconstruir después del terremoto: lo que sigue para el Fondo Milagro",
+      "medio": "360 Radio",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUzJhNThyMXNBRzlEMWpUQWphaXI5aGhadXVrbHJWSlVsbnMzLWRTMUs2Z0daVTR4cmFHaFh0ZEt2NHVtbGhUR2RxWWRpS2xUWTB0cjFHNzdCNWpZeEFCLVVESjhMbF91NWpWd2NpdFM5QTZ1OWdBNEw2M3oxYW43T24yTW5ZbWQtWWRRdloxeHdnNHQ0WlhFR1RLdmRBSjgwY1E?oc=5",
+      "fecha": "2026-12-24T20:28:59.000Z",
+      "depto": "Nacional",
+      "consulta": "\"Fondo Milagro\""
     },
     {
       "titulo": "Antioquia destinará $20.000 millones para reconstruir viviendas afectadas por el terremoto en Risaralda y Valle del Cauca",
@@ -1672,33 +1697,6 @@
       "fecha": "2026-12-24T12:28:00.000Z",
       "depto": "Nacional",
       "consulta": "terremoto Chocó reconstrucción"
-    },
-    {
-      "titulo": "Tras alerta preventiva de la Procuradur&#237;a, gerente del Fondo Milagro ordena revisi&#243;n de contrato de asesor&#237;a para demoliciones",
-      "medio": "El Tiempo on MSN",
-      "url": "https://www.msn.com/es-co/noticias/other/tras-alerta-preventiva-de-la-procuradur%C3%ADa-gerente-del-fondo-milagro-ordena-revisi%C3%B3n-de-contrato-de-asesor%C3%ADa-para-demoliciones/ar-AA2khVhE",
-      "imagen": "http://www.bing.com/th?id=ONUT.Uw9mFg864OcnPUom2Fp-JA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T11:46:04.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Fondo Milagro revisa contrato tras alerta de Procuradur&#237;a",
-      "medio": "estrelladigital.com.co",
-      "url": "https://estrelladigital.com.co/politica/fondo-milagro-procuraduria-contrato/",
-      "imagen": "http://www.bing.com/th?id=ONUT.c1KmAyMo_b5PJ1HnhvASVA&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T11:46:00.000Z",
-      "depto": "Nacional",
-      "consulta": "\"Fondo Milagro\""
-    },
-    {
-      "titulo": "Gobierno reglamenta medidas extraordinarias para acelerar la reconstrucci&#243;n de viviendas afectadas por el terremoto",
-      "medio": "El Tiempo on MSN",
-      "url": "https://www.msn.com/es-co/noticias/otras/gobierno-reglamenta-medidas-extraordinarias-para-acelerar-la-reconstrucci%C3%B3n-de-viviendas-afectadas-por-el-terremoto/ar-AA2khQ3F",
-      "imagen": "http://www.bing.com/th?id=ONUT.RiDj18aiPzx244-U3OXglg&pid=News&w=640&h=360&c=7",
-      "fecha": "2026-12-24T11:34:28.000Z",
-      "depto": "Nacional",
-      "consulta": "reconstrucción terremoto Colombia"
     }
   ]
 }
